@@ -33,7 +33,14 @@ function loginBox(app: App, msg: HTMLElement) {
     msg.textContent = friendlyError(r.code);
   };
   return h('div', { class: 'stack' },
-    inApp ? h('p', { class: 'banner warn', 'data-testid': 'inapp-warning' }, friendlyError('in-app-browser')) : null,
+    inApp ? h('div', { class: 'banner warn', 'data-testid': 'inapp-warning' }, h('p', null, friendlyError('in-app-browser')),
+      h('div', { class: 'row wrap' },
+        // LINE 支援 openExternalBrowser=1：在 LINE 內開啟此網址會改用手機預設瀏覽器
+        h('a', { class: 'btn primary', 'data-testid': 'open-external', href: (() => { const u = new URL(location.href); u.searchParams.set('openExternalBrowser', '1'); return u.toString(); })() }, '用瀏覽器開啟'),
+        h('button', { class: 'btn', 'data-testid': 'copy-url', on: { click: async () => {
+          const u = new URL(location.href); u.searchParams.delete('openExternalBrowser'); u.hash = '';
+          try { await navigator.clipboard.writeText(u.toString()); toast('已複製網址，請貼到 Chrome 或 Safari 開啟。'); } catch { prompt('請長按複製這個網址，再貼到 Chrome 或 Safari：', u.toString()); }
+        } } }, '複製網址'))) : null,
     app.cloud!.backend.kind === 'mock' ? mockAccountPicker('mock-student-1') : null,
     h('button', { class: 'btn primary big', 'data-testid': 'google-login', disabled: inApp, on: { click: () => go('popup') } }, '使用 Google 帳號登入'),
     (app.cloud!.backend as { redirectSupported?: () => boolean }).redirectSupported?.() === false ? h('p', { class: 'small muted' }, '登入視窗沒出現？請允許這個網站的彈出式視窗，再按一次登入。') : h('button', { class: 'btn ghost small', 'data-testid': 'google-login-redirect', disabled: inApp, on: { click: () => go('redirect') } }, '登入視窗沒出現？改用整頁登入'),

@@ -137,7 +137,7 @@ export function friendlyError(code: string): string {
     'quota-exceeded': '今天的雲端免費額度已用完，進度先存在這台裝置，明天恢復後會自動上傳。',
     'resource-exhausted': '今天的雲端免費額度已用完，進度先存在這台裝置，明天恢復後會自動上傳。',
     'auth/user-disabled': '這個帳號已被停用，請通知老師。',
-    'in-app-browser': '偵測到 LINE、Facebook 或 Instagram 等內嵌瀏覽器，Google 不允許在這裡登入。請點右上角選單，選「用瀏覽器開啟」（Chrome 或 Safari）。',
+    'in-app-browser': '偵測到 LINE、Facebook 或 Instagram 等內嵌瀏覽器，Google 不允許在這裡登入。請按下方「用瀏覽器開啟」；如果沒有反應，請點畫面上的選單（「⋯」或分享圖示，位置依手機而不同，可能在右上角或右下角），選「用瀏覽器開啟」（Chrome 或 Safari），或按「複製網址」貼到 Chrome／Safari。',
   };
   return M[code] ?? `發生錯誤（${code}），請稍後再試或通知老師。`;
 }
