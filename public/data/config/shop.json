@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional",
+  "enabled": true,
+  "inventoryCap": 99,
+  "note": "冒險補給商店（教師決策 2026-11-28）。價格可調整；購入後直接放入背包。本機訪客存檔，購買紀錄不會跨裝置同步。",
+  "offers": [
+    {
+      "id": "kibble-1",
+      "itemId": "cat-kibble",
+      "qty": 1,
+      "price": 5,
+      "icon": "assets/items/cat-kibble.webp"
+    },
+    {
+      "id": "kibble-pack-5",
+      "itemId": "cat-kibble",
+      "qty": 5,
+      "price": 20,
+      "icon": "assets/items/future/kibble-pack.webp",
+      "labelKey": "kibble-pack"
+    }
+  ]
+}

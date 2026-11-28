@@ -1,0 +1,1093 @@
+{
+ "schemaVersion": 1,
+ "note": "由 convert-bank.mjs 自主題庫產生；僅含 overlay 核准公開（publish=student & published）的題目。請勿手動編輯。",
+ "questions": [
+  {
+   "id": "c7_004",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "產量調整"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在短期，若某完全競爭廠商增產一單位所增加的邊際收益小於邊際成本，為了追求利潤最大，則該廠商應",
+   "options": [
+    {
+     "id": "a",
+     "text": "增加產量"
+    },
+    {
+     "id": "b",
+     "text": "減少產量"
+    },
+    {
+     "id": "c",
+     "text": "維持原產量"
+    },
+    {
+     "id": "d",
+     "text": "可增產也可減產"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MR 小於 MC 時，在通常的短期均衡分析下，減少產量可改善利潤，直到上升段 MC 與 MR 相等。",
+   "explanationSource": "overlay",
+   "hint": "比較新增一單位的收益與成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_004",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "554d568227593db6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_005",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡條件"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "完全競爭廠商的短期均衡條件為",
+   "options": [
+    {
+     "id": "a",
+     "text": "P = AVC"
+    },
+    {
+     "id": "b",
+     "text": "P = AC"
+    },
+    {
+     "id": "c",
+     "text": "P = MC"
+    },
+    {
+     "id": "d",
+     "text": "AC最低"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "完全競爭廠商 P＝MR，正產量的內部均衡條件為 P＝MC，且 MC 由下往上穿過 MR。",
+   "explanationSource": "overlay",
+   "hint": "完全競爭廠商的 MR 等於哪個價格？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_005",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9b5ff77534d2a829",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_006",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡產量"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "廠商短期均衡是根據MR = MC，此乃在決定利潤最大或損失最小的",
+   "options": [
+    {
+     "id": "a",
+     "text": "最大生產規模"
+    },
+    {
+     "id": "b",
+     "text": "最佳生產技術"
+    },
+    {
+     "id": "c",
+     "text": "最適產量"
+    },
+    {
+     "id": "d",
+     "text": "最適廠商家數"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "MR＝MC 且 MC 由下往上穿過 MR 時，決定利潤最大或損失最小的最適產量。",
+   "explanationSource": "overlay",
+   "hint": "這項準則決定廠商要生產多少。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_006",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "0cf6b99d1ef0fd81",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_007",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "短期損益",
+    "經濟利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "完全競爭廠商的短期利潤",
+   "options": [
+    {
+     "id": "a",
+     "text": "大於零"
+    },
+    {
+     "id": "b",
+     "text": "小於零"
+    },
+    {
+     "id": "c",
+     "text": "可為正值、負值、或零"
+    },
+    {
+     "id": "d",
+     "text": "等於零"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "短期經濟利潤為 TR－TC，可能大於零、等於零或小於零。",
+   "explanationSource": "overlay",
+   "hint": "比較總收益與總成本的大小。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_007",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "b75f05f0917484c9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_008",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "正常利潤",
+    "AR與AC",
+    "經濟利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若完全競爭廠商在短期均衡，其AR線與AC線相切，且相切在AC線的最低點時，則該廠商",
+   "options": [
+    {
+     "id": "a",
+     "text": "π > 0"
+    },
+    {
+     "id": "b",
+     "text": "π = 0"
+    },
+    {
+     "id": "c",
+     "text": "π < 0"
+    },
+    {
+     "id": "d",
+     "text": "無法判斷"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "均衡時 AR＝AC，TR＝TC，經濟利潤為零，廠商獲得正常利潤。",
+   "explanationSource": "overlay",
+   "hint": "相切時均衡產量下的 AR 與 AC 相等。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_008",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "2ec4c9307440feb1",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_013",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡條件"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "完全競爭市場內的廠商應該繼續擴大生產，直到平均收益等於平均變動成本的最低點為止。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "完全競爭市場內的廠商應該繼續擴大生產，直到「邊際收益」等於「邊際成本」為止。",
+   "hint": "區分邊際成本與平均變動成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_013",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "be8ace320e7e64d2",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_016",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡產量"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "完全競爭廠商會根據「邊際收益等於邊際成本」準則，來決定其",
+   "options": [
+    {
+     "id": "a",
+     "text": "產品價格"
+    },
+    {
+     "id": "b",
+     "text": "最適產量"
+    },
+    {
+     "id": "c",
+     "text": "最佳生產技術"
+    },
+    {
+     "id": "d",
+     "text": "生產設備的數量"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MR＝MC 且 MC 由下往上穿過 MR 的準則決定最適產量，而非市場價格或設備數量。",
+   "explanationSource": "overlay",
+   "hint": "完全競爭廠商接受價格，主要決定產量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_016",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9e9061fc2c4fe0a0",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_017",
+   "revision": 2,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若完全競爭廠商在短期均衡時有超額利潤，則表示該廠商的AC 線與AR線",
+   "options": [
+    {
+     "id": "a",
+     "text": "相離"
+    },
+    {
+     "id": "b",
+     "text": "相交"
+    },
+    {
+     "id": "c",
+     "text": "相切"
+    },
+    {
+     "id": "d",
+     "text": "重合為同一條曲線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "超額利潤表示均衡產量下 AR＞AC。兩線在圖形上會相交。",
+   "explanationSource": "overlay",
+   "hint": "在均衡點比較 AR 與 AC。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_017",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "846bcce763512e97",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_018",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "經濟利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設某完全競爭廠商在短期均衡時，其產品價格大於平均成本，表示該廠商的超額利潤",
+   "options": [
+    {
+     "id": "a",
+     "text": "大於零"
+    },
+    {
+     "id": "b",
+     "text": "等於零"
+    },
+    {
+     "id": "c",
+     "text": "小於零"
+    },
+    {
+     "id": "d",
+     "text": "剛好等於正常利潤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "P＞AC，且 Q＞0，經濟利潤 π＝(P－AC)×Q＞0。",
+   "explanationSource": "overlay",
+   "hint": "每單位收益減去平均成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_018",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "f318eda4a94c5fe9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_019",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "正常利潤",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若完全競爭廠商在短期均衡時有正常利潤，表示",
+   "options": [
+    {
+     "id": "a",
+     "text": "邊際收益大於邊際成本"
+    },
+    {
+     "id": "b",
+     "text": "邊際收益小於邊際成本"
+    },
+    {
+     "id": "c",
+     "text": "平均收益小於平均變動成本"
+    },
+    {
+     "id": "d",
+     "text": "平均收益等於平均成本。"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "正常利潤時經濟利潤為零，TR＝TC，所以 AR＝AC。",
+   "explanationSource": "overlay",
+   "hint": "正常利潤已包含於經濟成本中。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_019",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "f3a38df4c5232845",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_020",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "AR與AC",
+    "MC與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "當完全競爭廠商擁有超額利潤時，下列敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "AR與AC相交"
+    },
+    {
+     "id": "b",
+     "text": "P＞AC"
+    },
+    {
+     "id": "c",
+     "text": "位於AC最低點生產"
+    },
+    {
+     "id": "d",
+     "text": "MC＞AC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "位於AC「遞增處」生產。",
+   "hint": "均衡時 MC＝AR，與 AC 比較。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_020",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "1b7d4801ab743e34",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_023",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若想成為完全競爭市場的廠商，在短期均衡時欲享有超額利潤，必須",
+   "options": [
+    {
+     "id": "a",
+     "text": "AR＞MR"
+    },
+    {
+     "id": "b",
+     "text": "AR＜MR"
+    },
+    {
+     "id": "c",
+     "text": "AR＝AC"
+    },
+    {
+     "id": "d",
+     "text": "AR＞AC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "短期均衡時，AR＞AC 代表每單位經濟利潤為正，因此有超額利潤。",
+   "explanationSource": "overlay",
+   "hint": "比較每單位收益與平均成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_023",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "736dc7e8dd758209",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_024",
+   "revision": 2,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "正常利潤",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設某完全競爭廠商在短期均衡時，其產品價格等於平均成本的最低點，表示該廠商",
+   "options": [
+    {
+     "id": "a",
+     "text": "可賺取超額利潤"
+    },
+    {
+     "id": "b",
+     "text": "蒙受經濟損失"
+    },
+    {
+     "id": "c",
+     "text": "可賺取正常利潤"
+    },
+    {
+     "id": "d",
+     "text": "會歇業"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "P＝AR＝AC，經濟利潤為零，即獲得正常利潤。",
+   "explanationSource": "overlay",
+   "hint": "價格等於 AC 最低點時，兩線相切。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_024",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9ad4ebbb16ea8c05",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_025",
+   "revision": 2,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在完全競爭市場，廠商有超額利潤時，在MR＝MC時，AR線與AC線的關係為",
+   "options": [
+    {
+     "id": "a",
+     "text": "相切"
+    },
+    {
+     "id": "b",
+     "text": "相離"
+    },
+    {
+     "id": "c",
+     "text": "相交"
+    },
+    {
+     "id": "d",
+     "text": "無關"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "超額利潤時 AR＞AC，水平 AR 線與 AC 曲線相交。",
+   "explanationSource": "overlay",
+   "hint": "回想水平 AR 線在 AC 最低點上方的情形。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_025",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "68c1b0fae5e9b58f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_026",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡條件"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "完全競爭廠商達到短期均衡時，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "只享有正常利潤"
+    },
+    {
+     "id": "b",
+     "text": "產品價格等於邊際成本"
+    },
+    {
+     "id": "c",
+     "text": "在平均成本的最低點生產"
+    },
+    {
+     "id": "d",
+     "text": "在平均變動成本的最低點生產"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "A：完全競爭廠商短期均衡時的利潤可能為正值、零或負值。 C、D：完全競爭廠商短期均衡時，「不一定」在AC的最低點或AVC的最低點生產。",
+   "hint": "完全競爭廠商的價格與 MR 相等。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_026",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "61e6b5fc00c2a8d0",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_029",
+   "revision": 2,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "正常利潤",
+    "MC與AC",
+    "AR與AC"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若一完全競爭廠商在短期均衡時有正常利潤，表示",
+   "options": [
+    {
+     "id": "a",
+     "text": "MR＞MC"
+    },
+    {
+     "id": "b",
+     "text": "MR＜MC"
+    },
+    {
+     "id": "c",
+     "text": "AR＜AVC"
+    },
+    {
+     "id": "d",
+     "text": "MC＝AC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "MR＝MC時，完全競爭廠商達到短期均衡。π=0 （有正常利潤）時，AR與AC相切在 AC最低點，因MC通過AC最低點\n，所以此時 MC＝AC。",
+   "explanationSource": "overlay-override",
+   "hint": "MC 通過 AC 最低點。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_029",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "59738bf0761be54d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c7_030",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "均衡產量",
+    "總收益計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "歐吉胖為一完全競爭廠商，其達到短期均衡的總收益為 10,000 元，價格為 25 元，平均成本為 20 元。歐吉胖的均衡產量為多少單位？",
+   "options": [
+    {
+     "id": "a",
+     "text": "400"
+    },
+    {
+     "id": "b",
+     "text": "200"
+    },
+    {
+     "id": "c",
+     "text": "500"
+    },
+    {
+     "id": "d",
+     "text": "160"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "P＝AR＝MR＝25，Q＝TR÷P＝10,000÷25＝400。",
+   "hint": "利用 TR＝P×Q 反求產量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c7_030",
+    "ch": "c7",
+    "sec": "7-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "65742a95f443aa54",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH07-G001",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "MR與MC",
+    "均衡產量"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖判斷，廠商的最適產量為多少單位？",
+   "answer": {
+    "kind": "numeric",
+    "value": 6,
+    "tolerance": 0,
+    "unit": "單位"
+   },
+   "explanation": "水平 MR 線與上升段 MC 相交於 Q＝6。",
+   "hint": "找出 MR 與上升段 MC 的交點，再向橫軸讀值。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch07/profit-maximization.svg",
+     "alt": "水平價格線標示 56，與 MC 上升段交於 E；E 向下投影至橫軸 6，另標示 4、8。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "8e3d89db3e6351c3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH07-G002",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "超額利潤",
+    "經濟利潤",
+    "AR與AC"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖計算廠商的經濟利潤為多少元？",
+   "answer": {
+    "kind": "numeric",
+    "value": 424,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "均衡 Q＝8，P＝116，AC＝63；π＝(116－63)×8＝424 元。",
+   "hint": "在均衡產量下讀出 P 與 AC，再乘以產量。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch07/supernormal-profit.svg",
+     "alt": "水平價格線 116，均衡產量 8，該產量下 AC 為 63。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "20b2dffd491e0793",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH07-G003",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "正常利潤",
+    "經濟利潤",
+    "AR與AC"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖計算廠商的經濟利潤為多少元？",
+   "answer": {
+    "kind": "numeric",
+    "value": 0,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "均衡 Q＝6，P＝AC＝56，π＝(56－56)×6＝0，獲得正常利潤。",
+   "hint": "比較均衡點的價格與平均成本。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch07/normal-profit.svg",
+     "alt": "水平價格線 56 與 AC 最低點相切，均衡產量 6。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "f055da0e01f1ebca",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH07-G004",
+   "revision": 2,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "經濟損失",
+    "經濟利潤",
+    "AR與AC"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖計算廠商的經濟損失金額（以正數表示）為多少元？",
+   "answer": {
+    "kind": "numeric",
+    "value": 184,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "均衡 Q＝4，P＝20，AC＝66；損失金額＝(20－66)×4＝－184 元，經濟損失為184 元。",
+   "hint": "價格減平均成本，再乘以均衡產量，若為負數即為損失。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch07/economic-loss.svg",
+     "alt": "水平價格線 20，均衡產量 4，該產量下 AC 為 66。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "1297e566daec6844",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  }
+ ]
+}

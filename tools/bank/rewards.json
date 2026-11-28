@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "status": "provisional",
+  "note": "暫定測試值（沿用 MASTER_PLAN 提案），待教師核定；非正式規則。錯題修復免費，不消耗金幣或道具（教師決策 2026-11-28）。",
+  "firstCorrect": {
+    "xp": 10,
+    "coins": 2
+  },
+  "firstRepair": {
+    "xp": 5,
+    "coins": 0
+  },
+  "nodeFirstFullClear": {
+    "xp": 0,
+    "coins": 10,
+    "items": {
+      "cat-kibble": 1
+    }
+  },
+  "repair": {
+    "variantsRequired": 2,
+    "variantMatch": "shared-tag",
+    "provisional": false,
+    "variantMatchNote": "教師決策（MVP-04.1）：正式採用 shared-tag 嚴格配對。變化題必須與原題共用至少一個觀念標籤，且為同一知識試煉、同一題池（學生端＝已核准題）；不足時顯示「待補題」，不判定為完整修復。"
+  },
+  "level": {
+    "base": 100,
+    "perLevel": 20
+  }
+}

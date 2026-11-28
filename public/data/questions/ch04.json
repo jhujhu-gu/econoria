@@ -1,0 +1,688 @@
+{
+ "schemaVersion": 1,
+ "note": "開發測試用原創示範題（Claude 撰寫，未經教師審核）。全部 status=draft、mode=demo，僅供程式測試；正式題庫由 ChatGPT 整理、教師審核後以 status=published 取代。 2026-11-28 依 ChatGPT demo-18-review 修正 D001、D011、D015、D016、D017，並統一 D012 斜率用語。",
+ "questions": [
+  {
+   "id": "CH04-D001",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "四種效用",
+    "形式效用"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "工坊把小麥磨成麵粉，再烤成麵包。這個加工過程主要創造了哪一種效用？",
+   "options": [
+    {
+     "id": "a",
+     "text": "形式效用"
+    },
+    {
+     "id": "b",
+     "text": "地域（空間）效用"
+    },
+    {
+     "id": "c",
+     "text": "時間效用"
+    },
+    {
+     "id": "d",
+     "text": "所有權效用"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "改變物品的形狀或性質，使它更能滿足需要，稱為形式效用。小麥 → 麵粉 → 麵包，正是改變了物品的形式。",
+   "hint": "原料的「樣子」有沒有改變？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D002",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "四種效用",
+    "時間效用"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "果農把夏天收成的蘋果冷藏起來，到冬天蘋果稀少時再拿出來賣。這主要創造了哪一種效用？",
+   "options": [
+    {
+     "id": "a",
+     "text": "形式效用"
+    },
+    {
+     "id": "b",
+     "text": "地域（空間）效用"
+    },
+    {
+     "id": "c",
+     "text": "時間效用"
+    },
+    {
+     "id": "d",
+     "text": "所有權效用"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "藉由儲藏，把物品從效用較低的時間移到效用較高的時間，稱為時間效用。",
+   "hint": "蘋果沒有變形、也沒有搬家，改變的是什麼？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D003",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "四種效用",
+    "地域效用"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "商人把臺東的釋迦運到臺北販賣，主要創造的是地域（空間）效用。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "把物品從效用較低的地方運到效用較高的地方，稱為地域（空間）效用；運輸業即屬此類。",
+   "hint": "物品改變的是位置。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D004",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產者剩餘",
+    "計算"
+   ],
+   "type": "numeric",
+   "difficulty": 1,
+   "stem": "工坊商販賣出一把木椅。他願意接受的最低價格是 350 元，實際以 500 元成交。這筆交易的生產者剩餘是多少元？（請填整數）",
+   "answer": {
+    "kind": "numeric",
+    "value": 150,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "生產者剩餘 = 實際收到的價格 − 願意接受的最低價格 = 500 − 350 = 150（元）。",
+   "hint": "實際收到的，比最低願意接受的多了多少？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D005",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產者剩餘",
+    "圖形面積"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "如圖，市場均衡於 E 點，均衡價格為 10、均衡數量為 30；供給線 S 與縱軸交於 4。此時市場的生產者剩餘為多少？（請填整數）",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/surplus-quiz.svg",
+     "alt": "供需圖：縱軸 P、橫軸 Q。需求線 D 由縱軸 16 往右下；供給線 S 由縱軸 4 往右上；兩線交於 E 點，對應價格 10、數量 30。"
+    }
+   ],
+   "answer": {
+    "kind": "numeric",
+    "value": 90,
+    "tolerance": 0
+   },
+   "explanation": "生產者剩餘是均衡價格以下、供給線以上的三角形面積 = ½ × 30 × (10 − 4) = 90。",
+   "hint": "找出價格線 P=10 與供給線 S 之間的三角形。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D006",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產者剩餘",
+    "離散表格"
+   ],
+   "type": "table",
+   "difficulty": 2,
+   "stem": "夜市有三位商販各賣一份雞蛋糕，他們願意接受的最低價格如下表。若市場價格為每份 10 元，三人都成交，生產者剩餘合計為多少元？",
+   "table": {
+    "columns": [
+     "商販",
+     "願意接受的最低價格（元）"
+    ],
+    "rows": [
+     [
+      "小橘",
+      "6"
+     ],
+     [
+      "小玳",
+      "8"
+     ],
+     [
+      "小花",
+      "9"
+     ]
+    ]
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 7,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "各自的生產者剩餘：10−6=4、10−8=2、10−9=1，合計 4+2+1 = 7（元）。",
+   "hint": "逐一計算每位商販的「價格 − 最低願意接受價格」。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D007",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產函數",
+    "短期與長期"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "關於生產理論中的「短期」與「長期」，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "短期是指一年以內，長期是指一年以上"
+    },
+    {
+     "id": "b",
+     "text": "短期內至少有一種生產要素的投入量固定不變"
+    },
+    {
+     "id": "c",
+     "text": "長期內仍至少有一種固定生產要素"
+    },
+    {
+     "id": "d",
+     "text": "長短期依各行業的會計年度劃分"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "短期與長期不是以日曆時間劃分，而是看生產要素能否全部調整：短期至少有一種固定要素；長期所有要素都可變動。",
+   "hint": "關鍵在「要素能不能全部調整」，不是時間長度。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D008",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產函數",
+    "短期與長期",
+    "固定要素"
+   ],
+   "type": "error_spot",
+   "difficulty": 2,
+   "stem": "以下是小喵的筆記，哪一句寫錯了？",
+   "options": [
+    {
+     "id": "a",
+     "text": "生產函數表示生產要素投入量與最大產量之間的技術關係"
+    },
+    {
+     "id": "b",
+     "text": "長期內所有生產要素都可以變動"
+    },
+    {
+     "id": "c",
+     "text": "短期內，工坊的廠房通常屬於固定要素"
+    },
+    {
+     "id": "d",
+     "text": "長期內工坊仍至少有一種固定的生產要素"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "長期內所有生產要素都可變動，因此沒有固定要素。「長期內工坊仍至少有一種固定的生產要素」這句是錯的。",
+   "hint": "長期與短期的差別是什麼？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D009",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產函數",
+    "固定要素"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "短期內，工坊只能藉由調整變動要素（例如勞動）來改變產量。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "短期內固定要素（如廠房、機器）無法調整，只能改變變動要素的投入量來改變產量。",
+   "hint": "短期內哪些要素不能動？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D010",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "MP",
+    "表格計算"
+   ],
+   "type": "table",
+   "difficulty": 1,
+   "stem": "工坊在其他要素固定下，勞動投入量 L 與總產量 TP 如下表。第 3 位勞動的邊際產量 MP 為多少？",
+   "table": {
+    "columns": [
+     "L",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rows": [
+     [
+      "TP",
+      "8",
+      "20",
+      "30",
+      "36",
+      "38"
+     ]
+    ]
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 10,
+    "tolerance": 0
+   },
+   "explanation": "MP＝ΔTP÷ΔL。MP₃＝(TP₃－TP₂)÷(L₃－L₂)＝(30－20)÷(3－2)＝10。",
+   "hint": "MP＝ΔTP÷ΔL：先找出總產量的變化量，再除以勞動投入的變化量。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D011",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "AP",
+    "表格計算"
+   ],
+   "type": "table",
+   "difficulty": 1,
+   "stem": "已知工坊在其他要素固定下，L = 1～5 時 TP 依序為 8、20、30、36、38（如下表）。當 L = 4 時，平均產量 AP 為多少？",
+   "table": {
+    "columns": [
+     "L",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "rows": [
+     [
+      "TP",
+      "8",
+      "20",
+      "30",
+      "36",
+      "38"
+     ]
+    ]
+   },
+   "answer": {
+    "kind": "numeric",
+    "value": 9,
+    "tolerance": 0
+   },
+   "explanation": "AP = TP ÷ L = 36 ÷ 4 = 9。",
+   "hint": "AP 是平均每單位勞動的產量。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D012",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "AP",
+    "MP",
+    "AP與MP關係"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "如圖，原點至 TP 線上 B 點的連線恰與 TP 線相切。對應到下方的 AP、MP 曲線，此時下列何者成立？",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "上下兩張對齊勞動 L 軸的圖。上圖為 TP 曲線，標示 A 反曲點、B 點（原點連線與 TP 相切）、C 點（TP 最高）；下圖為 AP 與 MP 曲線，L1、L2、L3 三條虛線分別對應 A、B、C。"
+    }
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "MP 達到最大"
+    },
+    {
+     "id": "b",
+     "text": "AP 達到最大，且 AP = MP"
+    },
+    {
+     "id": "c",
+     "text": "TP 達到最大，且 MP = 0"
+    },
+    {
+     "id": "d",
+     "text": "AP = 0"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "AP 為原點至 TP 線上各點連線的斜率；MP 為 TP 線上各點的切線斜率。原點連線與 TP 線相切於 B 點時，連線斜率最大，AP 達最高，且 AP＝MP（MP 由上往下穿過 AP）。",
+   "hint": "AP 是哪一種斜率？MP 又是哪一種斜率？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D013",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產三階段",
+    "合理生產階段"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "如圖，依「生產三階段」（以 AP 最高點與 MP = 0 劃分），理性的生產者會在哪一段勞動投入量內生產？",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "上下兩張對齊勞動 L 軸的圖。上圖為 TP 曲線，標示 A 反曲點、B 點（原點連線與 TP 相切）、C 點（TP 最高）；下圖為 AP 與 MP 曲線，L1、L2、L3 三條虛線分別對應 A、B、C。"
+    }
+   ],
+   "options": [
+    {
+     "id": "a",
+     "text": "0 到 L1"
+    },
+    {
+     "id": "b",
+     "text": "L1 到 L2"
+    },
+    {
+     "id": "c",
+     "text": "L2 到 L3"
+    },
+    {
+     "id": "d",
+     "text": "L3 以後"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "生產三階段：第 I 階段到 AP 最高點（L2）為止；第 II 階段由 AP 最高點到 MP = 0（L3）；第 III 階段 MP < 0。理性生產者在第 II 階段生產，即 L2 到 L3。",
+   "hint": "先找出 AP 最高點與 MP = 0 的位置。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D014",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "報酬三階段",
+    "MP最大"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "「報酬三階段」中的第一階段（報酬遞增階段）在何處結束？",
+   "options": [
+    {
+     "id": "a",
+     "text": "MP 最大處（TP 的反曲點）"
+    },
+    {
+     "id": "b",
+     "text": "AP 最大處"
+    },
+    {
+     "id": "c",
+     "text": "MP = 0 處"
+    },
+    {
+     "id": "d",
+     "text": "AP = MP = 0 處"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "報酬三階段以 MP 劃分：MP 遞增為報酬遞增階段，到 MP 最大（TP 反曲點）結束；之後 MP 遞減但為正為報酬遞減；MP 為負為負報酬。注意與以 AP 最高點劃分的「生產三階段」區別。",
+   "hint": "報酬三階段看的是 MP 的變化。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D015",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "生產三階段",
+    "第三階段"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "在生產三階段的第 III 階段，MP 為負值，TP 會隨勞動增加而減少。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "MP＝0（TP 最高點）是生產第二、三階段的分界；進入第三階段後 MP＜0，增加勞動反而使 TP 下降，理性生產者不會在此階段生產。",
+   "hint": "MP 是 TP 的變化量。",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D016",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "人口論",
+    "馬爾薩斯",
+    "級數"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "依馬爾薩斯（Malthus）的人口論，在不加抑制的情況下，人口與糧食分別以何種方式增加？",
+   "options": [
+    {
+     "id": "a",
+     "text": "人口以算術級數增加，糧食以幾何級數增加"
+    },
+    {
+     "id": "b",
+     "text": "人口以幾何級數增加，糧食以算術級數增加"
+    },
+    {
+     "id": "c",
+     "text": "兩者都以幾何級數增加"
+    },
+    {
+     "id": "d",
+     "text": "兩者都以算術級數增加"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "馬爾薩斯假設人口以幾何級數（1、2、4、8…）增加，糧食只以算術級數（1、2、3、4…）增加；依其理論假設，長期可能出現糧食不足。",
+   "hint": "誰增加得比較快？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D017",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "人口論",
+    "積極抑制"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列何者屬於馬爾薩斯所說的「積極抑制」？",
+   "options": [
+    {
+     "id": "a",
+     "text": "晚婚"
+    },
+    {
+     "id": "b",
+     "text": "饑荒與疾病"
+    },
+    {
+     "id": "c",
+     "text": "維持單身"
+    },
+    {
+     "id": "d",
+     "text": "延後組成家庭"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "積極抑制是透過戰爭、饑荒、疾病等提高死亡率來抑制人口；晚婚、維持單身等以降低出生率為主的方式，屬於預防抑制。",
+   "hint": "積極抑制影響的是死亡率還是出生率？",
+   "sourceRef": null
+  },
+  {
+   "id": "CH04-D018",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "mode": "demo",
+   "status": "draft",
+   "conceptTags": [
+    "人口論",
+    "級數",
+    "計算"
+   ],
+   "type": "numeric",
+   "difficulty": 2,
+   "stem": "依馬爾薩斯的假設，人口每 25 年增加為原來的 2 倍。若第 0 年人口為 1 單位，100 年後人口為幾單位？",
+   "answer": {
+    "kind": "numeric",
+    "value": 16,
+    "tolerance": 0,
+    "unit": "單位"
+   },
+   "explanation": "100 年有 4 個 25 年：1 → 2 → 4 → 8 → 16，人口為 16 單位（幾何級數）。",
+   "hint": "100 年裡有幾次「每 25 年」？",
+   "sourceRef": null
+  }
+ ]
+}

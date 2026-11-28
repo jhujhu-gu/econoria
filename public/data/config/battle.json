@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "status": "provisional",
+  "note": "愛心制戰鬥（教師決策 2026-11-28，WORLD_LORE_AND_NAMING V1.0）。所有數值可調整。愛心只影響戰鬥演出與事件，不影響判分、獎勵、記憶修復或節點完整修復判定。",
+  "defaultMode": "adventure",
+  "modes": {
+    "adventure": {
+      "enabled": true,
+      "label": "一般冒險",
+      "maxHearts": 3,
+      "refillEachBattle": true,
+      "carryOverBetweenBattles": false,
+      "endOnZero": false,
+      "damagePerWrong": {
+        "normal": 1,
+        "guardian": 1,
+        "repair": 0,
+        "final": 1
+      },
+      "rescue": {
+        "enabled": true,
+        "restoreHearts": 2,
+        "costsAssets": false
+      },
+      "kibble": {
+        "allowed": true,
+        "healHearts": 1,
+        "maxUsesPerBattle": 2,
+        "allowInRepair": false
+      }
+    },
+    "challenge": {
+      "enabled": false,
+      "label": "挑戰試煉（預留，未開放入口）",
+      "maxHearts": 3,
+      "refillEachBattle": false,
+      "carryOverBetweenBattles": true,
+      "endOnZero": true,
+      "damagePerWrong": {
+        "normal": 1,
+        "guardian": 1,
+        "repair": 0,
+        "final": 1
+      },
+      "rescue": {
+        "enabled": false,
+        "restoreHearts": 0,
+        "costsAssets": false
+      },
+      "kibble": {
+        "allowed": true,
+        "healHearts": 1,
+        "maxUsesPerBattle": 2,
+        "allowInRepair": false
+      },
+      "affectsLearningProgress": false,
+      "note": "未來：跨戰鬥保留愛心、歸零結束本次挑戰、挑戰專屬成就與徽章；失敗不影響既有學習成果與一般冒險進度。"
+    }
+  },
+  "kibble": {
+    "itemId": "cat-kibble",
+    "starterCount": 3
+  },
+  "guidance": {
+    "enabled": true,
+    "consecutiveWrong": 2,
+    "repeatEvery": 2,
+    "showHint": true,
+    "healsHearts": false,
+    "priority": "rescue-first",
+    "messages": [
+      "連錯兩題沒關係，先停一下，把解析看清楚再往下。",
+      "卡住的時候，回到定義想一想，通常就能找到方向。",
+      "錯誤是線索。對照解析，找出自己是在哪一步想岔了。"
+    ]
+  }
+}

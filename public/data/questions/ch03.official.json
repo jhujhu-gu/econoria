@@ -1,0 +1,1724 @@
+{
+ "schemaVersion": 1,
+ "note": "由 convert-bank.mjs 自主題庫產生；僅含 overlay 核准公開（publish=student & published）的題目。請勿手動編輯。",
+ "questions": [
+  {
+   "id": "c3_01",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費組合調整"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "阿凱放學買鹹酥雞和珍珠奶茶，他算出花在鹹酥雞的最後一元帶來的邊際效用是 4，花在珍奶的最後一元是 6。若預算不變，阿凱想讓總效用變大，應該",
+   "options": [
+    {
+     "id": "a",
+     "text": "多買鹹酥雞、少買珍奶"
+    },
+    {
+     "id": "b",
+     "text": "少買鹹酥雞、多買珍奶"
+    },
+    {
+     "id": "c",
+     "text": "兩樣都多買"
+    },
+    {
+     "id": "d",
+     "text": "維持原本的組合"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "珍奶每一元的邊際效用（6）大於鹹酥雞（4），把錢從鹹酥雞移到珍奶，總效用會增加，直到兩者每一元的邊際效用相等。",
+   "hint": "比較最後一元花在兩種商品上帶來的效用。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_01",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "642dda3a7664e9ec",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_02",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "免費資源分配",
+    "總效用最大"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "露營時，小雯有 6 瓶礦泉水可以用來飲用、煮泡麵和洗手，每一瓶水用在各用途的邊際效用如下表。為了讓總效用最大，她應該如何分配？<div class=\"tblwrap\"><table class=\"q\"><tr><th>用途</th><th>第 1 瓶</th><th>第 2 瓶</th><th>第 3 瓶</th><th>第 4 瓶</th></tr><tr><td>飲用</td><td>12</td><td>9</td><td>7</td><td>3</td></tr><tr><td>煮泡麵</td><td>10</td><td>7</td><td>4</td><td>2</td></tr><tr><td>洗手</td><td>7</td><td>4</td><td>2</td><td>1</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "飲用 3 瓶、煮泡麵 2 瓶、洗手 1 瓶"
+    },
+    {
+     "id": "b",
+     "text": "飲用 4 瓶、煮泡麵 2 瓶"
+    },
+    {
+     "id": "c",
+     "text": "飲用 2 瓶、煮泡麵 2 瓶、洗手 2 瓶"
+    },
+    {
+     "id": "d",
+     "text": "飲用 3 瓶、煮泡麵 3 瓶"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "不必付代價時，從 MU 最大的依序挑：12、10、9、7、7、7，此時三種用途的 MU 都等於 7，總效用最大＝12＋9＋7＋10＋7＋7＝52。",
+   "hint": "依各用途的邊際效用由高到低分配六瓶水。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_02",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "451a2c10b6a1223a",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_03",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費者均衡計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "小林只買 X、Y 兩種財貨。已知 P<sub>X</sub>＝15 元、MU<sub>X</sub>＝60，P<sub>Y</sub>＝25 元。若小林已達消費者均衡，則 MU<sub>Y</sub> 與貨幣的邊際效用 MU<sub>m</sub> 分別為",
+   "options": [
+    {
+     "id": "a",
+     "text": "100、4"
+    },
+    {
+     "id": "b",
+     "text": "60、4"
+    },
+    {
+     "id": "c",
+     "text": "100、0.25"
+    },
+    {
+     "id": "d",
+     "text": "40、4"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "均衡時 MU<sub>X</sub>/P<sub>X</sub>＝MU<sub>Y</sub>/P<sub>Y</sub>＝MU<sub>m</sub>：60÷15＝4，所以 MU<sub>m</sub>＝4，MU<sub>Y</sub>＝4×25＝100。",
+   "hint": "先用已知商品的邊際效用除以價格。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_03",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "637752b26f3c40f8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_04",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "免費財貨",
+    "總效用最大"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "百貨公司週年慶有免費試吃水餃。若小廷是理性的消費者，在其他條件不變下，他會試吃到什麼時候為止？",
+   "options": [
+    {
+     "id": "a",
+     "text": "試吃水餃的邊際效用達到最大時"
+    },
+    {
+     "id": "b",
+     "text": "總效用開始遞增時"
+    },
+    {
+     "id": "c",
+     "text": "邊際效用降到 0 時"
+    },
+    {
+     "id": "d",
+     "text": "平均效用等於邊際效用時"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "免費時不用考慮價格，只要 MU＞0 總效用就會增加；MU＝0 時總效用最大，再吃就是負效用。",
+   "hint": "思考額外一單位不增加滿足時的情況。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_04",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "0f61683db301aaa5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_06",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費者均衡"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "消費者達到均衡時，購買的每一種財貨，其邊際效用都會相等。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "要相等的是「每一元的邊際效用」MU/P，不是 MU 本身；價格不同的財貨，MU 通常不相等。",
+   "hint": "均衡時比較的是每單位商品還是每一元支出？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_06",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "ddc477877de631ab",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_10",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "單件剩餘計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "小薰心中最多願意花 450 元買一副藍牙耳機，最後在網拍用 380 元買到。小薰這次的消費者剩餘是",
+   "options": [
+    {
+     "id": "a",
+     "text": "70 元"
+    },
+    {
+     "id": "b",
+     "text": "380 元"
+    },
+    {
+     "id": "c",
+     "text": "450 元"
+    },
+    {
+     "id": "d",
+     "text": "830 元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "消費者剩餘＝願付 450－實付 380＝70 元。",
+   "hint": "比較最高願付金額和實付金額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_10",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 1,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "197616fd72f69f4a",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_12",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "價格變動"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "在其他條件不變下，若某財貨的市價下跌，對消費者剩餘的影響，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "消費者剩餘增加"
+    },
+    {
+     "id": "b",
+     "text": "消費者剩餘減少"
+    },
+    {
+     "id": "c",
+     "text": "消費者剩餘不變，只有需求量增加"
+    },
+    {
+     "id": "d",
+     "text": "實際支付的金額一定增加"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "價格下跌，價格線往下移，需求線、價格線與縱軸圍成的面積變大，消費者剩餘增加；實際支付金額會不會增加要看需求彈性，不一定。",
+   "hint": "想像需求線不變時，價格線向下移動。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_12",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "5de820d0effde9c0",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_13",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "剩餘定義"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "消費者剩餘是消費者心理上的滿足，並不是消費者真的多拿到一筆錢。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "消費者剩餘是「願付」與「實付」的差額，屬於主觀感受，不是實際收到的金錢。",
+   "hint": "區分心理上的額外利益和實際收到的金錢。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_13",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "是非",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "a43a7ab6a557fdce",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_15",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾法則",
+    "家庭支出比例"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "阿嬤家這幾年收入變多了。依照恩格爾的觀察，下列哪一筆開銷佔全家收入的比重最可能變大？",
+   "options": [
+    {
+     "id": "a",
+     "text": "買米、買菜的錢"
+    },
+    {
+     "id": "b",
+     "text": "買衣服的錢"
+    },
+    {
+     "id": "c",
+     "text": "孫子的補習費和全家出遊的花費"
+    },
+    {
+     "id": "d",
+     "text": "房租和瓦斯費"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "所得愈高，糧食支出比例愈低、文化支出（教育娛樂）比例愈高，衣服、住宅、燃料等一般支出比例大致不變。",
+   "hint": "留意題目問的是支出比重而非金額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_15",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "73f4154e33ba56c5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_17",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾係數",
+    "生活水準"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "小美家吃飯的開銷佔全家收入的比重比小華家高，所以小美家的生活比較寬裕。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "吃飯（糧食）開銷佔收入比重愈高，恩格爾係數愈大，生活水準愈低，所以小美家反而較不寬裕。",
+   "hint": "依課本的恩格爾法則判斷糧食支出比重與生活水準的關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_17",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "是非",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "aaf5395a99cc82fa",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_18",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾係數",
+    "生活水準"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某國統計發現，十年來家庭花在吃的比重由 30% 降為 22%。這個變化最可能表示",
+   "options": [
+    {
+     "id": "a",
+     "text": "國民生活水準提高"
+    },
+    {
+     "id": "b",
+     "text": "糧食價格大幅上漲"
+    },
+    {
+     "id": "c",
+     "text": "所得分配變得更平均"
+    },
+    {
+     "id": "d",
+     "text": "教育娛樂支出佔所得的比例下降"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "恩格爾係數下降，表示糧食支出佔所得比例變小，生活水準提高。係數不能看出所得分配是否平均。",
+   "hint": "比較前後糧食支出所占的比率。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_18",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "b08ae0cbcaf93f56",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_20",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者權利",
+    "求償權"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "小安網購外套，收到後發現衣服有破洞，她依法要求店家退貨並負擔運費。這是行使消費者的哪一種權利？",
+   "options": [
+    {
+     "id": "a",
+     "text": "選擇的權利"
+    },
+    {
+     "id": "b",
+     "text": "求償的權利"
+    },
+    {
+     "id": "c",
+     "text": "求知的權利"
+    },
+    {
+     "id": "d",
+     "text": "表達意見的權利"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "交易受到損害時要求合理賠償，屬於尼克森總統提出的「求償的權利」。",
+   "hint": "交易受損後要求補救，屬於哪一類權利？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_20",
+    "ch": "c3",
+    "sec": "3-6",
+    "type": "選擇",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "08aafd6230dc88ab",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_24",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者主權"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "消費者主權是指廠商依照自己的偏好決定生產什麼，消費者只能被動接受。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "消費者主權是消費者透過貨幣購買力主導經濟活動，廠商要以消費者偏好作為生產依據。",
+   "hint": "想想市場生產方向如何受到購買選擇影響。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_24",
+    "ch": "c3",
+    "sec": "3-6",
+    "type": "是非",
+    "d": 1,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "578c8f37e61e13f5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_004",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費者均衡計算",
+    "預算限制"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知 X、Y、Z 三種財貨的價格分別為 10 元、5 元及 3 元，其邊際效用如下表所示；若某甲以 44 元支出，要獲得總效用最大，則其對 X、Y、Z 這三種財貨的最佳購買組合應分別為多少單位？<div class=\"tblwrap\"><table class=\"q\"><tr><th>財貨＼消費量</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>X 的 MU</td><td>30</td><td>20</td><td>15</td><td>12</td></tr><tr><td>Y 的 MU</td><td>25</td><td>15</td><td>10</td><td>7</td></tr><tr><td>Z 的 MU</td><td>20</td><td>12</td><td>6</td><td>2</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "2、3、3"
+    },
+    {
+     "id": "b",
+     "text": "3、2、1"
+    },
+    {
+     "id": "c",
+     "text": "2、4、1"
+    },
+    {
+     "id": "d",
+     "text": "3、1、3"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MU/P：X 為 3、2、1.5、1.2；Y 為 5、3、2、1.4；Z 為 6.67、4、2、0.67。X 2、Y 3、Z 3 時三者都等於 2，支出 10×2＋5×3＋3×3＝44 元。",
+   "hint": "比較 MU/P，並檢查各組合的總支出。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_004",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "6377a92f5aa7936d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_015",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費組合調整"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "若 MU<sub>X</sub>/P<sub>X</sub> ＜ MU<sub>Y</sub>/P<sub>Y</sub>，表示最後一元花在 X 財貨所產生的效用大於花在 Y 財貨所獲得的效用。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "最後一元花在X所產生的效用「小於」花在Y所獲得的效用。",
+   "hint": "依不等號判斷哪一種財貨每元效用較高。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_015",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "75b5dad50014ac69",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_026",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費組合調整"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設大仁同時消費 X 財及 Y 財，若 1×MU<sub>X</sub>/P<sub>X</sub>＝2×MU<sub>Y</sub>/P<sub>Y</sub>，為追求最大滿足，他應該",
+   "options": [
+    {
+     "id": "a",
+     "text": "多買X，少買Y"
+    },
+    {
+     "id": "b",
+     "text": "多買X，多買Y"
+    },
+    {
+     "id": "c",
+     "text": "少買X，多買Y"
+    },
+    {
+     "id": "d",
+     "text": "維持現有的消費組合"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MUX/PX 是 MUY/PY 的 2 倍，X 財每一元的 MU 較大，應多買 X、少買 Y。",
+   "hint": "先將等式化為兩種財貨每元效用的比較。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_026",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "edited": true
+   },
+   "contentHash": "1db6b81180b8adbe",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_030",
+   "revision": 2,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "每元邊際效用",
+    "消費者均衡計算",
+    "預算限制"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設老王有 20 元的所得可供消費，其消費 X 財與 Y 財的邊際效用如下表所示。已知 P<sub>X</sub>＝2，P<sub>Y</sub>＝3，則老王為獲得最大滿足，對 X 財與 Y 財的購買量應分別為多少？<div class=\"tblwrap\"><table class=\"q\"><tr><th>數量</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>X 財 MU</td><td>15</td><td>12</td><td>10</td><td>8</td><td>6</td></tr><tr><td>Y 財 MU</td><td>24</td><td>21</td><td>16</td><td>12</td><td>8</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "X＝1，Y＝6"
+    },
+    {
+     "id": "b",
+     "text": "X＝3，Y＝5"
+    },
+    {
+     "id": "c",
+     "text": "X＝5，Y＝4"
+    },
+    {
+     "id": "d",
+     "text": "X＝4，Y＝4"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "MUx/Px依序為 7.5、6、5、4、3；MUy/Py 依序為 8、7、5.3、4、2.7。X＝4、Y＝4 時兩者都等於 4，支出 2×4＋3×4＝20 元剛好用完。",
+   "explanationSource": "overlay-override",
+   "hint": "先排除超過預算的組合，再比較邊際效用。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_030",
+    "ch": "c3",
+    "sec": "3-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "7beb078686e86876",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c3_036",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "需求函數",
+    "三角形面積"
+   ],
+   "type": "numeric",
+   "difficulty": 2,
+   "stem": "假設正男對壽司的需求函數為 Q<sub>d</sub>＝120－3P，當 P＝30 時，則正男的消費者剩餘為<span class=\"blank\"></span>元。",
+   "answer": {
+    "kind": "numeric",
+    "value": 150,
+    "tolerance": 0
+   },
+   "explanation": "P＝30 時 Q＝30；Q＝0 時 P＝40。CS＝(40－30)×30÷2＝150。",
+   "hint": "先求價格截距與市場價格下的需求量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_036",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "計算",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "b45d6ed71be15a47",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_039",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "需求函數",
+    "三角形面積"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知消費者對某財貨的需求函數為 Q<sub>d</sub>＝300－20P，若該財貨的市場價格為 10 元，則消費者剩餘為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "50元"
+    },
+    {
+     "id": "b",
+     "text": "250元"
+    },
+    {
+     "id": "c",
+     "text": "150元"
+    },
+    {
+     "id": "d",
+     "text": "100元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "P＝10 時 Q＝100；Q＝0 時 P＝15。CS＝(15－10)×100÷2＝250。",
+   "hint": "找需求量為零時的價格，再求三角形面積。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_039",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "50c8ae27d7ab25d2",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_040",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "需求表計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知旺伯對花捲的需求表如下；請問當一個花捲的市價為 15 元時，旺伯購買 3 個花捲的消費者剩餘為多少元？<div class=\"tblwrap\"><table class=\"q\"><tr><th>價格</th><th>20</th><th>18</th><th>15</th><th>11</th><th>6</th></tr><tr><td>需求量</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "1元"
+    },
+    {
+     "id": "b",
+     "text": "8元"
+    },
+    {
+     "id": "c",
+     "text": "16元"
+    },
+    {
+     "id": "d",
+     "text": "3元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "CS＝(20＋18＋15)－15×3＝8。",
+   "hint": "將前三個花捲的願付金額相加，再扣除實付。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_040",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "742c3ee957e1bf2a",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_046",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "單件剩餘計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "安妮在百貨公司看上一件輕盈又具時尚感的羽絨衣，心想：若一件售價2,500元，我就買。結果羽絨衣售價為2,000元，安妮立刻買下這件羽絨衣。請問安妮的消費者剩餘為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "2,000元"
+    },
+    {
+     "id": "b",
+     "text": "2,200元"
+    },
+    {
+     "id": "c",
+     "text": "4,500元"
+    },
+    {
+     "id": "d",
+     "text": "500元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "CS = 2,500 − 2,000 = 500（元）。",
+   "hint": "使用願付與實付的差額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_046",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "c4425ac3db4bcf41",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_047",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "需求表計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設小琪對車輪餅的需求如下表所示，當車輪餅的價格為每單位 10 元時，消費者心裡願付的金額與消費者剩餘分別為<div class=\"tblwrap\"><table class=\"q\"><tr><th>P</th><th>20</th><th>15</th><th>10</th></tr><tr><td>Q</td><td>1</td><td>3</td><td>6</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "80、20元"
+    },
+    {
+     "id": "b",
+     "text": "60、10元"
+    },
+    {
+     "id": "c",
+     "text": "60、15元"
+    },
+    {
+     "id": "d",
+     "text": "50、15元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "消費者心裡願付的金額 = 20 × 1 + 15 × (3 − 1) + 10 × (6 − 3) = 80；消費者剩餘 = 80 − 6 × 10 = 20。",
+   "hint": "先由需求量的增量求各批商品的願付金額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_047",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "8b4437abf17242d0",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_049",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "剩餘定義"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "若小武購買20單位商品的實際支出為100元，消費者剩餘為30元，則小武對這些商品心裡所願付的金額為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "90元"
+    },
+    {
+     "id": "b",
+     "text": "130元"
+    },
+    {
+     "id": "c",
+     "text": "100元"
+    },
+    {
+     "id": "d",
+     "text": "190元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "30 = 心裡願付金額 − 100 ⇒ 心裡願付金額 = 130（元）。",
+   "hint": "將剩餘公式移項，求原本願付金額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_049",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "2d9629a2a59a78d8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_050",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "需求函數",
+    "三角形面積"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知某財貨的需求函數為P = 100 − Q，當P = 60時，消費者剩餘為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "60元"
+    },
+    {
+     "id": "b",
+     "text": "600元"
+    },
+    {
+     "id": "c",
+     "text": "800元"
+    },
+    {
+     "id": "d",
+     "text": "900元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "Q＝100－60＝40；需求線縱軸截距為 100，CS＝½×(100－60)×40＝800。",
+   "hint": "代入價格求需求量，找出三角形底與高。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_050",
+    "ch": "c3",
+    "sec": "3-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "d4997a13dc088819",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_055",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾法則",
+    "家庭支出比例"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "有關家庭消費定律的說明，下列何者有誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "不論所得高低，家庭對燃料等一般支出佔家庭總所得的比例通常不變"
+    },
+    {
+     "id": "b",
+     "text": "家庭所得愈高，家庭對娛樂等文化支出佔家庭總所得的比例通常愈高"
+    },
+    {
+     "id": "c",
+     "text": "家庭消費定律亦可稱為恩格爾法則"
+    },
+    {
+     "id": "d",
+     "text": "恩格爾係數提高，表示所得分配變得更平均"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "D：恩格爾係數提高，表示生活水準降低。",
+   "hint": "恩格爾係數能否直接反映所得分配？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_055",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "e26ade8085d38420",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_057",
+   "revision": 2,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾法則",
+    "家庭支出比例"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "以下有關「家庭消費定律」的敘述，何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "家庭所得愈高，文化支出佔家庭總所得的比例愈高"
+    },
+    {
+     "id": "b",
+     "text": "家庭所得愈低，糧食支出佔家庭總所得的比例愈高"
+    },
+    {
+     "id": "c",
+     "text": "全國首富的恩格爾係數應該偏高"
+    },
+    {
+     "id": "d",
+     "text": "住宅及交通支出佔家庭總所得的比例，無論所得高低，比例通常不變"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "C：應該偏低。\n恩格爾係數=糧食支出佔家庭總所得的比例。恩格爾係數愈高，生活水準愈低。",
+   "explanationSource": "overlay-override",
+   "hint": "恩格爾法則指出不同類型支出佔家庭總所得比例的不同。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_057",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "963f27db335b4ce5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c3_058",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "恩格爾係數",
+    "係數計算",
+    "生活水準"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "小羅家年所得為 100 萬元，每年的糧食支出 70 萬元；小珠家年所得為 300 萬元，每年的糧食支出 150 萬元。依據恩格爾法則，下列敘述哪些正確？①小羅家的生活水準較小珠家高　②小羅家的恩格爾係數為 0.7　③小珠家的恩格爾係數為 0.8　④小珠家的生活水準較小羅家高",
+   "options": [
+    {
+     "id": "a",
+     "text": "①②"
+    },
+    {
+     "id": "b",
+     "text": "②④"
+    },
+    {
+     "id": "c",
+     "text": "①③"
+    },
+    {
+     "id": "d",
+     "text": "③④"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "小羅家 70/100＝0.7，小珠家 150/300＝0.5，小珠家生活水準較高。",
+   "hint": "各自以糧食支出除以所得，再比較係數。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_058",
+    "ch": "c3",
+    "sec": "3-5",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "c625dc4bee9d3a4f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_066",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者權利",
+    "表達意見權"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "顧客向餐廳訂位後，臨時取消而未通知餐廳，是彰顯消費者選擇的權利"
+    },
+    {
+     "id": "b",
+     "text": "餐廳業者請顧客在用餐後填寫問卷，是尊重消費者表達意見的權利"
+    },
+    {
+     "id": "c",
+     "text": "消費者主權是指廠商根據經營者的需求，主導消費者的消費偏好"
+    },
+    {
+     "id": "d",
+     "text": "消費者保護會是台灣目前成效頗佳的民間消費者保護團體"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "業者請顧客填寫問卷，是提供消費者表達意見的管道，因此 B 正確。消費者主權強調消費者的購買選擇影響生產方向，而不是由廠商主導偏好。",
+   "explanationSource": "overlay",
+   "hint": "思考填寫問卷能讓消費者做什麼。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_066",
+    "ch": "c3",
+    "sec": "3-6",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "5bfe964a3187e8cc",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_068",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者權利",
+    "求償權"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "消費者買到黑心電池，發生手機爆炸事件，向廠商要求賠償，這說明消費者擁有哪一種權利？",
+   "options": [
+    {
+     "id": "a",
+     "text": "選擇"
+    },
+    {
+     "id": "b",
+     "text": "求償"
+    },
+    {
+     "id": "c",
+     "text": "表達意見"
+    },
+    {
+     "id": "d",
+     "text": "求知"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "消費者因商品瑕疵受到損害而向廠商要求賠償，直接對應求償的權利，因此選 B。",
+   "explanationSource": "overlay",
+   "hint": "區分事故發生前的安全保障與事後要求賠償。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_068",
+    "ch": "c3",
+    "sec": "3-6",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "24897ac1471169a2",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c3_070",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者權利",
+    "求知權"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "因應食安問題日趨嚴重，消保官要求廠商所販售之油品如橄欖油、沙拉油等必須標示成份與原產地，如標示不實，可依食品安全衛生管理法處以罰款；上述情形表示消費者有何種權利？",
+   "options": [
+    {
+     "id": "a",
+     "text": "選擇"
+    },
+    {
+     "id": "b",
+     "text": "表達意見"
+    },
+    {
+     "id": "c",
+     "text": "求知"
+    },
+    {
+     "id": "d",
+     "text": "求償"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "商品標示使消費者能了解成分及原產地，取得作出消費決策所需資訊，直接對應求知的權利，因此選 C。",
+   "explanationSource": "overlay",
+   "hint": "成分和原產地標示提供消費者哪一類資訊？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c3_070",
+    "ch": "c3",
+    "sec": "3-6",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "174d6b98b2e3e2fd",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "CH03-NEW-001",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "消費者權利",
+    "求安全權"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "小晴挑選電熱水壺時，希望產品在正常使用下不會漏電或造成燙傷。這主要涉及消費者哪一項權利？",
+   "options": [
+    {
+     "id": "a",
+     "text": "求安全的權利"
+    },
+    {
+     "id": "b",
+     "text": "求償的權利"
+    },
+    {
+     "id": "c",
+     "text": "表達意見的權利"
+    },
+    {
+     "id": "d",
+     "text": "選擇的權利"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "正常使用商品時免於不合理的安全危害，屬於求安全的權利。",
+   "hint": "題目重點是避免商品造成傷害。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "4ecead74784f7744",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "CH03-REV-c3_027",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "總效用最大",
+    "邊際效用"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "運動飲料免費，總效用如表。在總效用達到最大值的情況下，最多可喝幾瓶？ <table><thead><tr><th>瓶數</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr></thead><tbody><tr><td>總效用</td><td>8</td><td>16</td><td>22</td><td>25</td><td>25</td><td>20</td><td>15</td></tr></tbody></table>",
+   "options": [
+    {
+     "id": "a",
+     "text": "4瓶"
+    },
+    {
+     "id": "b",
+     "text": "5瓶"
+    },
+    {
+     "id": "c",
+     "text": "6瓶"
+    },
+    {
+     "id": "d",
+     "text": "7瓶"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "第4、5瓶的TU皆為25，第5瓶MU＝0；第6瓶TU下降，因此最大消費量為5瓶。",
+   "hint": "比較相鄰消費量的總效用。",
+   "status": "published",
+   "textFormat": "html-subset",
+   "mode": "official",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json",
+    "derivedFrom": "c3_027"
+   },
+   "contentHash": "bdd8ea3846d484e5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "CH03-QA-G001",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "消費者剩餘",
+    "三角形面積"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖，當價格為10元、購買20單位時，消費者剩餘是多少元？",
+   "answer": {
+    "kind": "numeric",
+    "value": 100,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "CS＝(20－10)×20÷2＝100。",
+   "hint": "找出需求線與價格線間的三角形。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch03/consumer-surplus-quiz.svg",
+     "alt": "需求線由縱軸20往右下，B點對應價格10與數量20。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "2b86780ada7d3bbc",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  }
+ ]
+}

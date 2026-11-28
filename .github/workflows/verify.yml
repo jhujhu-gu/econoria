@@ -1,0 +1,17 @@
+name: Verify build (no deploy)
+# 不發布：只做真正的 Vite 建置驗證（npm ci / npm install + npm run build），並上傳公開版 dist 供檢查
+on:
+  workflow_dispatch:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - run: npm test
+      - run: npm run validate:data
+      - run: npm run build

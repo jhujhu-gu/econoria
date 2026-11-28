@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "econoria/game-only-questions.schema.json",
+  "title": "ECONORIA 遊戲專用新增題（私人題源）",
+  "description": "不寫回主題庫的遊戲新增題。正本：07_題庫與出題系統/遊戲專用題庫/game-only-questions.json。核准規則與主題庫題相同（逐題）。",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "question",
+          "publish",
+          "gameStatus"
+        ],
+        "properties": {
+          "question": {
+            "$ref": "question-file.schema.json#/$defs/question"
+          },
+          "derivedFrom": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publish": {
+            "enum": [
+              "hold",
+              "student"
+            ]
+          },
+          "gameStatus": {
+            "enum": [
+              "draft",
+              "reviewed",
+              "published",
+              "retired"
+            ]
+          },
+          "publishCategory": {
+            "enum": [
+              "practice",
+              "public-past-exam",
+              "school-exam-finished"
+            ]
+          },
+          "reviewedBy": {
+            "type": "string"
+          },
+          "reviewedAt": {
+            "type": "string"
+          },
+          "recommendation": {
+            "enum": [
+              "approve",
+              "revise",
+              "reject",
+              "defer"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

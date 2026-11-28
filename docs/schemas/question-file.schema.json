@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "econoria/question-file.schema.json",
+  "title": "ECONORIA 遊戲題庫檔（每章一檔）",
+  "description": "依 QUESTION_BANK_SCHEMA.md v0.1；mode、textFormat、origin、answer.unit、explanationSource 為向下相容的擴充欄位。",
+  "type": "object",
+  "required": ["schemaVersion", "questions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "note": { "type": "string" },
+    "questions": { "type": "array", "items": { "$ref": "#/$defs/question" } }
+  },
+  "$defs": {
+    "option": { "type": "object", "required": ["id", "text"], "properties": { "id": { "type": "string", "minLength": 1 }, "text": { "type": "string", "minLength": 1 } }, "additionalProperties": false },
+    "answer": {
+      "oneOf": [
+        { "type": "object", "required": ["kind", "optionId"], "properties": { "kind": { "const": "option" }, "optionId": { "type": "string" } }, "additionalProperties": false },
+        { "type": "object", "required": ["kind", "value", "tolerance"], "properties": { "kind": { "const": "numeric" }, "value": { "type": "number" }, "tolerance": { "type": "number", "minimum": 0 }, "unit": { "type": "string" } }, "additionalProperties": false }
+      ]
+    },
+    "question": {
+      "type": "object",
+      "required": ["id", "revision", "chapter", "section", "conceptTags", "type", "difficulty", "stem", "answer", "explanation", "status"],
+      "properties": {
+        "id": { "type": "string", "description": "永久唯一。主題庫題目沿用原 ID（如 c4_017）；示範題為 CH04-Dxxx" },
+        "revision": { "type": "integer", "minimum": 1 },
+        "chapter": { "type": "string", "pattern": "^CH\\d{2}$" },
+        "section": { "type": ["string", "null"], "description": "第一季白名單：CH03-03(-01/-02)、CH03-04～06、CH04-01～06、CH05-01～03(子節)、CH06-01～03(子節)、CH07-01-01、CH07-01-02" },
+        "conceptTags": { "type": "array", "items": { "type": "string" } },
+        "type": { "enum": ["single_choice", "true_false", "error_spot", "numeric", "table", "graph"] },
+        "difficulty": { "enum": [1, 2, 3] },
+        "stem": { "type": "string", "minLength": 1 },
+        "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/option" } },
+        "answer": { "$ref": "#/$defs/answer" },
+        "explanation": { "type": "string", "minLength": 1 },
+        "hint": { "type": "string" },
+        "media": { "type": "array", "items": { "type": "object", "required": ["kind", "src", "alt"], "properties": { "kind": { "const": "svg" }, "src": { "type": "string", "pattern": "^assets/economics/" }, "alt": { "type": "string", "minLength": 1 } }, "additionalProperties": false } },
+        "table": { "type": "object", "required": ["columns", "rows"], "properties": { "columns": { "type": "array", "items": { "type": "string" } }, "rows": { "type": "array", "items": { "type": "array", "items": { "type": "string" } } } } },
+        "sourceRef": { "type": ["string", "null"], "description": "只存在於私人審閱檔；公開匯出移除" },
+        "status": { "enum": ["draft", "reviewed", "published", "retired"] },
+        "mode": { "enum": ["demo", "official"] },
+        "textFormat": { "enum": ["plain", "html-subset"], "description": "html-subset 允許：sub sup p br table tbody thead tr td th span.blank div.tblwrap" },
+        "origin": { "type": "object", "description": "主題庫來源：bank、id、ch、sec、type、d、lv、pts 等" },
+        "explanationSource": { "const": "overlay" }
+      }
+    }
+  }
+}

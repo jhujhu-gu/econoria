@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "provider": "firebase",
+  "sdkVersion": "10.14.1",
+  "note": "雲端驗收版（只在本機 localhost 使用）。只含 Web SDK 公開初始化參數，不是密碼。",
+  "firebase": {
+    "apiKey": "AIzaSyAXykbPx_HJ6YUhrgVr6QYE3ydmQSZvcag",
+    "authDomain": "econoria.firebaseapp.com",
+    "projectId": "econoria",
+    "appId": "1:543147120068:web:16d3371ee2f1f4ad7c4091"
+  },
+  "emulator": null,
+  "allowGuest": false,
+  "allowPlayWhilePending": true,
+  "allowGuestImport": false,
+  "syncDebounceMs": 8000,
+  "battleSyncDebounceMs": 120000
+}

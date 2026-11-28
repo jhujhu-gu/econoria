@@ -1,0 +1,3102 @@
+{
+ "schemaVersion": 1,
+ "note": "MVP-05.0.1 合成驗收題：只在教師測試版加上 ?synthetic=1 時載入；公開學生版建置會刪除本檔。",
+ "questions": [
+  {
+   "id": "SYN-CH03-03-1",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-03-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03031",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-03-2",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-03-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03032",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-03-3",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-03-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03033",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-03-4",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-03-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03034",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-04-1",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-04-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03041",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-04-2",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-04-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03042",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-04-3",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-04-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03043",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-04-4",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-04",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-04-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03044",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-05-1",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-05-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03051",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-05-2",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-05-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03052",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-05-3",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-05-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03053",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-05-4",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-05",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-05-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03054",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-06-1",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-06-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03061",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-06-2",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-06-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03062",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-06-3",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-06-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03063",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH03-06-4",
+   "revision": 1,
+   "chapter": "CH03",
+   "section": "CH03-06",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH03-06-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch03064",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-01-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-01-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04011",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-01-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-01-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04012",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-01-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-01-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04013",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-01-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-01-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04014",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-02-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-02-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04021",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-02-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-02-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04022",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-02-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-02-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04023",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-02-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-02-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04024",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-03-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-03-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04031",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-03-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-03-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04032",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-03-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-03-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04033",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-03-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-03-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04034",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-04-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-04-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04041",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-04-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-04-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04042",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-04-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-04-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04043",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-04-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-04-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04044",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-05-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-05-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04051",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-05-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-05-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04052",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-05-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-05-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04053",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-05-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-05-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04054",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-06-1",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-06-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04061",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-06-2",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-06-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04062",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-06-3",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-06-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04063",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH04-06-4",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH04-06-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch04064",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-01-1",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-01-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05011",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-01-2",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-01-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05012",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-01-3",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-01-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05013",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-01-4",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-01-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05014",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-02-1",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-02-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05021",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-02-2",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-02-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05022",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-02-3",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-02-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05023",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-02-4",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-02-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05024",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-03-1",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-03-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05031",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-03-2",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-03-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05032",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-03-3",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-03-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05033",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH05-03-4",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH05-03-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch05034",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-01-1",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-01-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06011",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-01-2",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-01-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06012",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-01-3",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-01-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06013",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-01-4",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-01-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06014",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-02-1",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-02-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06021",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-02-2",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-02-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06022",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-02-3",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-02-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06023",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-02-4",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-02-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06024",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-03-1",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-03-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06031",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-03-2",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-03-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06032",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-03-3",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-03-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06033",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH06-03-4",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH06-03-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch06034",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-01-1",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-01-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701011",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-01-2",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-01-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701012",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-01-3",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-01-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701013",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-01-4",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-01",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-01-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701014",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-02-1",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-02-1】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701021",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-02-2",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-02-2】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "正確"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701022",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-02-3",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "合成觀念1"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-02-3】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "正確"
+    },
+    {
+     "id": "d",
+     "text": "錯誤選項 D"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701023",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  },
+  {
+   "id": "SYN-CH07-01-02-4",
+   "revision": 1,
+   "chapter": "CH07",
+   "section": "CH07-01-02",
+   "conceptTags": [
+    "合成觀念2"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "【合成驗收題 CH07-01-02-4】這是雲端驗收用的測試題，不是經濟學內容。請選擇標示「正確」的選項。",
+   "options": [
+    {
+     "id": "a",
+     "text": "錯誤選項 A"
+    },
+    {
+     "id": "b",
+     "text": "錯誤選項 B"
+    },
+    {
+     "id": "c",
+     "text": "錯誤選項 C"
+    },
+    {
+     "id": "d",
+     "text": "正確"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "合成驗收題：用來測試作答紀錄、題目分析與問題回報的流程，沒有教學內容。",
+   "hint": "找寫著「正確」的選項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "contentHash": "synch0701024",
+   "origin": {
+    "source": "synthetic-validation"
+   }
+  }
+ ]
+}

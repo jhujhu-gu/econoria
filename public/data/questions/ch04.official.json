@@ -1,0 +1,2634 @@
+{
+ "schemaVersion": 1,
+ "note": "由 convert-bank.mjs 自主題庫產生；僅含 overlay 核准公開（publish=student & published）的題目。請勿手動編輯。",
+ "questions": [
+  {
+   "id": "c4_002",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產效用",
+    "形式效用",
+    "商業生產"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "商業生產可以創增的效用，不包括下列何者？",
+   "options": [
+    {
+     "id": "a",
+     "text": "空間效用"
+    },
+    {
+     "id": "b",
+     "text": "時間效用"
+    },
+    {
+     "id": "c",
+     "text": "形式效用"
+    },
+    {
+     "id": "d",
+     "text": "產權效用"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "商業生產創造地域（空間）、時間及產權效用；改變財貨形態屬形式生產。",
+   "explanationSource": "overlay",
+   "hint": "想想商業流通是否改變商品的形態。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_002",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "26202757a1ab48c0",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_006",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產方式",
+    "迂迴生產"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "先生產機器設備等生產工具再生產各種財貨的生產方式稱為",
+   "options": [
+    {
+     "id": "a",
+     "text": "直接生產"
+    },
+    {
+     "id": "b",
+     "text": "迂迴生產"
+    },
+    {
+     "id": "c",
+     "text": "大規模生產"
+    },
+    {
+     "id": "d",
+     "text": "大量生產"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "迂迴生產是先生產工具或設備，再利用這些資本財生產其他財貨。",
+   "explanationSource": "overlay",
+   "hint": "先製作工具再製作產品，與直接生產有何差別？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_006",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "91f8e20c8bc07cd6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_007",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產效用",
+    "勞務生產"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "小禎主持電視節目「2分之一強」，在經濟學上是屬於哪一種生產？",
+   "options": [
+    {
+     "id": "a",
+     "text": "原始生產"
+    },
+    {
+     "id": "b",
+     "text": "形式生產"
+    },
+    {
+     "id": "c",
+     "text": "商業生產"
+    },
+    {
+     "id": "d",
+     "text": "勞務生產"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "主持節目提供的是無形服務，屬於勞務生產。",
+   "explanationSource": "overlay",
+   "hint": "判斷提供的是有形商品還是服務。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_007",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "05fdf595c51a345d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_008",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產效用",
+    "勞務生產"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "凡能創造或增加效用的活動，無論是提供有形的財貨或是無形的勞務，均屬於經濟學上的生產範圍。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "經濟學上的生產是創造或增加效用，包括有形財貨及無形勞務。",
+   "explanationSource": "overlay",
+   "hint": "生產是否只限於製造實體物品？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_008",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "988774bfe4f88f97",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_009",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產效用",
+    "本源效用"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "生產者直接利用自然資源所獲得的效用，稱為產權效用。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "直接利用自然資源創造的是本源效用；產權效用來自所有權移轉。",
+   "explanationSource": "overlay-override",
+   "hint": "想想是否直接取自自然資源。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_009",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "d7bb8136bfb13419",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_010",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "生產效用",
+    "形式效用",
+    "地域效用"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "以下敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "高岡屋公司將生海苔製成海苔片，創造了形式效用"
+    },
+    {
+     "id": "b",
+     "text": "保存限量喬丹球鞋，待未來漲價時出售，創造了時間效用"
+    },
+    {
+     "id": "c",
+     "text": "到路易莎買咖啡喝，創造了產權效用"
+    },
+    {
+     "id": "d",
+     "text": "將虱目魚做成虱目魚丸出售，創造了地域效用"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "海苔加工與魚丸加工均為形式效用；保存待售為時間效用；購買咖啡涉及產權移轉。故 D 錯。",
+   "explanationSource": "overlay-override",
+   "hint": "區分改變物品形態與改變所在地。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_010",
+    "ch": "c4",
+    "sec": "4-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "dafdfc958a5de147",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_017",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "供給函數"
+   ],
+   "type": "numeric",
+   "difficulty": 2,
+   "stem": "已知某商店之現煮咖啡的供給函數為 Q<sub>S</sub>＝－100＋4P，當現煮咖啡的市價為每杯 50 元時，該商店的生產者剩餘為<span class=\"blank\"></span>元。",
+   "answer": {
+    "kind": "numeric",
+    "value": 1250,
+    "tolerance": 0
+   },
+   "explanation": "P＝50 時 Q＝100；Q＝0 時 P＝25；三角形面積＝(50－25)×100÷2＝1250 元。",
+   "explanationSource": "overlay-override",
+   "hint": "先求市價對應的供給量及供給線縱軸截距。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_017",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "計算",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "75e255420862ded7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_019",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "供給函數"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設香蕉的供給函數為 Q<sub>S</sub>＝－80＋5P，當價格為 48 元時，生產者剩餘為",
+   "options": [
+    {
+     "id": "a",
+     "text": "32 元"
+    },
+    {
+     "id": "b",
+     "text": "160 元"
+    },
+    {
+     "id": "c",
+     "text": "2,560 元"
+    },
+    {
+     "id": "d",
+     "text": "5,120 元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "P＝48 時 Q＝160；Q＝0 時 P＝16；PS＝(48－16)×160÷2＝2560 元。",
+   "explanationSource": "overlay-override",
+   "hint": "令供給量為零，找出最低起始價格。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_019",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "b5c985e14c5eb651",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_020",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "供給表",
+    "最低報酬"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某廠商的供給表如下表所示，假設市場價格為 40 元，若該廠商出售 8 單位產品，則生產者剩餘為多少元？<div class=\"tblwrap\"><table class=\"q\"><tr><th>P</th><th>10</th><th>20</th><th>30</th><th>40</th><th>50</th></tr><tr><td>Q</td><td>0</td><td>2</td><td>5</td><td>8</td><td>12</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "60 元"
+    },
+    {
+     "id": "b",
+     "text": "70 元"
+    },
+    {
+     "id": "c",
+     "text": "80 元"
+    },
+    {
+     "id": "d",
+     "text": "90 元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "依離散供給表，最低報酬＝20×2＋30×3＋40×3＝250；實收＝40×8＝320；PS＝70 元。",
+   "explanationSource": "overlay-override",
+   "hint": "按各價格新增的供給量分段計算。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_020",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "6d3e8e6e5aab3611",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_023",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "最低報酬"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "生產者剩餘是生產者於生產銷售某項財貨之後，所得到的報酬與其所要求的最高報酬之差額。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "生產者剩餘＝實際收入－所要求的最低報酬，不是最高報酬。",
+   "explanationSource": "overlay-override",
+   "hint": "比較實際收入與願意接受的報酬下限。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_023",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "bbc9c68647b77fa2",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_024",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "水平供給"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "若市場的供給曲線為水平線，在其他條件不變下，需求減少會使生產者剩餘減少。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "水平供給代表每單位最低接受價格相同；均衡價格與供給線重合，PS 為零。需求變動不改變此結果（仍有市場均衡時）。",
+   "explanationSource": "overlay-override",
+   "hint": "水平供給線與均衡價格線之間有面積嗎？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_024",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "03c073929144ce86",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_026",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "供給表",
+    "實際收入"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知阿璃花店的玫瑰花供給表如下，當玫瑰花的市場價格為 70 元時，請問阿璃花店的實際收入為多少元？<div class=\"tblwrap\"><table class=\"q\"><tr><th>價格</th><th>30</th><th>40</th><th>50</th><th>60</th><th>70</th><th>80</th></tr><tr><td>供給量（枝）</td><td>0</td><td>20</td><td>60</td><td>80</td><td>120</td><td>150</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "3,000元"
+    },
+    {
+     "id": "b",
+     "text": "8,400元"
+    },
+    {
+     "id": "c",
+     "text": "4,800元"
+    },
+    {
+     "id": "d",
+     "text": "800元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "市價70元時供給120枝，實收＝70×120＝8400元。",
+   "explanationSource": "overlay-override",
+   "hint": "找出市價所對應的供給量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_026",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "51c8240fdb6394f5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_029",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "供給表",
+    "最低報酬"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知某廠商的供給表如下表。假設市場價格為 60 元，該廠商出售了 9 單位產品，則其要求最低收入為多少元？<div class=\"tblwrap\"><table class=\"q\"><tr><th>價格</th><th>30</th><th>40</th><th>50</th><th>60</th><th>70</th></tr><tr><td>供給量</td><td>0</td><td>2</td><td>6</td><td>9</td><td>10</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "540元"
+    },
+    {
+     "id": "b",
+     "text": "460元"
+    },
+    {
+     "id": "c",
+     "text": "180元"
+    },
+    {
+     "id": "d",
+     "text": "90元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "最低收入＝40×2＋50×4＋60×3＝460元。",
+   "explanationSource": "overlay-override",
+   "hint": "按各級價格與新增數量計算。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_029",
+    "ch": "c4",
+    "sec": "4-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "b87718900075d24a",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_033",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "生產函數"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "生產函數是指在一定的時間和技術水準下，哪兩者之間的關係？",
+   "options": [
+    {
+     "id": "a",
+     "text": "生產要素投入量、產出量"
+    },
+    {
+     "id": "b",
+     "text": "需求量、產出量"
+    },
+    {
+     "id": "c",
+     "text": "生產成本、產出量"
+    },
+    {
+     "id": "d",
+     "text": "生產成本、總收益"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "在一定時間與技術水準下，生產函數描述生產要素投入量與產出量之間的技術關係。",
+   "explanationSource": "overlay",
+   "hint": "找出生產過程中的投入與產出。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_033",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "e1290de0eca56dfb",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_040",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "生產函數",
+    "生產要素"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "生產函數中，各生產要素間具有某種程度的替代性或互補性。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "生產要素可以在一定程度上互相替代，例如機器替代部分勞動；也可能需要互相配合才能生產。",
+   "explanationSource": "overlay",
+   "hint": "想想機器與勞動能否互相替代或配合。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_040",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "0330030f4c86e1a4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_041",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "短期長期",
+    "固定要素"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "經濟學上對長短期的劃分在各產業均相同。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "短期至少有一種固定要素；長期所有要素皆可變動。各產業調整所需時間不同。",
+   "explanationSource": "overlay-override",
+   "hint": "長短期的區別是日曆時間還是投入能否調整？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_041",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "fd238ef681c556dd",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_042",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "短期長期",
+    "固定要素"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "經濟學上所謂的長期是指",
+   "options": [
+    {
+     "id": "a",
+     "text": "一年或一年以上"
+    },
+    {
+     "id": "b",
+     "text": "所有生產要素均是固定不變"
+    },
+    {
+     "id": "c",
+     "text": "至少有一種生產要素固定不變"
+    },
+    {
+     "id": "d",
+     "text": "所有生產要素均是可變動的"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "經濟學的長期是所有生產要素投入量均可調整的期間，不以固定的日曆時間界定。",
+   "explanationSource": "overlay",
+   "hint": "判斷是否仍有不能調整的生產要素。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_042",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "02978380d0c52071",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_043",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "短期長期",
+    "固定要素"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "馬歇爾將時間分為短期與長期，是以下列何種概念區分？",
+   "options": [
+    {
+     "id": "a",
+     "text": "時間的長短"
+    },
+    {
+     "id": "b",
+     "text": "生產要素投入量是否可以改變"
+    },
+    {
+     "id": "c",
+     "text": "生產成本的高低"
+    },
+    {
+     "id": "d",
+     "text": "生產規模的大小"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "長短期依生產要素投入量能否調整而區分；短期至少有一項固定要素，長期所有要素皆可調整。",
+   "explanationSource": "overlay",
+   "hint": "不是看經過幾個月，而是看投入量能否調整。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_043",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "0238c43456439f64",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "c4_044",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-03",
+   "conceptTags": [
+    "生產目標",
+    "生產函數",
+    "短期長期",
+    "平均產量"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "關於生產的概念，下列敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "就個人利益而言，生產者從事生產所追求的目標是總效用最大"
+    },
+    {
+     "id": "b",
+     "text": "生產函數是在探討生產要素投入量與最大產量的關係"
+    },
+    {
+     "id": "c",
+     "text": "每一單位變動要素平均所獲得的產量是平均產量"
+    },
+    {
+     "id": "d",
+     "text": "短期是指有一部分的要素投入量不能變動"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "生產者從事生產所追求的目標是「利潤最大」，而非總效用最大，總效用最大是消費者追求的目標。其餘三項符合生產函數、AP及短期定義。",
+   "explanationSource": "overlay-override",
+   "hint": "區分消費者和廠商的目標。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_044",
+    "ch": "c4",
+    "sec": "4-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "77e7ae65b5cc0792",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_070",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "AP與MP",
+    "平均產量最高點"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "AP必通過MP的最高點。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "MP 通過 AP 最高點，而非 AP 通過 MP 最高點。",
+   "explanationSource": "overlay-override",
+   "hint": "想想邊際值等於平均值時，平均曲線的轉折。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_070",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "ae4bdba6cb03d1af",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_077",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "邊際產量",
+    "MP計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設以50單位的勞動力，廠商能生產1,800單位的產品；而以 60單位的勞動力，廠商能生產2,100單位的產品；此時一單位勞動力的邊際產量為？",
+   "options": [
+    {
+     "id": "a",
+     "text": "50"
+    },
+    {
+     "id": "b",
+     "text": "40"
+    },
+    {
+     "id": "c",
+     "text": "30"
+    },
+    {
+     "id": "d",
+     "text": "20"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "MP＝ΔTP÷ΔL＝(2,100－1,800)÷(60－50)＝300÷10＝30。",
+   "explanationSource": "overlay-override",
+   "hint": "總產量增加多少？勞動增加多少？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_077",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "665a3590de55e00e",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_081",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "TP與MP"
+   ],
+   "type": "true_false",
+   "difficulty": 2,
+   "stem": "TP 遞減時，MP＞0。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "TP 遞減代表 TP 線上各點的切線斜率為負，因此 MP＜0。",
+   "explanationSource": "overlay-override",
+   "hint": "TP 下降時，線上各點的切線斜率是正還是負？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_081",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "是非",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "7ec35c59e286b358",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_085",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "AP與MP",
+    "邊際報酬遞減"
+   ],
+   "type": "true_false",
+   "difficulty": 2,
+   "stem": "AP 遞增時，MP 一定遞增。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "AP 遞增時 MP＞AP，但 MP 可已開始遞減，因此不一定遞增。",
+   "explanationSource": "overlay-override",
+   "hint": "平均值上升只要求邊際值高於平均值。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_085",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "是非",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "42df8d59751042ec",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_086",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "AP與MP",
+    "邊際報酬遞減"
+   ],
+   "type": "true_false",
+   "difficulty": 2,
+   "stem": "MP 遞減時，AP 一定遞減。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "只要 MP＞AP，AP 仍上升；MP 下降本身不足以判斷 AP 下降。",
+   "explanationSource": "overlay-override",
+   "hint": "MP 下降時仍可能高於 AP 嗎？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_086",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "是非",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "d2ceb4fd147d733f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_091",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "TP與MP",
+    "AP與MP",
+    "邊際報酬遞減"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "當TP曲線凹向上時，下列敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "TP呈遞增式增加"
+    },
+    {
+     "id": "b",
+     "text": "MP遞增， AP遞增"
+    },
+    {
+     "id": "c",
+     "text": "MP > AP"
+    },
+    {
+     "id": "d",
+     "text": "AP遞增，MP遞減"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "TP初期凹向上區段，MP 遞增且 MP＞AP，AP 遞增，TP 遞增式增加；故 D 錯。",
+   "explanationSource": "overlay-override",
+   "hint": "凹向上的 TP 曲線，各點的切線斜率如何變化？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_091",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "58611b88cc35e5df",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_094",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "邊際產量",
+    "MP計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設波蜜公司以40單位的勞動力，能生產1,700單位的果汁；而以70單位的勞動力，能生產2,300單位的果汁。此時一單位勞動力的邊際產量為多少？",
+   "options": [
+    {
+     "id": "a",
+     "text": "1/20"
+    },
+    {
+     "id": "b",
+     "text": "10"
+    },
+    {
+     "id": "c",
+     "text": "20"
+    },
+    {
+     "id": "d",
+     "text": "30"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "MP＝ΔTP÷ΔL＝(2,300－1,700)÷(70－40)＝600÷30＝20。",
+   "explanationSource": "overlay-override",
+   "hint": "用新增產量除以新增勞動。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_094",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "30a5371ebe483833",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_097",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "AP與MP",
+    "TP與MP"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "有關TP、AP、MP之關係，下列何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "若AP遞增時，MP > AP"
+    },
+    {
+     "id": "b",
+     "text": "若MP < 0時，AP < 0"
+    },
+    {
+     "id": "c",
+     "text": "AP呈遞減時，TP一直下降"
+    },
+    {
+     "id": "d",
+     "text": "TP遞減時，MP一定遞增"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "AP 遞增時 MP＞AP；MP 為負不代表 AP 為負；AP 下降時 TP 仍可能增加；TP 下降只必須 MP＜0，不必然要求 MP 遞增或遞減。",
+   "explanationSource": "overlay-override",
+   "hint": "平均產量上升時，新增產量應高於平均。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_097",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "4ee2e0367bdaf71f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_098",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "TP計算",
+    "AP計算",
+    "MP計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設某廠商雇用4人時，其AP = 7，多聘1人，則其MP = 8，則該廠商聘用5人時的 TP為",
+   "options": [
+    {
+     "id": "a",
+     "text": "28"
+    },
+    {
+     "id": "b",
+     "text": "40"
+    },
+    {
+     "id": "c",
+     "text": "36"
+    },
+    {
+     "id": "d",
+     "text": "19"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "TP(4)＝7×4＝28；TP(5)＝28＋8＝36。",
+   "explanationSource": "overlay-override",
+   "hint": "先由原有 AP 求 TP，再加上新聘者的 MP。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_098",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "069237d3e5565cf2",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_099",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "邊際報酬遞減",
+    "固定要素",
+    "短期長期"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "有關邊際報酬遞減法則，下列何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "亞當斯密所提出"
+    },
+    {
+     "id": "b",
+     "text": "探討「長期」要素的投入與產出的關係"
+    },
+    {
+     "id": "c",
+     "text": "造成邊際產量遞減的原因是短期下有固定要素的存在"
+    },
+    {
+     "id": "d",
+     "text": "探討邊際產量會隨固定要素的投入量增加而遞減"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "短期固定要素不變，持續增加變動要素，MP 最終會遞減，故 C 正確。",
+   "explanationSource": "overlay-override",
+   "hint": "哪一類投入保持固定？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_099",
+    "ch": "c4",
+    "sec": "4-4",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "5b8688f84f1e7cf7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_107",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "第一階段"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在生產三階段中，理性的廠商之所以不會選擇在第一階段投入生產，是因為",
+   "options": [
+    {
+     "id": "a",
+     "text": "固定要素相對太多"
+    },
+    {
+     "id": "b",
+     "text": "變動要素相對太多"
+    },
+    {
+     "id": "c",
+     "text": "固定要素與變動要素之投入量一樣多"
+    },
+    {
+     "id": "d",
+     "text": "沒有投入變動要素"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "依課本標準生產三階段模型，第一階段 AP 仍上升，表示固定要素相對過多、變動要素相對不足。",
+   "explanationSource": "overlay",
+   "hint": "第一階段 AP 仍上升，哪一類要素相對不足？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_107",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "35afe4a98411bc0f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_108",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "第三階段",
+    "TP與MP"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "生產三階段中，哪一階段表示變動要素投入的邊際產量為負？",
+   "options": [
+    {
+     "id": "a",
+     "text": "第一階段"
+    },
+    {
+     "id": "b",
+     "text": "第二階段"
+    },
+    {
+     "id": "c",
+     "text": "第三階段"
+    },
+    {
+     "id": "d",
+     "text": "第一及第三階段"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "第三階段 MP＜0，增加變動要素反而使 TP 下降。",
+   "explanationSource": "overlay",
+   "hint": "在哪個階段多投入反而減少總產量？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_108",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "ba3d100e8357a9ad",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_112",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "AP與MP"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "當勞動投入量為 7 人時，其 MP＝28，AP＝25，可見此廠商正處於",
+   "options": [
+    {
+     "id": "a",
+     "text": "生產第一階段"
+    },
+    {
+     "id": "b",
+     "text": "生產第二階段"
+    },
+    {
+     "id": "c",
+     "text": "生產第三階段"
+    },
+    {
+     "id": "d",
+     "text": "AP遞減階段"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MP＝28＞AP＝25，AP 正在上升，依標準三階段圖屬第一階段。",
+   "explanationSource": "overlay-override",
+   "hint": "比較 MP 和 AP 的大小。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_112",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "c7dea3c287d94dfb",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_113",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "AP與MP",
+    "平均產量最高點"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在生產三階段中，第一階段與第二階段的分界點是",
+   "options": [
+    {
+     "id": "a",
+     "text": "MP 最高點"
+    },
+    {
+     "id": "b",
+     "text": "AP 最高點"
+    },
+    {
+     "id": "c",
+     "text": "MP＝0"
+    },
+    {
+     "id": "d",
+     "text": "TP 最高點"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "第一、二階段的分界為 AP 最高點，此時 MP＝AP。",
+   "explanationSource": "overlay",
+   "hint": "第一階段結束時，哪一條平均量曲線達最高？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_113",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "a250517e5027da84",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_114",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "AP與MP"
+   ],
+   "type": "true_false",
+   "difficulty": 2,
+   "stem": "生產第二階段中，MP＞AP。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "第二階段內部 AP＞MP，且 MP＞0；起點 MP＝AP，終點 MP＝0。",
+   "explanationSource": "overlay-override",
+   "hint": "第二階段位於 AP 最高與 TP 最高之間。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_114",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "是非",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "ac79b2f955b59a73",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_118",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "TP與MP",
+    "總產量最高點"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在生產三階段中，第二階段與第三階段的分界點是",
+   "options": [
+    {
+     "id": "a",
+     "text": "MP最高點"
+    },
+    {
+     "id": "b",
+     "text": "AP最高點"
+    },
+    {
+     "id": "c",
+     "text": "MP = 0"
+    },
+    {
+     "id": "d",
+     "text": "TP反曲點"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "第二、三階段的分界為 TP 最高點，此時 MP＝0。",
+   "explanationSource": "overlay",
+   "hint": "第三階段開始前，新增投入對總產量的貢獻降到多少？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_118",
+    "ch": "c4",
+    "sec": "4-5",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "abedec6e5bedadc3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_121",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "邊際報酬遞減"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "人口論的論證基礎是",
+   "options": [
+    {
+     "id": "a",
+     "text": "需求法則"
+    },
+    {
+     "id": "b",
+     "text": "供給法則"
+    },
+    {
+     "id": "c",
+     "text": "邊際報酬遞減法則"
+    },
+    {
+     "id": "d",
+     "text": "平均報酬遞減法則"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "馬爾薩斯人口論以土地的邊際報酬遞減為論證基礎。",
+   "explanationSource": "overlay",
+   "hint": "思考土地固定時持續增加投入的產量變化。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_121",
+    "ch": "c4",
+    "sec": "4-6",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "2168b6c86421d27b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c4_124",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "馬爾薩斯"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "哪位經濟學者觀察到土地報酬遞減的現象，而提出著名的人口論？",
+   "options": [
+    {
+     "id": "a",
+     "text": "馬歇爾"
+    },
+    {
+     "id": "b",
+     "text": "亞當斯密"
+    },
+    {
+     "id": "c",
+     "text": "馬爾薩斯"
+    },
+    {
+     "id": "d",
+     "text": "凱因斯"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "提出人口論的是馬爾薩斯；其理論討論人口成長與糧食供給間的關係。",
+   "explanationSource": "overlay",
+   "hint": "辨認提出人口與糧食成長差異理論的學者。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c4_124",
+    "ch": "c4",
+    "sec": "4-6",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "c48d123bfe494c4f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "econ-s1-ch04-06-n01",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "人口成長"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "馬爾薩斯人口論認為，若不受抑制，人口會以何種級數增加？",
+   "options": [
+    {
+     "id": "a",
+     "text": "算術級數"
+    },
+    {
+     "id": "b",
+     "text": "幾何級數"
+    },
+    {
+     "id": "c",
+     "text": "固定數量減少"
+    },
+    {
+     "id": "d",
+     "text": "完全不變"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "馬爾薩斯假設未受抑制的人口以幾何級數增加。這是其理論假設，並非所有時代的必然現象。",
+   "hint": "想想每期按相同比例增加，屬於何種級數。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json",
+    "derivedFrom": "c4_122"
+   },
+   "contentHash": "e57462e28b0db93c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "econ-s1-ch04-06-n02",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "糧食成長"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "依馬爾薩斯人口論的假設，糧食供給以何種級數增加？",
+   "options": [
+    {
+     "id": "a",
+     "text": "幾何級數"
+    },
+    {
+     "id": "b",
+     "text": "指數級數減少"
+    },
+    {
+     "id": "c",
+     "text": "算術級數"
+    },
+    {
+     "id": "d",
+     "text": "完全不變"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "馬爾薩斯假設糧食以算術級數增加，即每期增加相同數量。",
+   "hint": "每期增加相同數量，與增加相同比例有何不同？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json",
+    "derivedFrom": "c4_122"
+   },
+   "contentHash": "b2aeca5a3908a120",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "econ-s1-ch04-06-n03",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "人口成長",
+    "糧食成長"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "依馬爾薩斯人口論，若人口依序為 2、4、8、16，糧食供給依序為 2、4、6、8，兩者的成長方式分別為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "人口算術、糧食幾何"
+    },
+    {
+     "id": "b",
+     "text": "人口與糧食皆幾何"
+    },
+    {
+     "id": "c",
+     "text": "人口與糧食皆算術"
+    },
+    {
+     "id": "d",
+     "text": "人口幾何、糧食算術"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "人口每期乘以 2，為幾何級數；糧食每期增加 2，為算術級數。",
+   "hint": "分別觀察相鄰數字的倍數與差額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "3e6782fe2dee52a3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "econ-s1-ch04-06-n04",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-06",
+   "conceptTags": [
+    "人口論",
+    "人口成長",
+    "糧食成長"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "依馬爾薩斯人口論，假設人口未受抑制，且糧食供給仍依其原本假設成長，長期可能出現何種問題？",
+   "options": [
+    {
+     "id": "a",
+     "text": "人口成長快於糧食供給，糧食可能不足"
+    },
+    {
+     "id": "b",
+     "text": "糧食成長必定快於人口"
+    },
+    {
+     "id": "c",
+     "text": "人口與糧食永遠以相同速度成長"
+    },
+    {
+     "id": "d",
+     "text": "人口必定停止增加"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "在其假設下，人口呈幾何級數成長，糧食呈算術級數成長，人口長期可能超過糧食供給能力。",
+   "hint": "比較兩種級數長期成長的速度。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "11e97987c31a5bd5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH04-QA-G001",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "生產者剩餘",
+    "三角形面積"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖計算市場均衡時的生產者剩餘。",
+   "answer": {
+    "kind": "numeric",
+    "value": 90,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "PS＝(10－4)×30÷2＝90。",
+   "hint": "使用價格線以下、供給線以上的面積。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/surplus-quiz.svg",
+     "alt": "D與S交於E，P為10，Q為30，S縱軸截距4，D縱軸截距16。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "149027ad8fd8d635",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "id": "CH04-QA-G002",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-02",
+   "conceptTags": [
+    "社會福利",
+    "生產者剩餘",
+    "消費者剩餘"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖計算市場均衡時的社會福利（CS＋PS）。",
+   "answer": {
+    "kind": "numeric",
+    "value": 180,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "CS＝(16－10)×30÷2＝90；PS＝(10－4)×30÷2＝90，合計180。",
+   "hint": "CS和PS各自是三角形",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/surplus-quiz.svg",
+     "alt": "D與S交於E，P為10，Q為30，兩線縱軸截距分別為16與4。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "06b0ad803ee388e8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH04-QA-G003",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "TP與MP",
+    "反曲點"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中 TP 曲線的反曲點 A，對應下方哪個變化？",
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MP 為 TP 線上各點的切線斜率；標準 TP 曲線由遞增式增加轉為遞減式增加的反曲點，對應 MP 最高點。",
+   "hint": "TP 線上各點的切線斜率代表哪一項產量？",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "上圖TP標示A反曲點、B切點、C最高點，下圖為AP與MP。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "MP最大"
+    },
+    {
+     "id": "b",
+     "text": "AP最大"
+    },
+    {
+     "id": "c",
+     "text": "MP等於0"
+    },
+    {
+     "id": "d",
+     "text": "TP最大"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "ec3df5d13cf96e07",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH04-QA-G004",
+   "revision": 3,
+   "chapter": "CH04",
+   "section": "CH04-04",
+   "conceptTags": [
+    "平均產量最高點",
+    "原點切線"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中原點至 TP 線上 B 點的連線恰與 TP 線相切。此時 AP 與 MP 的關係為何？",
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "AP 為原點至 TP 線上各點連線的斜率；MP 為 TP 線上各點的切線斜率。原點連線與 TP 線相切於 B 點，因此 AP＝MP。",
+   "hint": "AP 是原點至 TP 線上各點連線的斜率，MP 是 TP 線上各點的切線斜率；比較 B 點的兩者。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "上圖TP及原點切線B，下圖AP與MP曲線，L1、L2、L3對應標記。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "AP大於MP"
+    },
+    {
+     "id": "b",
+     "text": "AP小於MP"
+    },
+    {
+     "id": "c",
+     "text": "AP等於MP"
+    },
+    {
+     "id": "d",
+     "text": "AP等於0"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "ea07af6ca2e1f7a5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH04-QA-G005",
+   "revision": 1,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "生產三階段",
+    "AP與MP"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖，生產三階段中的第二階段為哪個區間？",
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "第二階段從AP最大（L2）到MP為零（L3）。",
+   "hint": "生產階段以AP最高點和MP為零劃分。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "TP與AP、MP對應圖，標示L1、L2、L3。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "0至L1"
+    },
+    {
+     "id": "b",
+     "text": "L1至L2"
+    },
+    {
+     "id": "c",
+     "text": "L2至L3"
+    },
+    {
+     "id": "d",
+     "text": "L3以後"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "9b846d15e3e00434",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH04-QA-G006",
+   "revision": 2,
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "正的邊際報酬遞減"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "依圖，報酬遞減但仍為正報酬的區間為何？",
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MP 在 L1 達到最大，L1 與 L3 之間（不含端點）MP 為正且遞減，因此 TP 遞減式增加；L3 時 MP＝0。",
+   "hint": "觀察MP從最高點下降到橫軸的區間。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch04/production-full.svg",
+     "alt": "下圖MP曲線在L1最高，在L3與橫軸相交。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "0至L1"
+    },
+    {
+     "id": "b",
+     "text": "L1至L3（不含端點）"
+    },
+    {
+     "id": "c",
+     "text": "L3以後"
+    },
+    {
+     "id": "d",
+     "text": "0至L2"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "3f1eac8dcd7a1a30",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH04-RP-001",
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "迂迴生產"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "農夫先製作灌溉設備，再利用設備種植蔬菜。這種生產方式稱為何者？",
+   "options": [
+    {
+     "id": "a",
+     "text": "直接生產"
+    },
+    {
+     "id": "b",
+     "text": "迂迴生產"
+    },
+    {
+     "id": "c",
+     "text": "勞務生產"
+    },
+    {
+     "id": "d",
+     "text": "商業生產"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "先製作生產工具，再利用工具生產財貨，屬於迂迴生產。",
+   "hint": "先製作產品還是生產工具？",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "42e642651ef518af",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH04-RP-002",
+   "chapter": "CH04",
+   "section": "CH04-01",
+   "conceptTags": [
+    "迂迴生產"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列何者最能說明迂迴生產？",
+   "options": [
+    {
+     "id": "a",
+     "text": "直接採集野果食用"
+    },
+    {
+     "id": "b",
+     "text": "直接以手捕捉魚類"
+    },
+    {
+     "id": "c",
+     "text": "先製作漁網，再用漁網捕魚"
+    },
+    {
+     "id": "d",
+     "text": "直接以手採集貝類"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "先製作漁網這項生產工具，再捕魚，符合迂迴生產的定義。",
+   "hint": "注意是否先製作工具。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "422eecdbfb32d727",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH04-RP-003",
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "正的邊際報酬遞減"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某工坊在固定要素不變下，勞動投入逐步增加，MP 由 12 降至 8，再降至 4。此時 TP 如何變化？",
+   "options": [
+    {
+     "id": "a",
+     "text": "遞增式增加"
+    },
+    {
+     "id": "b",
+     "text": "遞減式增加"
+    },
+    {
+     "id": "c",
+     "text": "保持不變"
+    },
+    {
+     "id": "d",
+     "text": "持續減少"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MP 為正且逐漸下降，所以 TP 仍增加，但增加幅度逐漸縮小，即遞減式增加。",
+   "hint": "TP=MP加總",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "856dfde28da7f09e",
+   "publishCategory": "public-past-exam",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH04-RP-004",
+   "chapter": "CH04",
+   "section": "CH04-05",
+   "conceptTags": [
+    "正的邊際報酬遞減"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "在標準短期產量曲線中，MP 已通過最高點，且尚未降至零。此時何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "MP 遞增且 TP 下降"
+    },
+    {
+     "id": "b",
+     "text": "MP 為負且 TP 下降"
+    },
+    {
+     "id": "c",
+     "text": "MP＝0 且 TP 不變"
+    },
+    {
+     "id": "d",
+     "text": "MP 遞減且 TP 仍增加"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "MP 在最高點之後、降至零之前為正且遞減，因此 TP 遞減式增加。",
+   "hint": "MP 的正負決定 TP 增減。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "0ee2eed568acaae3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  }
+ ]
+}

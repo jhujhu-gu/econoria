@@ -1,0 +1,10 @@
+ECONORIA MVP-05.0.1 T1 Windows 本機驗證工具（只在本機執行；只使用 Firebase Emulator 模擬專案 demo-econoria，不會連線或修改正式 Firebase，也不會部署）
+
+步驟
+1. 雙擊「00-檢查電腦環境.bat」：只檢查 Node.js、Java、Chrome 是否已安裝（不安裝任何東西）。
+   完成後回到 Claude 對話說「環境檢查好了」。
+2. 缺少的軟體依 Claude 的說明安裝後，雙擊「執行全部驗證.bat」（約 30～40 分鐘，第一次需下載套件與模擬器）。
+   沒有 Chrome 時改用「執行驗證_略過瀏覽器測試.bat」。
+3. 黑色視窗顯示「驗證結果」後，回到 Claude 對話說「驗證跑完了」。
+
+紀錄位置：本專案資料夾下的 validation-logs\（Claude 會直接讀取，不需要複製貼上）。

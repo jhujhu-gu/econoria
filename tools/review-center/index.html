@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ECONORIA 私人教師題庫審核中心</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><b>ECONORIA 私人教師題庫審核中心</b> <span class="private">私人・僅限本機・不可上傳</span></div>
+  <div class="top-actions">
+    <label>審核人 <input id="reviewer" maxlength="20" placeholder="例如：啾啾菇" autocomplete="off"></label>
+    <span id="saved" class="muted small" aria-live="polite"></span>
+    <button id="btn-export-progress" type="button">匯出審核進度</button>
+    <label class="btn-like">匯入審核進度<input id="import-progress" type="file" accept=".json,application/json" hidden></label>
+    <button id="btn-export" type="button" class="primary">匯出核准 CSV／修正 patch</button>
+  </div>
+</header>
+<div class="layout">
+  <aside class="side">
+    <section id="stats" aria-label="審核進度"></section>
+    <section class="filters" aria-label="篩選">
+      <select id="f-chapter" aria-label="章節"></select>
+      <button id="btn-bulk" type="button" class="primary" title="先在章節選單選一個知識試煉">整關快速核准</button>
+      <select id="f-status" aria-label="審核狀態">
+        <option value="">全部狀態</option><option value="pending">待審核</option><option value="approved">核准</option>
+        <option value="revise">待修改</option><option value="defer">暫緩</option><option value="edited">有修改</option>
+      </select>
+      <input id="f-q" type="search" placeholder="搜尋 ID、題幹、解析、觀念…" aria-label="關鍵字">
+      <label><input id="f-protected" type="checkbox"> 只看評量保護題</label>
+      <label><input id="f-graph" type="checkbox"> 只看圖形題</label>
+    </section>
+    <p id="count" class="muted small"></p>
+    <ol id="list" class="qlist" aria-label="題目清單"></ol>
+  </aside>
+  <main id="detail" class="detail" tabindex="-1"></main>
+</div>
+<dialog id="dlg" class="dlg"></dialog>
+<script src="data/review-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

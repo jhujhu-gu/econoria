@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "provider": "firebase",
+  "sdkVersion": "10.14.1",
+  "note": "Firebase Web App 的公開初始化參數（Firebase 主控台 → 專案設定 → 一般 → 你的應用程式 → SDK 設定與配置）。這些參數本來就會出現在網頁中，不是密碼；但請勿放入服務帳戶金鑰或任何憑證。填好並把 enabled 改為 true，學生版才會要求 Google 登入。步驟見 docs/FIREBASE_SETUP_CHECKLIST.md。",
+  "firebase": {
+    "apiKey": "AIzaSyAXykbPx_HJ6YUhrgVr6QYE3ydmQSZvcag",
+    "authDomain": "econoria.firebaseapp.com",
+    "projectId": "econoria",
+    "appId": "1:543147120068:web:16d3371ee2f1f4ad7c4091",
+    "messagingSenderId": "",
+    "storageBucket": ""
+  },
+  "emulator": null,
+  "allowGuest": false,
+  "allowPlayWhilePending": true,
+  "syncDebounceMs": 8000,
+  "allowGuestImport": false,
+  "battleSyncDebounceMs": 120000
+}

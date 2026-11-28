@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "econoria/overlay.schema.json",
+  "title": "ECONORIA 遊戲專用對照檔（overlay）",
+  "description": "以主題庫原題 ID 為鍵，只存遊戲專用欄位；不修改主題庫。正本位置：07_題庫與出題系統/遊戲專用題庫/econoria-overlay.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "note": {
+      "type": "string"
+    },
+    "items": {
+      "type": "object",
+      "description": "鍵為主題庫原題 ID（多數為 c4_017 形式，少數為工作台自動產生的 ID，如 qmwj425eb）",
+      "additionalProperties": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "publish": {
+          "enum": [
+            "hold",
+            "student"
+          ],
+          "description": "教師專用。預設 hold"
+        },
+        "gameStatus": {
+          "enum": [
+            "draft",
+            "reviewed",
+            "published",
+            "retired"
+          ],
+          "description": "教師專用"
+        },
+        "publishCategory": {
+          "enum": [
+            "practice",
+            "public-past-exam",
+            "school-exam-finished"
+          ],
+          "description": "教師專用：一般練習題／公開歷屆試題／已考完的校內試題"
+        },
+        "reviewedBy": {
+          "type": "string",
+          "description": "教師專用"
+        },
+        "reviewedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "教師專用"
+        },
+        "allowExamUsed": {
+          "type": "boolean",
+          "description": "教師專用：曾用於段考的題目需逐題設 true 才可公開"
+        },
+        "confirmNotUpcomingExam": {
+          "type": "boolean",
+          "description": "教師專用：列於出題選單的題目需逐題設 true 才可公開"
+        },
+        "mediaConfirmed": {
+          "type": "boolean",
+          "description": "教師專用：true 才套用 media"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "section": {
+          "type": "string"
+        },
+        "conceptTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "hint": {
+          "type": "string"
+        },
+        "explanation": {
+          "type": "string",
+          "description": "只在原題無解析時使用"
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "kind",
+              "src",
+              "alt"
+            ],
+            "properties": {
+              "kind": {
+                "const": "svg"
+              },
+              "src": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "answer": {
+          "type": "object",
+          "description": "覆寫轉換後答案（例如數值容許誤差）"
+        },
+        "recommendation": {
+          "enum": [
+            "approve",
+            "revise",
+            "reject",
+            "defer",
+            "needs-figure",
+            "needs-split"
+          ],
+          "description": "審題建議；defer／reject 的題目不進入審閱與公開題池"
+        },
+        "reviewNotes": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "explanationOverride": {
+          "type": "string",
+          "description": "遊戲端取代原題解析（原題已有解析時使用）；不修改主題庫，隨該題的教師核准一併生效"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

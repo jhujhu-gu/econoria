@@ -1,0 +1,2647 @@
+{
+ "schemaVersion": 1,
+ "note": "由 convert-bank.mjs 自主題庫產生；僅含 overlay 核准公開（publish=student & published）的題目。請勿手動編輯。",
+ "questions": [
+  {
+   "id": "c6_001",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "市場定義"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "經濟學上的市場主要是以下列何者來歸類？",
+   "options": [
+    {
+     "id": "a",
+     "text": "產品"
+    },
+    {
+     "id": "b",
+     "text": "交易場所"
+    },
+    {
+     "id": "c",
+     "text": "消費者人數的多寡"
+    },
+    {
+     "id": "d",
+     "text": "價格高低"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "經濟學以特定產品及其買賣雙方界定市場，不必有實體場所。",
+   "explanationSource": "overlay",
+   "hint": "想想經濟學如何界定交易的對象。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_001",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "bac650ac7df8e4d8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_003",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占性競爭",
+    "產品差異"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "獨占性競爭廠商對產品價格具有決定能力，是因為",
+   "options": [
+    {
+     "id": "a",
+     "text": "廠商家數少"
+    },
+    {
+     "id": "b",
+     "text": "訊息不靈通"
+    },
+    {
+     "id": "c",
+     "text": "產品異質"
+    },
+    {
+     "id": "d",
+     "text": "廠商可自由進出市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "產品異質使各廠商具有一定的價格影響力。",
+   "explanationSource": "overlay",
+   "hint": "思考不同品牌能否完全替代。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_003",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "4d3ab1ae969e1036",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_010",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "完全競爭",
+    "價格接受者"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "以下何種市場結構的廠商，對價格完全沒有影響力？",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭"
+    },
+    {
+     "id": "b",
+     "text": "獨占性競爭"
+    },
+    {
+     "id": "c",
+     "text": "獨占"
+    },
+    {
+     "id": "d",
+     "text": "寡占"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "完全競爭廠商接受市場供需決定的價格。",
+   "explanationSource": "overlay",
+   "hint": "哪種市場的個別廠商無法影響價格？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_010",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "619a4b0ac9ab69f5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_011",
+   "revision": 2,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "完全競爭",
+    "市場特徵"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "有關完全競爭市場的特質，下列敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "廠商數量非常多"
+    },
+    {
+     "id": "b",
+     "text": "各廠商的產品同質"
+    },
+    {
+     "id": "c",
+     "text": "生產要素移動完全自由"
+    },
+    {
+     "id": "d",
+     "text": "市場訊息不完全但靈通"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "完全競爭市場訊息完全靈通",
+   "explanationSource": "overlay",
+   "hint": "比較市場資訊是否完整。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_011",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "a96f7735d37faf40",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_013",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "寡占",
+    "相互依存"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列何者為寡占市場的特性？",
+   "options": [
+    {
+     "id": "a",
+     "text": "市場訊息完全且靈通"
+    },
+    {
+     "id": "b",
+     "text": "產品異質"
+    },
+    {
+     "id": "c",
+     "text": "廠商相互影響非常大"
+    },
+    {
+     "id": "d",
+     "text": "廠商可自由進出市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "寡占廠商家數少，定價及產量決策彼此影響。",
+   "explanationSource": "overlay",
+   "hint": "少數廠商的決策會如何影響彼此？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_013",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "a07d6d3dce4b813c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_014",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "自然獨占",
+    "規模經濟"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "形成「自然獨占」的原因為",
+   "options": [
+    {
+     "id": "a",
+     "text": "政府法令的限制"
+    },
+    {
+     "id": "b",
+     "text": "市面上無替代品存在"
+    },
+    {
+     "id": "c",
+     "text": "存在極明顯的規模經濟"
+    },
+    {
+     "id": "d",
+     "text": "自然資源被少數廠商控制"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "顯著的規模經濟可使單一廠商供應市場的成本較低，形成自然獨占。",
+   "explanationSource": "overlay",
+   "hint": "考慮大量生產是否降低平均成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_014",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "868ea3f6ad86f57c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_018",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "完全競爭",
+    "價格接受者"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設白米屬於完全競爭市場，則當泡泡先生去買米時，",
+   "options": [
+    {
+     "id": "a",
+     "text": "他應該要貨比三家，才不會吃虧"
+    },
+    {
+     "id": "b",
+     "text": "他買越多肯定會越便宜"
+    },
+    {
+     "id": "c",
+     "text": "他應該要展現他的殺價能力"
+    },
+    {
+     "id": "d",
+     "text": "他只能接受市場所決定的價格"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "在完全競爭假設下，個別買方與賣方均接受市場價格。",
+   "explanationSource": "overlay",
+   "hint": "依題目假設判斷買方能否議價。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_018",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "48dd89b6ce7165b9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_021",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "市場定義"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "經濟學所說的市場，是指有具體交易場所的地方，例如「菜市場」、「超級市場」等。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "經濟學所稱的市場是以「產品」來歸類，不在乎是否有具體的交易場所。",
+   "hint": "市場一定需要實體交易場所嗎？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_021",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9d47ecbee3d7f14b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_022",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "完全競爭",
+    "價格接受者"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "完全競爭市場是四種市場結構中廠商家數最多的市場，個別廠商對價格具有影響力。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "完全競爭廠商為價格接受者。",
+   "hint": "廠商眾多時，個別廠商能控制市價嗎？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_022",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "62c7a6bbdeed5657",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_023",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "產品同質"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "經濟學上所謂「同質」產品是指成份完全相同的產品。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "經濟學上所謂的「同質」指的是每一家廠商所生產的產品在「消費者主觀認定」上並無明顯的差異，幾乎可以完全替代。",
+   "hint": "從消費者的替代觀點判斷。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_023",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "8444c4d96692edc4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_025",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占性競爭",
+    "產品差異"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "生產者多，品質相異，進出自由，情報充分但不完全是完全競爭市場的特徵。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "為獨占性競爭市場的特徵。",
+   "hint": "注意產品是否同質。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_025",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "dcff6a5b7799005b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_026",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "寡占",
+    "相互依存"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "寡占市場的廠商家數少，彼此互相牽制，但有時也會勾結。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "寡占廠商會互相牽制，也可能出現勾結行為。",
+   "explanationSource": "overlay",
+   "hint": "思考少數廠商間的策略關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_026",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "a4083e2a437238d7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_029",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占性競爭",
+    "產品差異"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "台中逢甲夜市、台北士林夜市、台南花園夜市、花蓮自強夜市等各地夜市，都有知名的蚵仔煎，雖然蚵仔煎的內容物、醬料皆大同小異，但由於我們偏愛某家店的口味，導致我們心中產生不同的美味評價。由上述可判斷蚵仔煎市場較符合哪一種市場型態？",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭市場"
+    },
+    {
+     "id": "b",
+     "text": "獨占市場"
+    },
+    {
+     "id": "c",
+     "text": "獨占性競爭市場"
+    },
+    {
+     "id": "d",
+     "text": "寡占市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "各店口味與消費者評價有差異，符合獨占性競爭的產品異質特徵。",
+   "explanationSource": "overlay",
+   "hint": "消費者是否認為各店商品完全相同？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_029",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "8ea8cdee1e9db199",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_030",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "完全競爭",
+    "市場特徵"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列何者不是完全競爭市場所必須具備的條件？",
+   "options": [
+    {
+     "id": "a",
+     "text": "任何一個買者都能影響產品的價格"
+    },
+    {
+     "id": "b",
+     "text": "產品同質"
+    },
+    {
+     "id": "c",
+     "text": "所有廠商都能自由進出市場"
+    },
+    {
+     "id": "d",
+     "text": "買者與賣者對於市場訊息皆充分瞭解"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "在完全競爭市場，買方與賣方對價格皆無影響力。",
+   "hint": "個別買方能否控制市場價格？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_030",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "5ef925e53020550f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_031",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占",
+    "法律障礙"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某公司研發出可以替代日光燈的新型發光設備，並取得20年的專利權。在20年內，此公司為市場中的獨占廠商。試問該公司能夠成為獨占廠商的原因為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "規模經濟"
+    },
+    {
+     "id": "b",
+     "text": "法律賦予權利"
+    },
+    {
+     "id": "c",
+     "text": "自然資源容易被控制"
+    },
+    {
+     "id": "d",
+     "text": "經營效率使然"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "專利是法律賦予的排他權利，在題設下構成獨占的法律因素。",
+   "explanationSource": "overlay",
+   "hint": "題目中的專利權屬於哪類進入障礙？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_031",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "1d5c76290e5d193b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_035",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占性競爭",
+    "產品差異"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "手搖冷飲店不時推出新款飲料，企圖創造產品的差異性來吸引消費者，以搶占市場，此市場型態為",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭"
+    },
+    {
+     "id": "b",
+     "text": "獨占"
+    },
+    {
+     "id": "c",
+     "text": "獨占性競爭"
+    },
+    {
+     "id": "d",
+     "text": "寡占"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "手搖飲店以產品差異吸引顧客，較符合獨占性競爭。",
+   "explanationSource": "overlay",
+   "hint": "觀察廠商是否以商品差異吸引顧客。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_035",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "62fc5fec4827fb6d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_037",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "寡占",
+    "相互依存"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "「事先評估市場上其他幾個對手廠商可能的反應，再進行本身產品的價格調整。」上述這種行為，最有可能出現在哪種市場結構中？",
+   "options": [
+    {
+     "id": "a",
+     "text": "寡占市場"
+    },
+    {
+     "id": "b",
+     "text": "獨占市場"
+    },
+    {
+     "id": "c",
+     "text": "完全競爭市場"
+    },
+    {
+     "id": "d",
+     "text": "獨占性競爭市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "少數廠商相互依存，調價時需考慮對手反應，屬寡占特徵。",
+   "explanationSource": "overlay",
+   "hint": "定價前必須考慮競爭對手反應。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_037",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "82cacc942c0ea423",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_044",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "市場特徵",
+    "自由進出"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "獨占性競爭市場與完全競爭市場具有的相同特徵是",
+   "options": [
+    {
+     "id": "a",
+     "text": "自由進出市場"
+    },
+    {
+     "id": "b",
+     "text": "價格決定者"
+    },
+    {
+     "id": "c",
+     "text": "互相牽制"
+    },
+    {
+     "id": "d",
+     "text": "異質性產品"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "完全競爭與獨占性競爭皆具有容易進出市場的特徵。",
+   "explanationSource": "overlay",
+   "hint": "比較兩種市場的進入障礙。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_044",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9564a5c2e8cd5818",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_049",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "產品同質"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "經濟學上所謂的「同質」產品是指",
+   "options": [
+    {
+     "id": "a",
+     "text": "外觀看起來一模一樣的產品"
+    },
+    {
+     "id": "b",
+     "text": "使用相同原料的產品"
+    },
+    {
+     "id": "c",
+     "text": "在消費者眼中，各廠商所生產的產品毫無差異，主觀上視為完全同等的產品"
+    },
+    {
+     "id": "d",
+     "text": "售價相同的產品"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "同質產品指消費者視不同廠商的產品為無差異、可完全替代。",
+   "explanationSource": "overlay",
+   "hint": "從消費者主觀認定判斷。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_049",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "e20a4e90df2ee52e",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_050",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "獨占性競爭",
+    "產品差異"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列哪一種市場具有「買者與賣者眾多、廠商生產異質產品、廠商容易進出市場、市場情報靈通但不完全」的特徵？",
+   "options": [
+    {
+     "id": "a",
+     "text": "獨占市場"
+    },
+    {
+     "id": "b",
+     "text": "獨占性競爭市場"
+    },
+    {
+     "id": "c",
+     "text": "完全競爭市場"
+    },
+    {
+     "id": "d",
+     "text": "寡占市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "廠商眾多、產品異質、容易進出，是獨占性競爭的特徵。",
+   "explanationSource": "overlay",
+   "hint": "同時注意廠商數量、商品差異及進入障礙。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_050",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "394f594f26bb25de",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_051",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "自然獨占",
+    "規模經濟"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列屬於自然獨占的原因有幾項？①政府以法令禁止他人生產　②廠商控制了稀少性資源的所有權　③沒有生產同質產品之廠商存在　④存在極明顯的規模經濟",
+   "options": [
+    {
+     "id": "a",
+     "text": "1項"
+    },
+    {
+     "id": "b",
+     "text": "2項"
+    },
+    {
+     "id": "c",
+     "text": "3項"
+    },
+    {
+     "id": "d",
+     "text": "4項"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "①是法律因素，②是握有特殊生產資源，③是獨占市場的特徵而非原因；只有④是自然獨占的原因。",
+   "hint": "區分法律、資源控制與成本因素。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_051",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "7671f125f662aa10",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_054",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "寡占",
+    "相互依存"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "廠商之間競爭激烈、彼此牽制且相互依存，有時會出現勾結行為的市場型態為",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭市場"
+    },
+    {
+     "id": "b",
+     "text": "獨占市場"
+    },
+    {
+     "id": "c",
+     "text": "獨占性競爭市場"
+    },
+    {
+     "id": "d",
+     "text": "寡占市場"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "少數廠商的決策相互影響，是寡占市場的典型特徵。",
+   "explanationSource": "overlay",
+   "hint": "留意彼此牽制與勾結。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_054",
+    "ch": "c6",
+    "sec": "6-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "86a0da9268281d0d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_064",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "邊際收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "每增加一單位銷售量所引起總收益的變動量，稱為",
+   "options": [
+    {
+     "id": "a",
+     "text": "平均收益"
+    },
+    {
+     "id": "b",
+     "text": "邊際收益"
+    },
+    {
+     "id": "c",
+     "text": "平均產量"
+    },
+    {
+     "id": "d",
+     "text": "邊際產量"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "邊際收益 MR 是每增加一單位銷售量所增加的總收益。",
+   "explanationSource": "overlay",
+   "hint": "注意每增加一單位銷售量所造成的變動。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_064",
+    "ch": "c6",
+    "sec": "6-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "42d2928b217c4597",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_066",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "平均收益"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "平均收益是指平均每一單位銷售量所獲得的貨幣收入。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "平均收益 AR＝TR÷Q，即平均每單位銷售量的收入。",
+   "explanationSource": "overlay",
+   "hint": "平均值是以總量除以什麼？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_066",
+    "ch": "c6",
+    "sec": "6-2",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "d10216f47ac3ee47",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_067",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "平均收益",
+    "廠商需求曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列哪一條曲線亦為廠商的需求曲線？",
+   "options": [
+    {
+     "id": "a",
+     "text": "平均收益線"
+    },
+    {
+     "id": "b",
+     "text": "邊際收益線"
+    },
+    {
+     "id": "c",
+     "text": "總收益線"
+    },
+    {
+     "id": "d",
+     "text": "平均成本線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "單一價格銷售時 AR＝TR÷Q＝P，因此 AR 線即廠商需求線。",
+   "explanationSource": "overlay",
+   "hint": "單一價格銷售時，每單位收入等於價格。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_067",
+    "ch": "c6",
+    "sec": "6-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "3b17ed8150126ada",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_074",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "平均收益",
+    "廠商需求曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "完全競爭廠商所面對的需求曲線，也是其",
+   "options": [
+    {
+     "id": "a",
+     "text": "邊際成本線"
+    },
+    {
+     "id": "b",
+     "text": "平均收益線"
+    },
+    {
+     "id": "c",
+     "text": "總收益線"
+    },
+    {
+     "id": "d",
+     "text": "總成本線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "完全競爭廠商的需求線與平均收益線重合，且 P＝AR＝MR。",
+   "explanationSource": "overlay",
+   "hint": "思考每單位商品收入與價格的關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_074",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "42cc40ba8eb5cec9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_076",
+   "revision": 2,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設某廠商的總收益隨銷售量呈等比例變動，則該廠商屬於何種市場？",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭"
+    },
+    {
+     "id": "b",
+     "text": "獨占性競爭"
+    },
+    {
+     "id": "c",
+     "text": "寡占"
+    },
+    {
+     "id": "d",
+     "text": "獨占"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": " TR＝P×Q，固定價格使 TR 與 Q 成正比，符合完全競爭廠商。",
+   "explanationSource": "overlay",
+   "hint": "總收益與數量成正比代表單價如何變動？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_076",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "0400eb3ef69dfc65",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_077",
+   "revision": 2,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "邊際收益",
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在獨占市場中，當廠商的邊際收益（MR）等於零時，總收益（TR）為",
+   "options": [
+    {
+     "id": "a",
+     "text": "最大"
+    },
+    {
+     "id": "b",
+     "text": "最小"
+    },
+    {
+     "id": "c",
+     "text": "等於零"
+    },
+    {
+     "id": "d",
+     "text": "負數"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MR＝0 時 TR 達最大。",
+   "explanationSource": "overlay",
+   "hint": "依本章收益曲線模型，觀察 MR 由正轉負的分界。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_077",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "c956048088b29ab5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_078",
+   "revision": 2,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "不完全競爭",
+    "平均收益",
+    "邊際收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "不完全競爭廠商隨銷售量的增加，其平均收益線AR",
+   "options": [
+    {
+     "id": "a",
+     "text": "遞增且在MR線上方"
+    },
+    {
+     "id": "b",
+     "text": "遞減且在MR線上方"
+    },
+    {
+     "id": "c",
+     "text": "與MR線合而為一"
+    },
+    {
+     "id": "d",
+     "text": "遞減且在MR線下方"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": " AR 隨 Q 下降且高於 MR。",
+   "explanationSource": "overlay",
+   "hint": "增加銷量須降價時，比較 AR 與 MR。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_078",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "6d8e90d11e82d9f4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_085",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "不完全競爭",
+    "平均收益"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "完全競爭市場廠商的總收益線為由原點出發的正斜率直線，不完全競爭市場廠商的平均收益線則為平行於橫軸的直線。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "不完全競爭市場廠商的平均收益線呈「負斜率」。",
+   "hint": "分別回想兩種廠商的需求線形狀。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_085",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "ace6ad02075bc58d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_087",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "市場需求曲線",
+    "廠商需求曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "完全競爭市場產業的需求曲線是呈現",
+   "options": [
+    {
+     "id": "a",
+     "text": "正斜率"
+    },
+    {
+     "id": "b",
+     "text": "負斜率"
+    },
+    {
+     "id": "c",
+     "text": "水平線"
+    },
+    {
+     "id": "d",
+     "text": "U字形"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "完全競爭「市場」的需求線為「負斜率」；但完全競爭市場中，「個別廠商」面對的需求線則為「水平線」。",
+   "hint": "題目問的是整個產業，不是個別廠商。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_087",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "0a36e96ee008d0db",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_088",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "邊際收益",
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "關於不完全競爭廠商之總收益線（TR）與邊際收益線（MR）的關係，下列敘述何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "當MR > 0時，TR最大"
+    },
+    {
+     "id": "b",
+     "text": "當MR < 0時，TR下降"
+    },
+    {
+     "id": "c",
+     "text": "當MR = 0時，TR最大"
+    },
+    {
+     "id": "d",
+     "text": "當MR > 0時，TR上升"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "當MR > 0時，TR上升。",
+   "hint": "MR 為正時，TR 的變動方向為何？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_088",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "2d074b680d8ffc1c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_093",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "平均收益",
+    "邊際收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "P = AR = MR的市場型態為",
+   "options": [
+    {
+     "id": "a",
+     "text": "獨占"
+    },
+    {
+     "id": "b",
+     "text": "獨占性競爭"
+    },
+    {
+     "id": "c",
+     "text": "完全競爭"
+    },
+    {
+     "id": "d",
+     "text": "寡占"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "完全競爭廠商的 P、AR、MR 相等。",
+   "explanationSource": "overlay",
+   "hint": "哪種市場的廠商接受固定價格？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_093",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "58d95f569727b107",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_094",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "廠商需求曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "由於完全競爭廠商不能影響市場價格，因此其面臨",
+   "options": [
+    {
+     "id": "a",
+     "text": "彈性無限大的需求曲線"
+    },
+    {
+     "id": "b",
+     "text": "單一彈性的需求彈性"
+    },
+    {
+     "id": "c",
+     "text": "富有彈性的需求曲線"
+    },
+    {
+     "id": "d",
+     "text": "缺乏彈性的需求曲線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "完全競爭廠商面對水平需求線，需求價格彈性無限大。",
+   "explanationSource": "overlay",
+   "hint": "水平需求線的價格彈性如何？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_094",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "20b503e996c7a6b3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_095",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "若某廠商之總收益函數TR = 70Q，則其屬於何種型態的廠商？",
+   "options": [
+    {
+     "id": "a",
+     "text": "不完全競爭廠商"
+    },
+    {
+     "id": "b",
+     "text": "獨占廠商"
+    },
+    {
+     "id": "c",
+     "text": "寡占廠商"
+    },
+    {
+     "id": "d",
+     "text": "完全競爭廠商"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "TR＝70Q 是由原點出發的直線，價格固定為 70，屬於完全競爭廠商。",
+   "hint": "由 TR÷Q 判斷價格是否固定。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_095",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "ca4ce6394130d72c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_099",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "已知甲廠商總收益的變動，會隨著銷售量的變動而呈等比例變動。試問甲廠商應採用何種策略來增加總收益？",
+   "options": [
+    {
+     "id": "a",
+     "text": "增加銷售量"
+    },
+    {
+     "id": "b",
+     "text": "廣告促銷"
+    },
+    {
+     "id": "c",
+     "text": "提高產品價格"
+    },
+    {
+     "id": "d",
+     "text": "與其他廠商聯合訂價"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "總收益的變動會隨著銷售量的變動而呈正比例變動，表示甲廠商為完全競爭廠商。完全競爭廠商是價格的接受者，增加總收益的唯一方法是「增加銷售量」。",
+   "hint": "固定價格下，哪一個變數能提高 TR？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_099",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "1df95ecd70d47f1b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c6_100",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "不完全競爭",
+    "平均收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列有關完全競爭與獨占的敘述，何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭市場之產業需求曲線為負斜率"
+    },
+    {
+     "id": "b",
+     "text": "完全競爭廠商的總收益會隨銷售量變動而等比例變動"
+    },
+    {
+     "id": "c",
+     "text": "面對負斜率需求線的單一訂價獨占廠商，其平均收益會隨數量增加而遞增"
+    },
+    {
+     "id": "d",
+     "text": "面對負斜率需求線的獨占廠商之總收益線為最大時，其邊際收益等於零"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "單一訂價且需求線負斜率時 AR＝P 隨 Q 增加而下降，因此「遞增」錯誤。",
+   "explanationSource": "overlay",
+   "hint": "注意題目明示單一訂價與負斜率需求。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c6_100",
+    "ch": "c6",
+    "sec": "6-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "a6b1a6b533d9e7f4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-NEW-001",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "某廠商以每件 20 元的價格售出 6 件商品，其總收益為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "26"
+    },
+    {
+     "id": "b",
+     "text": "120"
+    },
+    {
+     "id": "c",
+     "text": "14"
+    },
+    {
+     "id": "d",
+     "text": "60"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "TR＝P×Q＝20×6＝120 元。",
+   "hint": "用單價乘以銷售量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "f5c641be7bdae4e3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-NEW-002",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "平均收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "某廠商售出 8 件商品的總收益為 160 元，其平均收益為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "8"
+    },
+    {
+     "id": "b",
+     "text": "16"
+    },
+    {
+     "id": "c",
+     "text": "20"
+    },
+    {
+     "id": "d",
+     "text": "160"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "AR＝TR÷Q＝160÷8＝20 元。",
+   "hint": "將總收益除以銷售量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "7bc58d6407f49150",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-NEW-003",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "邊際收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "某廠商銷售量由 4 件增至 5 件，總收益由 80 元增至 95 元，其第 5 件的邊際收益為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "15"
+    },
+    {
+     "id": "b",
+     "text": "19"
+    },
+    {
+     "id": "c",
+     "text": "20"
+    },
+    {
+     "id": "d",
+     "text": "95"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MR＝ΔTR÷ΔQ＝(95－80)÷(5－4)＝15 元。",
+   "hint": "先求總收益的增加量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "4a3ccce34955b5cd",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-QA-G001",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "完全競爭",
+    "價格接受者",
+    "需求曲線"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中個別完全競爭廠商面對的需求線為何呈水平？",
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "市場供需決定價格10，個別廠商為價格接受者，在此價格面對水平需求線。",
+   "hint": "比較市場均衡與個別廠商能否改變價格。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch06/market-firm-demand.svg",
+     "alt": "左為市場D、S交於價格10；右為個別廠商水平需求線，價格10。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "個別廠商自行決定價格"
+    },
+    {
+     "id": "b",
+     "text": "個別廠商接受市場價格"
+    },
+    {
+     "id": "c",
+     "text": "市場需求線本身是水平線"
+    },
+    {
+     "id": "d",
+     "text": "個別廠商沒有成本"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "1a0f767a71bce24e",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-QA-G002",
+   "revision": 2,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "總收益",
+    "邊際收益",
+    "完全競爭"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中為完全競爭廠商的 TR 線。MR 為 TR 線上各點的切線斜率，該廠商的 MR 為多少元？",
+   "answer": {
+    "kind": "numeric",
+    "value": 10,
+    "tolerance": 0,
+    "unit": "元"
+   },
+   "explanation": "MR 為 TR 線上各點的切線斜率。本圖 TR＝10Q 為直線，因此 MR＝10 元。",
+   "hint": "比較產量增加一單位時TR的增加量。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch06/perfect-competition-tr.svg",
+     "alt": "TR為原點出發直線，Q為1、2、3時TR為10、20、30。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "56bd06f7f08b0f46",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH06-QA-G003",
+   "revision": 1,
+   "chapter": "CH06",
+   "section": "CH06-03",
+   "conceptTags": [
+    "總收益",
+    "邊際收益",
+    "TR與MR"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中甲為總收益曲線；當甲達到最大值時，邊際收益為何？",
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MR 為 TR 線上各點的切線斜率；圖中 TR 達最大值時切線為水平，故 MR＝0。",
+   "hint": "觀察總收益曲線最高點。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch06/revenue-comparison-quiz.svg",
+     "alt": "上圖甲為凹向下曲線，最高點對應Q＝6，下圖乙、丙為下降直線。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "0"
+    },
+    {
+     "id": "b",
+     "text": "大於0"
+    },
+    {
+     "id": "c",
+     "text": "小於0"
+    },
+    {
+     "id": "d",
+     "text": "等於平均收益且為正"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "74d290ee0f13587f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 3,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-REV-c6_069",
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "textFormat": "html-subset",
+   "stem": "已知某廠商的產量（Q）及平均收益（AR）如下表所示。當總收益達到最大值時，最多可銷售多少單位？<div class=\"tblwrap\"><table class=\"q\"><tr><th>Q</th><th>1</th><th>2</th><th>4</th><th>5</th><th>6</th><th>7</th></tr><tr><td>AR</td><td>10</td><td>9</td><td>7</td><td>6</td><td>5</td><td>4</td></tr></table></div>",
+   "options": [
+    {
+     "id": "a",
+     "text": "4"
+    },
+    {
+     "id": "b",
+     "text": "5"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "7"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "TR＝AR×Q，依序為 10、18、28、30、30、28。Q＝5 與 Q＝6 時 TR 都是最大值 30；Q 由 5 增至 6 時，MR＝ΔTR÷ΔQ＝(30－30)÷(6－5)＝0。因此總收益最大時最多可銷售 6 單位。",
+   "hint": "先用 TR＝AR×Q 算出每個產量的總收益，再看最大值出現在哪些產量。",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json",
+    "derivedFrom": "c6_069"
+   },
+   "contentHash": "710df81e26cc25be",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-001",
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "市場定義"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "甲、乙兩地的買賣雙方透過網路交易同一種商品，即使沒有共同的實體交易場所，仍可形成市場。這說明何者？",
+   "options": [
+    {
+     "id": "a",
+     "text": "市場必須有固定店面"
+    },
+    {
+     "id": "b",
+     "text": "市場只能位於同一城市"
+    },
+    {
+     "id": "c",
+     "text": "市場由產品的買賣關係形成"
+    },
+    {
+     "id": "d",
+     "text": "市場只能由政府設立"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "經濟學上的市場以特定產品及其買賣關係界定，不必有共同的實體交易場所。",
+   "hint": "交易關係是否一定需要實體場所？",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "c1b78ec59fc16872",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-002",
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "自然獨占"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某地供水管線的建設成本很高，在相關市場需求範圍內，由一家廠商供應的平均成本比多家分別供應更低。最可能形成何者？",
+   "options": [
+    {
+     "id": "a",
+     "text": "完全競爭"
+    },
+    {
+     "id": "b",
+     "text": "自然獨占"
+    },
+    {
+     "id": "c",
+     "text": "法律因素形成的獨占"
+    },
+    {
+     "id": "d",
+     "text": "獨占性競爭"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "顯著的規模經濟使單一廠商供應市場的成本較低，這是自然獨占的原因。",
+   "hint": "長期的LAC下降區域，是內部經濟的象徵。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "f6a10545eaf3e83f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-003",
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "產品同質"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "兩家廠商的產品雖由不同工廠製造，但買者認為兩者沒有差異，可以完全互相替代。依經濟學定義，這兩種產品屬於何者？",
+   "options": [
+    {
+     "id": "a",
+     "text": "同質產品"
+    },
+    {
+     "id": "b",
+     "text": "異質產品"
+    },
+    {
+     "id": "c",
+     "text": "互補品"
+    },
+    {
+     "id": "d",
+     "text": "公共財"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "同質產品以消費者主觀認定無差異、可完全替代為重點，不要求製造來源完全相同。",
+   "hint": "從消費者是否主觀認為產品有差異來判斷。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "ffc8e17d086931c6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-004",
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "法律障礙"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設某項商品依法只准一家廠商生產，其他廠商不得進入該商品市場。此獨占形成的主要原因為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "顯著規模經濟"
+    },
+    {
+     "id": "b",
+     "text": "掌握稀少資源"
+    },
+    {
+     "id": "c",
+     "text": "法律限制"
+    },
+    {
+     "id": "d",
+     "text": "產品異質"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "法律限制其他廠商進入市場，屬於法律因素形成的獨占，而非自然獨占。",
+   "hint": "其他廠商是因成本較高還是依法不得進入？",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "aa9d8ce705917683",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-005",
+   "chapter": "CH06",
+   "section": "CH06-01",
+   "conceptTags": [
+    "法律障礙"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設某廠商取得專利權，且在題設市場中無其他替代產品，其他廠商依法不得使用該專利技術生產。形成獨占的原因為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "市場資訊完全"
+    },
+    {
+     "id": "b",
+     "text": "法律賦予的排他權利"
+    },
+    {
+     "id": "c",
+     "text": "所有廠商成本相同"
+    },
+    {
+     "id": "d",
+     "text": "廠商彼此勾結"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "專利權是法律賦予的排他權利，在題設條件下構成獨占的法律因素。",
+   "hint": "思考排除其他廠商的權利從何而來。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "c1944f293f6bb9c6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-006",
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "總收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某廠商以每件 15 元的價格售出 8 件商品，總收益為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "23"
+    },
+    {
+     "id": "b",
+     "text": "105"
+    },
+    {
+     "id": "c",
+     "text": "120"
+    },
+    {
+     "id": "d",
+     "text": "150"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "TR＝P×Q＝15×8＝120 元。",
+   "hint": "總收益等於單價乘以銷售量。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "25f9b05d4947eb4b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH06-RP-007",
+   "chapter": "CH06",
+   "section": "CH06-02",
+   "conceptTags": [
+    "邊際收益"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某廠商銷售量由 6 件增加至 9 件，總收益由 120 元增加至 156 元。這段銷售量變動的每單位邊際收益為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "36"
+    },
+    {
+     "id": "b",
+     "text": "12"
+    },
+    {
+     "id": "c",
+     "text": "26"
+    },
+    {
+     "id": "d",
+     "text": "3"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MR＝ΔTR÷ΔQ＝(156－120)÷(9－6)＝36÷3＝12 元。",
+   "hint": "收益變化量除以銷售量變化量。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "26618b4758d9111f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "note": "地圖熱區座標為百分比（left/top，相對圖片），標記 provisional=true 者為暫定值，可直接修改，不代表地圖結構定案。 顯示名稱（島嶼、區域）集中在 lexicon.json；本檔只保留結構、圖片與教材章節名稱。",
+  "worldMap": {
+    "image": "assets/maps/world-map.webp",
+    "alt": "艾可諾亞大陸世界地圖：左側米克羅亞島 Microria、右側馬克羅亞島 Macroria"
+  },
+  "islands": [
+    {
+      "id": "microria",
+      "image": "assets/maps/island-microria.webp",
+      "alt": "米克羅亞島 Microria 島嶼地圖",
+      "hotspot": {
+        "left": 25,
+        "top": 50,
+        "provisional": true
+      },
+      "chapters": [
+        "CH01",
+        "CH02",
+        "CH03",
+        "CH04",
+        "CH05",
+        "CH06",
+        "CH07",
+        "CH08",
+        "CH09",
+        "CH10"
+      ]
+    },
+    {
+      "id": "macroria",
+      "image": "assets/maps/island-macroria.webp",
+      "alt": "馬克羅亞島 Macroria 島嶼地圖",
+      "hotspot": {
+        "left": 73,
+        "top": 45,
+        "provisional": true
+      },
+      "chapters": [
+        "CH11",
+        "CH12",
+        "CH13",
+        "CH14",
+        "CH15",
+        "CH16",
+        "CH17",
+        "CH18",
+        "CH19"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "CH01",
+      "title": "經濟基本概念"
+    },
+    {
+      "id": "CH02",
+      "title": "需求與供給"
+    },
+    {
+      "id": "CH03",
+      "title": "消費行為理論",
+      "map": "assets/maps/region-ch03.webp",
+      "islandHotspot": {
+        "left": 52,
+        "top": 50,
+        "provisional": true
+      }
+    },
+    {
+      "id": "CH04",
+      "title": "生產理論",
+      "map": "assets/maps/region-ch04.webp",
+      "islandHotspot": {
+        "left": 17,
+        "top": 24,
+        "provisional": true
+      }
+    },
+    {
+      "id": "CH05",
+      "title": "成本理論",
+      "map": "assets/maps/region-ch05.webp",
+      "islandHotspot": {
+        "left": 17,
+        "top": 50,
+        "provisional": true
+      }
+    },
+    {
+      "id": "CH06",
+      "title": "市場結構與廠商收益",
+      "map": "assets/maps/region-ch06.webp",
+      "islandHotspot": {
+        "left": 78,
+        "top": 52,
+        "provisional": true
+      }
+    },
+    {
+      "id": "CH07",
+      "title": "完全競爭市場產量與價格的決定",
+      "map": "assets/maps/region-ch07.webp",
+      "islandHotspot": {
+        "left": 62,
+        "top": 30,
+        "provisional": true
+      }
+    },
+    {
+      "id": "CH08",
+      "title": "獨占市場產量與價格的決定"
+    },
+    {
+      "id": "CH09",
+      "title": "不完全競爭市場產量與價格的決定"
+    },
+    {
+      "id": "CH10",
+      "title": "分配理論"
+    },
+    {
+      "id": "CH11",
+      "title": "工資與地租"
+    },
+    {
+      "id": "CH12",
+      "title": "利息與利潤"
+    },
+    {
+      "id": "CH13",
+      "title": "國民所得"
+    },
+    {
+      "id": "CH14",
+      "title": "所得水準的決定"
+    },
+    {
+      "id": "CH15",
+      "title": "貨幣與金融"
+    },
+    {
+      "id": "CH16",
+      "title": "政府"
+    },
+    {
+      "id": "CH17",
+      "title": "國際貿易與國際金融"
+    },
+    {
+      "id": "CH18",
+      "title": "經濟波動"
+    },
+    {
+      "id": "CH19",
+      "title": "經濟成長與經濟發展"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+ "schemaVersion": 1,
+ "id": "S01",
+ "name": "失落的記憶碎片",
+ "status": "active",
+ "timezone": "Asia/Taipei",
+ "startsAt": null,
+ "endsAt": null,
+ "questionBankVersion": "dev-demo-2026-11-28",
+ "rewardRulesVersion": "provisional-1",
+ "allowDemoQuestions": "teacher-only",
+ "questionFiles": [
+  "data/questions/ch04.json",
+  "data/questions/ch03.official.json",
+  "data/questions/ch04.official.json",
+  "data/questions/ch05.official.json",
+  "data/questions/ch06.official.json",
+  "data/questions/ch07.official.json"
+ ],
+ "encounter": {
+  "normalQuestions": 3,
+  "guardianQuestions": 5,
+  "provisional": true
+ },
+ "quotas": {
+  "provisional": true,
+  "seasonTarget": 70,
+  "quickReview": {
+   "total": 30,
+   "CH03": 6,
+   "CH04": 8,
+   "CH05": 6,
+   "CH06": 6,
+   "CH07": 4
+  },
+  "finalBoss": {
+   "total": 10,
+   "perRegion": 2,
+   "passThreshold": 8,
+   "note": "實際值以 finalBoss 為準"
+  }
+ },
+ "finalBoss": {
+  "enabled": true,
+  "provisional": true,
+  "note": "諾維斯 Novis｜失憶迷霧之主。題數、每區題數、通過門檻與獎勵皆為暫定值，可調整。各區都有足夠的同種題池時才開放；不以區域守護者冒充。",
+  "enemy": "enemies/novis",
+  "background": "assets/backgrounds/final/boss.webp",
+  "questions": 10,
+  "perRegion": 2,
+  "passScore": 8,
+  "allowEarly": true,
+  "poolPriority": [
+   "official",
+   "review",
+   "demo"
+  ],
+  "reward": {
+   "xp": 60,
+   "coins": 30
+  }
+ },
+ "regions": [
+  {
+   "chapter": "CH03",
+   "battleBg": "assets/backgrounds/ch03/battle.webp",
+   "bossBg": "assets/backgrounds/ch03/boss.webp",
+   "enemies": [
+    "enemies/ch03/supply-demand-slime",
+    "enemies/ch03/imbalance-twin-tail"
+   ],
+   "guardian": {
+    "id": "CH03-GUARDIAN",
+    "enemy": "enemies/ch03/balance-scale-boss"
+   }
+  },
+  {
+   "chapter": "CH04",
+   "battleBg": "assets/backgrounds/ch04/battle.webp",
+   "bossBg": "assets/backgrounds/ch04/boss.webp",
+   "enemies": [
+    "enemies/ch04/gear-spirit",
+    "enemies/ch04/mushroom-worker"
+   ],
+   "guardian": {
+    "id": "CH04-GUARDIAN",
+    "enemy": "enemies/ch04/workshop-guardian-boss",
+    "hotspot": {
+     "left": 72,
+     "top": 20,
+     "provisional": true
+    }
+   }
+  },
+  {
+   "chapter": "CH05",
+   "battleBg": "assets/backgrounds/ch05/battle.webp",
+   "bossBg": "assets/backgrounds/ch05/boss.webp",
+   "enemies": [
+    "enemies/ch05/crystal-monster",
+    "enemies/ch05/burden-rock-beast"
+   ],
+   "guardian": {
+    "id": "CH05-GUARDIAN",
+    "enemy": "enemies/ch05/crystal-giant-boss"
+   }
+  },
+  {
+   "chapter": "CH06",
+   "battleBg": "assets/backgrounds/ch06/battle.webp",
+   "bossBg": "assets/backgrounds/ch06/boss.webp",
+   "enemies": [
+    "enemies/ch06/cluster-phantom",
+    "enemies/ch06/crown-phantom"
+   ],
+   "guardian": {
+    "id": "CH06-GUARDIAN",
+    "enemy": "enemies/ch06/market-phantom-boss"
+   }
+  },
+  {
+   "chapter": "CH07",
+   "battleBg": "assets/backgrounds/ch07/battle.webp",
+   "bossBg": "assets/backgrounds/ch07/boss.webp",
+   "enemies": [
+    "enemies/ch07/coin-spirit",
+    "enemies/ch07/crown-guard"
+   ],
+   "guardian": {
+    "id": "CH07-GUARDIAN",
+    "enemy": "enemies/ch07/lost-memory-guardian-boss"
+   }
+  }
+ ],
+ "nodes": [
+  {
+   "id": "CH03-03",
+   "chapter": "CH03",
+   "title": "消費者最大滿足的決策"
+  },
+  {
+   "id": "CH03-04",
+   "chapter": "CH03",
+   "title": "消費者剩餘"
+  },
+  {
+   "id": "CH03-05",
+   "chapter": "CH03",
+   "title": "家庭消費定律"
+  },
+  {
+   "id": "CH03-06",
+   "chapter": "CH03",
+   "title": "消費者主權及消費者保護運動"
+  },
+  {
+   "id": "CH04-01",
+   "chapter": "CH04",
+   "title": "生產的一般概念",
+   "enemy": "enemies/ch04/mushroom-worker",
+   "hotspot": {
+    "left": 17,
+    "top": 46,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH04-02",
+   "chapter": "CH04",
+   "title": "生產者剩餘",
+   "enemy": "enemies/ch04/mushroom-worker",
+   "hotspot": {
+    "left": 91,
+    "top": 60,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH04-03",
+   "chapter": "CH04",
+   "title": "生產函數",
+   "enemy": "enemies/ch04/gear-spirit",
+   "hotspot": {
+    "left": 22,
+    "top": 72,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH04-04",
+   "chapter": "CH04",
+   "title": "短期產量分析",
+   "enemy": "enemies/ch04/gear-spirit",
+   "hotspot": {
+    "left": 52,
+    "top": 42,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH04-05",
+   "chapter": "CH04",
+   "title": "生產三階段",
+   "enemy": "enemies/ch04/gear-spirit",
+   "hotspot": {
+    "left": 82,
+    "top": 40,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH04-06",
+   "chapter": "CH04",
+   "title": "人口論",
+   "enemy": "enemies/ch04/mushroom-worker",
+   "hotspot": {
+    "left": 40,
+    "top": 20,
+    "provisional": true
+   }
+  },
+  {
+   "id": "CH05-01",
+   "chapter": "CH05",
+   "title": "成本與利潤的觀念"
+  },
+  {
+   "id": "CH05-02",
+   "chapter": "CH05",
+   "title": "短期成本分析"
+  },
+  {
+   "id": "CH05-03",
+   "chapter": "CH05",
+   "title": "長期成本分析"
+  },
+  {
+   "id": "CH06-01",
+   "chapter": "CH06",
+   "title": "市場結構的類型與特徵"
+  },
+  {
+   "id": "CH06-02",
+   "chapter": "CH06",
+   "title": "廠商的收益"
+  },
+  {
+   "id": "CH06-03",
+   "chapter": "CH06",
+   "title": "四種廠商的需求曲線與收益情形"
+  },
+  {
+   "id": "CH07-01-01",
+   "chapter": "CH07",
+   "title": "廠商均衡的決定"
+  },
+  {
+   "id": "CH07-01-02",
+   "chapter": "CH07",
+   "title": "完全競爭廠商短期均衡的三種情形"
+  }
+ ],
+ "sectionWhitelist": {
+  "note": "題目 section 可為節點 ID 或其子節 ID；以下為允許的子節。",
+  "CH03-03": [
+   "CH03-03",
+   "CH03-03-01",
+   "CH03-03-02"
+  ],
+  "CH05-01": [
+   "CH05-01",
+   "CH05-01-01",
+   "CH05-01-02"
+  ],
+  "CH05-02": [
+   "CH05-02",
+   "CH05-02-01",
+   "CH05-02-02"
+  ],
+  "CH05-03": [
+   "CH05-03",
+   "CH05-03-01",
+   "CH05-03-02",
+   "CH05-03-03",
+   "CH05-03-04"
+  ],
+  "CH06-01": [
+   "CH06-01",
+   "CH06-01-01",
+   "CH06-01-02",
+   "CH06-01-03",
+   "CH06-01-04"
+  ],
+  "CH06-03": [
+   "CH06-03",
+   "CH06-03-01",
+   "CH06-03-02"
+  ]
+ },
+ "reviewQuestionFiles": [
+  "data/review/ch03.review.json",
+  "data/review/ch04.review.json",
+  "data/review/ch05.review.json",
+  "data/review/ch06.review.json",
+  "data/review/ch07.review.json"
+ ],
+ "notes": {
+  "demo": "測試題只在教師測試模式（網址加 ?teacher=1）載入；學生端不顯示測試題（教師決策 2026-11-28）。"
+ }
+}

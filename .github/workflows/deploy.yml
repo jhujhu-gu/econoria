@@ -1,0 +1,41 @@
+name: Deploy ECONORIA to GitHub Pages
+# 只能手動執行（不會因 push 自動發布）。發布前須由教師確認：題目已逐題核准、部署帳號與權限正確。
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: '輸入 PUBLISH-STUDENT 確認發布學生版（只含已核准題目）'
+        required: true
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    if: ${{ github.event.inputs.confirm == 'PUBLISH-STUDENT' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # 有 package-lock.json 用 npm ci；沒有則 npm install（真正的 Vite 驗證）
+      - run: if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - run: npm test
+      - run: npm run validate:data
+      - run: npm run build   # = tsc + vite build + 公開版清理 + 嚴格公開檢查
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,3464 @@
+{
+ "generatedBy": "scripts/build-assets.py",
+ "sourceRoot": "04_正式遊戲素材",
+ "counts": {
+  "png": 160,
+  "svg": 30,
+  "total": 190
+ },
+ "problems": [],
+ "skippedNotImplemented": [],
+ "entries": [
+  {
+   "id": "ui/icons/icon-back",
+   "category": "ui",
+   "source": "ui/icons/icon-back.png",
+   "output": "ui/icons/icon-back.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 73132,
+   "outputBytes": 15476,
+   "sourceSha256": "86ba4dd339e86f8f49ddc2785b9d956176983d1ee739bfcfdd9efc10742c4f06",
+   "outputSha256": "726e8b037848f1692d372c8619d297b2581038e1ba169afd3c86630488d9ede5",
+   "renamed": false,
+   "description": "返回"
+  },
+  {
+   "id": "ui/icons/icon-battle",
+   "category": "ui",
+   "source": "ui/icons/icon-battle.png",
+   "output": "ui/icons/icon-battle.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 83636,
+   "outputBytes": 22246,
+   "sourceSha256": "c1eef9e06d22508fcbcf9cdac9f09dc73009415d64b262d6d2404f1ce1033f08",
+   "outputSha256": "f5eba0af62846d631aedcf1b27a4c9fc795e11b77fccaa7bbea7dd31e8309a36",
+   "renamed": false,
+   "description": "戰鬥"
+  },
+  {
+   "id": "ui/icons/icon-boss",
+   "category": "ui",
+   "source": "ui/icons/icon-boss.png",
+   "output": "ui/icons/icon-boss.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 89752,
+   "outputBytes": 22210,
+   "sourceSha256": "18931ddcb22024f7d5abd86e5adf7f7f95204d9f854914c0716649443fda8d52",
+   "outputSha256": "a84399042e6dbc208a367d66efd104bc7ca0b64592be87cdd4b636b66bc169db",
+   "renamed": false,
+   "description": "Boss"
+  },
+  {
+   "id": "ui/icons/icon-close",
+   "category": "ui",
+   "source": "ui/icons/icon-close.png",
+   "output": "ui/icons/icon-close.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 91708,
+   "outputBytes": 19044,
+   "sourceSha256": "1cc3544902bcdd495041ad1a867a7a9a02ba7a17c4c53b042f0f1b5b0e5a6e34",
+   "outputSha256": "f04a815bdbcbfdf763f86afad7ddf34c6e4d32a8ee060b6b8e8beed560f54cdb",
+   "renamed": false,
+   "description": "關閉"
+  },
+  {
+   "id": "ui/icons/icon-codex",
+   "category": "ui",
+   "source": "ui/icons/icon-codex.png",
+   "output": "ui/icons/icon-codex.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 82510,
+   "outputBytes": 18200,
+   "sourceSha256": "b7ad42bee7a445d494fdf3099be88cc548402a6d6eae55a4a10d5f162ba50583",
+   "outputSha256": "627e24d30517a59930efc3d76a11b91afa35fb3375ae7a6402fadf6579b80027",
+   "renamed": false,
+   "description": "知識圖鑑"
+  },
+  {
+   "id": "ui/icons/icon-complete",
+   "category": "ui",
+   "source": "ui/icons/icon-complete.png",
+   "output": "ui/icons/icon-complete.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 94096,
+   "outputBytes": 18930,
+   "sourceSha256": "92eb6fabd02c477c8c1590186fc0e49b5ba3acdab753b029b95c2cdbf98a0aef",
+   "outputSha256": "d2f9a6356adcc51e1b44a3f02565e2b9e1fd33916cf0dd3efd9d7c1f349d61e3",
+   "renamed": false,
+   "description": "完成"
+  },
+  {
+   "id": "ui/icons/icon-dialogue",
+   "category": "ui",
+   "source": "ui/icons/icon-dialogue.png",
+   "output": "ui/icons/icon-dialogue.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 69368,
+   "outputBytes": 16886,
+   "sourceSha256": "2e566f5f344c10dbb294021bc16aa7657b37ea019cca962a22f55f85292bbca8",
+   "outputSha256": "e27aaf47dd1f64da6fca8a499bd62bbcced1827fc721225817a3ac205242c987",
+   "renamed": false,
+   "description": "對話"
+  },
+  {
+   "id": "ui/icons/icon-hint",
+   "category": "ui",
+   "source": "ui/icons/icon-hint.png",
+   "output": "ui/icons/icon-hint.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 64125,
+   "outputBytes": 16600,
+   "sourceSha256": "d7fcefe7b3c0edfbe0d7b145e95dab3eec08141938005a8ab23919988b2851e0",
+   "outputSha256": "877befbcf4e955ea36645426b3ec76c3d0edb1066a88c552621b60039ec7a7a6",
+   "renamed": false,
+   "description": "提示"
+  },
+  {
+   "id": "ui/icons/icon-inventory",
+   "category": "ui",
+   "source": "ui/icons/icon-inventory.png",
+   "output": "ui/icons/icon-inventory.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 93915,
+   "outputBytes": 21222,
+   "sourceSha256": "6982a387e1096d17d72a0f9797353a944022bb1c597da3b6e2d9c943f6b11384",
+   "outputSha256": "a2c7da65f72a20f1974df3a7bad87175504b5ac346979329985ca3af1093b30d",
+   "renamed": false,
+   "description": "背包"
+  },
+  {
+   "id": "ui/icons/icon-lock",
+   "category": "ui",
+   "source": "ui/icons/icon-lock.png",
+   "output": "ui/icons/icon-lock.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 83721,
+   "outputBytes": 17560,
+   "sourceSha256": "23ff4e7ff212f97c269f5c3c335f3a9a2795ee1d508e63901b77af0a2454d821",
+   "outputSha256": "a0f348b1208fa21a55096084eb702800760223c6075a4e21c969517cb80c4c94",
+   "renamed": false,
+   "description": "鎖定"
+  },
+  {
+   "id": "ui/icons/icon-map",
+   "category": "ui",
+   "source": "ui/icons/icon-map.png",
+   "output": "ui/icons/icon-map.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 83535,
+   "outputBytes": 18742,
+   "sourceSha256": "974a625cc6491aa102ceac6ca7ab40c7854ac4817f6b907c0c4075aae460d727",
+   "outputSha256": "726370bd20093c1ee658ff90d2815ad15c524a2b945ab6929112a726cb102902",
+   "renamed": false,
+   "description": "地圖"
+  },
+  {
+   "id": "ui/icons/icon-quest",
+   "category": "ui",
+   "source": "ui/icons/icon-quest.png",
+   "output": "ui/icons/icon-quest.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 89400,
+   "outputBytes": 20244,
+   "sourceSha256": "d04059267f6f284f9165f4f21b092e7983544bd4fc61ac57ae7fb1aec22b9bae",
+   "outputSha256": "1f9f7d4e978cd7fc3875e1f5b81b1b1a226d4ca4acb7d788251ec63742c3437a",
+   "renamed": false,
+   "description": "任務"
+  },
+  {
+   "id": "ui/icons/icon-question",
+   "category": "ui",
+   "source": "ui/icons/icon-question.png",
+   "output": "ui/icons/icon-question.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 80216,
+   "outputBytes": 15878,
+   "sourceSha256": "e79f0e4f7601cf77d754d5197563e381a38e5c3e5a143870a15c5f8b2e57271c",
+   "outputSha256": "7740dc5b8c9cab345e309e91422c23be41eeeb0117cb7b8443194765ee1125a6",
+   "renamed": false,
+   "description": "答題"
+  },
+  {
+   "id": "ui/icons/icon-repair",
+   "category": "ui",
+   "source": "ui/icons/icon-repair.png",
+   "output": "ui/icons/icon-repair.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 87754,
+   "outputBytes": 24034,
+   "sourceSha256": "03cb3a2cd6890a34f22502666b3c2783e1fa63ba520cdf374bfb996ee7f74fb8",
+   "outputSha256": "e0473b15219fcdcacc701c2301e74d993c1e501c83d85f181a9c69b0490f445a",
+   "renamed": false,
+   "description": "錯題修復"
+  },
+  {
+   "id": "ui/icons/icon-settings",
+   "category": "ui",
+   "source": "ui/icons/icon-settings.png",
+   "output": "ui/icons/icon-settings.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 87480,
+   "outputBytes": 20182,
+   "sourceSha256": "d408a9d0c6acdc78d9ffd4fa32ac3d18ffa7647f4c44af890ccf63eaf33f9c46",
+   "outputSha256": "492076320f8db2e593e7672bd7e891107b0da10da936bef4d33a8f73c051bf19",
+   "renamed": false,
+   "description": "設定"
+  },
+  {
+   "id": "ui/icons/icon-shop",
+   "category": "ui",
+   "source": "ui/icons/icon-shop.png",
+   "output": "ui/icons/icon-shop.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 301836,
+   "outputBytes": 26640,
+   "sourceSha256": "5f8d48259fa26bcaf41d0adf29ae425e28b7765f35f1decbdd439484684c927d",
+   "outputSha256": "3f22f459170ef951a7a6e1289acbb1f2fad7a9d7cb408904538da1bc52c0d05d",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "ui/icons/icon-unlock",
+   "category": "ui",
+   "source": "ui/icons/icon-unlock.png",
+   "output": "ui/icons/icon-unlock.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 80698,
+   "outputBytes": 19468,
+   "sourceSha256": "01c76ff628cf6a594a143937b8705a914650ebe7871e6546254e68d8621101ee",
+   "outputSha256": "dba6a3eb4578ea0040b3ef83cd79f2613be4a7fafe098eaa5a07cde5c650272d",
+   "renamed": false,
+   "description": "解鎖"
+  },
+  {
+   "id": "brand/logo-emblem",
+   "category": "brand",
+   "source": "brand/logo-emblem.png.png",
+   "output": "brand/logo-emblem.webp",
+   "sourceSize": [
+    1254,
+    1254
+   ],
+   "outputSize": [
+    1200,
+    1200
+   ],
+   "sourceBytes": 2321603,
+   "outputBytes": 368488,
+   "sourceSha256": "d37f5086f616e305df4005af77d5a19cea6abd5fa326d64ccf0909d4997be825",
+   "outputSha256": "890d967d3551ed476c1c99798241688e1ef892cf1d1da229707bbd72316f90b0",
+   "renamed": true
+  },
+  {
+   "id": "brand/logo-full",
+   "category": "brand",
+   "source": "brand/logo-full.png.png",
+   "output": "brand/logo-full.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1200,
+    800
+   ],
+   "sourceBytes": 3073151,
+   "outputBytes": 328428,
+   "sourceSha256": "83ae7edbc9548ad8683a9ed8c0db1ebe4006fcb15f27ac78cbb3452cd29f66a8",
+   "outputSha256": "3e8e0763b4b2d9821f2392ad573d2468d84524d698cb0b7f34a14c82f2eb3cd5",
+   "renamed": true
+  },
+  {
+   "id": "brand/logo-horizontal",
+   "category": "brand",
+   "source": "brand/logo-horizontal.png.png",
+   "output": "brand/logo-horizontal.webp",
+   "sourceSize": [
+    2172,
+    724
+   ],
+   "outputSize": [
+    1200,
+    400
+   ],
+   "sourceBytes": 2571575,
+   "outputBytes": 183558,
+   "sourceSha256": "fdad1e9471302913b82c2d5e6b04a6610bebdc6787dbaef626362765de754924",
+   "outputSha256": "17888d7ea04adce8793283028bc8abbc1fe98a9160b89bf5ae03163f643dc746",
+   "renamed": true
+  },
+  {
+   "id": "brand/logo-original",
+   "category": "brand",
+   "source": "brand/logo-original.png.png",
+   "output": "brand/logo-original.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1200,
+    800
+   ],
+   "sourceBytes": 3245021,
+   "outputBytes": 263504,
+   "sourceSha256": "1522c35bf5f60a82ebc5647d6ce94e01fe552eac053a32040177c8c67c890f4e",
+   "outputSha256": "3d8f40d3574416b053c96bd852d6b59d9d2c70a985f2b2e034fd2dd69a8a8367",
+   "renamed": true
+  },
+  {
+   "id": "characters/tortoiseshell/attack",
+   "category": "characters",
+   "source": "characters/tortoiseshell/attack.png",
+   "output": "characters/tortoiseshell/attack.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 262776,
+   "outputBytes": 56374,
+   "sourceSha256": "9a3666c2ebd2eb566b04faecd11374145af0710e8ebcccd1b9419e9761a51fd1",
+   "outputSha256": "9ee5d57f1a101e323a91a0f99245bef373b965f30734df21e051956ba7cecc28",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/avatar",
+   "category": "characters",
+   "source": "characters/tortoiseshell/avatar.png",
+   "output": "characters/tortoiseshell/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 392689,
+   "outputBytes": 73902,
+   "sourceSha256": "848799fac5a3196b55f4f1e633a40b750b214be42e484a7037c492a4b831998a",
+   "outputSha256": "48f89c2b46b2b02949d0e32c1203cc34c87ffd9cdc09e28f9a9b116f7c2e3750",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/defeat",
+   "category": "characters",
+   "source": "characters/tortoiseshell/defeat.png",
+   "output": "characters/tortoiseshell/defeat.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 176490,
+   "outputBytes": 38572,
+   "sourceSha256": "b3f26f1c981044c2637b3c2470f76647d2ce1f705f0bf6c341d9919f59497629",
+   "outputSha256": "049cf02ac4b0345ddac918e7cc900a77f5c5e6bbe92a2be9759e30c676ab05f6",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/hurt",
+   "category": "characters",
+   "source": "characters/tortoiseshell/hurt.png",
+   "output": "characters/tortoiseshell/hurt.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 204666,
+   "outputBytes": 44528,
+   "sourceSha256": "70da4bab5304f0d181b4f0ba19c3e2e01713a281c84e5cf9bb78733733c665fc",
+   "outputSha256": "aefbfddf1668ac72a16f234caeff76d730ca425b658ed2ff7986d46a002d2086",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/idle",
+   "category": "characters",
+   "source": "characters/tortoiseshell/idle.png",
+   "output": "characters/tortoiseshell/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 188259,
+   "outputBytes": 39624,
+   "sourceSha256": "2eac70135f913ba8dc8cba6a756d9c792502ba9a49ce048407bd8339690bfe7a",
+   "outputSha256": "21fe4ee659a4a8ce5d911a5874300a68246c2bcc70bf7e80f292d3728975fcbf",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/portrait",
+   "category": "characters",
+   "source": "characters/tortoiseshell/portrait.png",
+   "output": "characters/tortoiseshell/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 889097,
+   "outputBytes": 51076,
+   "sourceSha256": "dc55e8223bc944b7939e4c719db7b27b01804dfa7d56173449063a8f64b97f02",
+   "outputSha256": "94793aabc0241584aa4a34741dbeb94143b37c3c7a790e290c3401500f67608d",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/thinking",
+   "category": "characters",
+   "source": "characters/tortoiseshell/thinking.png",
+   "output": "characters/tortoiseshell/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 190074,
+   "outputBytes": 40942,
+   "sourceSha256": "e876e736f5942af998cf1e896f4f66abc288ca88d2669360848749101cd9cef0",
+   "outputSha256": "c86e4797184fb9cd9f674d640025be844fa61c92c62d8f92a05cf3dbfddf89e6",
+   "renamed": false
+  },
+  {
+   "id": "characters/tortoiseshell/victory",
+   "category": "characters",
+   "source": "characters/tortoiseshell/victory.png",
+   "output": "characters/tortoiseshell/victory.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 222207,
+   "outputBytes": 46222,
+   "sourceSha256": "cc753c90689312427a719d17ef4b8de2c8d82b1fd40f27c2129e20382ed02232",
+   "outputSha256": "48c7cea20ebaa63ae8974dfd1971f7295b011251d3c70eadf99c7638bbabcd2a",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/attack",
+   "category": "characters",
+   "source": "characters/calico/attack.png",
+   "output": "characters/calico/attack.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 309566,
+   "outputBytes": 63292,
+   "sourceSha256": "e8d9cf6a86f1a3021569b7b88170f6e84bb50edec59a012597dcfe4d98d7db86",
+   "outputSha256": "1715b454a7d1f672bcaf9cde4dc2567959ac6f1735d3588b47c7f4ff61340bcc",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/avatar",
+   "category": "characters",
+   "source": "characters/calico/avatar.png",
+   "output": "characters/calico/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 398549,
+   "outputBytes": 74148,
+   "sourceSha256": "d997677e2d619842f3b3a94124eb70f234382222277237125ba87e67d902e742",
+   "outputSha256": "8b0746b9253c8a5ee6530a42ac5e73822e9ccb449822d7af1e4af4c318dd2af9",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/defeat",
+   "category": "characters",
+   "source": "characters/calico/defeat.png",
+   "output": "characters/calico/defeat.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 196491,
+   "outputBytes": 40686,
+   "sourceSha256": "d99a4d7983e701f722a1c0c57288a1a8da2da971547011bc1b7b12f9222bc47e",
+   "outputSha256": "2fed86f25073ecc8eb38be9f2d784bc354a09c2b2ebabc2421acb596177b4c9b",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/hurt",
+   "category": "characters",
+   "source": "characters/calico/hurt.png",
+   "output": "characters/calico/hurt.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 194100,
+   "outputBytes": 42472,
+   "sourceSha256": "42ed83e662a1087b70d96c069b5b138ceabf7e6f59575ee0e1912dd107997b63",
+   "outputSha256": "507ea82c991996377f558fa9b52d60384bf494cca9662941da2af98ade016f02",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/idle",
+   "category": "characters",
+   "source": "characters/calico/idle.png",
+   "output": "characters/calico/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 199231,
+   "outputBytes": 39346,
+   "sourceSha256": "a87fbf80f519949919b0a425cd583acef87e0c4197cb7353f3d9edb49df2a77c",
+   "outputSha256": "80a1c977a645c9f1382646ef3906709127e78ff610a3d11cd7107274ec60467a",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/portrait",
+   "category": "characters",
+   "source": "characters/calico/portrait.png",
+   "output": "characters/calico/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 880912,
+   "outputBytes": 49228,
+   "sourceSha256": "e40e46223d510ff2e79f11f5c93055f8c9292aacbeff34bcc593a47295dd3d79",
+   "outputSha256": "0366abdfb6880ed2b999b9a60528070ef107e5173f2396465a004b793ab77acb",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/thinking",
+   "category": "characters",
+   "source": "characters/calico/thinking.png",
+   "output": "characters/calico/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 201983,
+   "outputBytes": 40080,
+   "sourceSha256": "24614b1a55d5311b39f8896d651f2219c0f5cfe3313ae96ba09f9fab80ad4b0f",
+   "outputSha256": "4a8a398b48fbb10e9b27db220b60af80587c7e9609af9a6951fa751aa71b6311",
+   "renamed": false
+  },
+  {
+   "id": "characters/calico/victory",
+   "category": "characters",
+   "source": "characters/calico/victory.png",
+   "output": "characters/calico/victory.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 233773,
+   "outputBytes": 50392,
+   "sourceSha256": "2375513649f4a0be358d3735330d9929c45c40c05c4615e49d09318cf0f58080",
+   "outputSha256": "697d25458258005b0690f900131b107cf1fa12a484b5d7636203a9e15204fc01",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/attack",
+   "category": "characters",
+   "source": "characters/gray-tabby/attack.png",
+   "output": "characters/gray-tabby/attack.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 279101,
+   "outputBytes": 63014,
+   "sourceSha256": "f51a5b0e7ce458e218fbfca3afccffbb3b72bff3bafe7a588b7d2c129b05c38f",
+   "outputSha256": "f2d9f047e8a62fa3ebe5425e6913de9f1510032e7210f7e8c0bd7b80ae734bf3",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/avatar",
+   "category": "characters",
+   "source": "characters/gray-tabby/avatar.png",
+   "output": "characters/gray-tabby/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 394887,
+   "outputBytes": 72364,
+   "sourceSha256": "0dba1846c0039dae06bfc907d336e158c17a4a2dbb9e459c61fcc070854098fd",
+   "outputSha256": "d43774229d4b998239ba6b86de70fdb9b51e39f5ad1d93655d9b65503824701e",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/defeat",
+   "category": "characters",
+   "source": "characters/gray-tabby/defeat.png",
+   "output": "characters/gray-tabby/defeat.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 197746,
+   "outputBytes": 41662,
+   "sourceSha256": "ab401c05bd86959d0ea44b82a6d354c83cd9c565b82bd6a491898c28f321a0c4",
+   "outputSha256": "5cccc90db1d39abf857efc1dcce59749ec744b941c9e150f708ec80f1f43d5bb",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/hurt",
+   "category": "characters",
+   "source": "characters/gray-tabby/hurt.png",
+   "output": "characters/gray-tabby/hurt.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 202561,
+   "outputBytes": 41324,
+   "sourceSha256": "2821feb33e8ebae3a4c46e6f4817d3cd3ba3c430e679dfd38cbcf550c4f17913",
+   "outputSha256": "931583e535634d9c53a9b44663a2a7a14952551e82a107527a6ff31f80440411",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/idle",
+   "category": "characters",
+   "source": "characters/gray-tabby/idle.png",
+   "output": "characters/gray-tabby/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 201252,
+   "outputBytes": 39426,
+   "sourceSha256": "22e4aad022ebd5d132b5ea7c594a18970dd511caa16e675af95569f517baf4e7",
+   "outputSha256": "ab6e64cd2e9443989966f2029f4109ab2069433c62a1f15c2917b5cf7bb59249",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/portrait",
+   "category": "characters",
+   "source": "characters/gray-tabby/portrait.png",
+   "output": "characters/gray-tabby/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 924613,
+   "outputBytes": 50736,
+   "sourceSha256": "50c1975510d2e3bb55db47922be00feed968aed566fe03b8cdcf41875d676eec",
+   "outputSha256": "122f2480cede793bcb07c1c12fcba9521ac8ba107b26927e04e687a79443b7bc",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/thinking",
+   "category": "characters",
+   "source": "characters/gray-tabby/thinking.png",
+   "output": "characters/gray-tabby/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 202051,
+   "outputBytes": 39044,
+   "sourceSha256": "5e0bc2fcb2318454359d4f3ffe7c7302e2f68f208e254de25c0584807dffe8a0",
+   "outputSha256": "280c33e48f88e64f9abb9eb837f4817b1c41020f3b683e6211284a1dcea62a2a",
+   "renamed": false
+  },
+  {
+   "id": "characters/gray-tabby/victory",
+   "category": "characters",
+   "source": "characters/gray-tabby/victory.png",
+   "output": "characters/gray-tabby/victory.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 237156,
+   "outputBytes": 48874,
+   "sourceSha256": "f8da1ef631a20c36f27cc71ee9ae35d94e3b581673de4e54ed9198281b1ca51b",
+   "outputSha256": "bf15b1cbc354ffe8c6304703f930c6ae19d4999d6b097a8e7d9392bc9329b848",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/attack",
+   "category": "characters",
+   "source": "characters/orange-tabby/attack.png",
+   "output": "characters/orange-tabby/attack.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 304426,
+   "outputBytes": 67568,
+   "sourceSha256": "8f093299685cbbb6af71191de297eb9a8f5a960d2a5bee16bbc48b9cd336ca77",
+   "outputSha256": "d8287b8cc8d52358541ae297def42d525b0ffe3d5d6f12160b69d12192db6b87",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/avatar",
+   "category": "characters",
+   "source": "characters/orange-tabby/avatar.png",
+   "output": "characters/orange-tabby/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 418756,
+   "outputBytes": 77786,
+   "sourceSha256": "0ca8714378cbcd4866ffdd81500533c942e4bbdcc63683a98c2ec80fd48186f6",
+   "outputSha256": "19acb0ede0367307c4945be3e7a27af76b0e81def9edcb775e9688a259050462",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/defeat",
+   "category": "characters",
+   "source": "characters/orange-tabby/defeat.png",
+   "output": "characters/orange-tabby/defeat.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 185577,
+   "outputBytes": 39408,
+   "sourceSha256": "8505a4cbdaf7f241e4cf654aa43de28e1fe4600fe1f258c37b075d29d381cfc0",
+   "outputSha256": "d06198b49a871a60978c8fe7bd210a7d97ab963f7c5b6a87e2c4a6528abf9c0e",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/hurt",
+   "category": "characters",
+   "source": "characters/orange-tabby/hurt.png",
+   "output": "characters/orange-tabby/hurt.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 198043,
+   "outputBytes": 42896,
+   "sourceSha256": "3f8c70c4dd6f210d345d489abac5e5f8ad0f7413e36b0a5a78a5277cd988b6cb",
+   "outputSha256": "bf56fcf6af576ba2687d93bf942d4d67e4090c6e51a096d919a452a944d18139",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/idle",
+   "category": "characters",
+   "source": "characters/orange-tabby/idle.png",
+   "output": "characters/orange-tabby/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 207763,
+   "outputBytes": 42636,
+   "sourceSha256": "190b64e89a9540771c430222a8df2ece13da02700ffa0d444cb0e1fc8453cff4",
+   "outputSha256": "86d1897ee97c259647b9e395440adbc3a510157ccebe2bb70e001f7fcc4a584b",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/portrait",
+   "category": "characters",
+   "source": "characters/orange-tabby/portrait.png",
+   "output": "characters/orange-tabby/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 986949,
+   "outputBytes": 52924,
+   "sourceSha256": "ce9d11e2357fc99741f5708c4a680bc32da6bc63f96462b3acc26922af068b2f",
+   "outputSha256": "ca6bde853e4013d7481ad1bd7eaf63826a50c391508e03cbf4b68688f0e04559",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/thinking",
+   "category": "characters",
+   "source": "characters/orange-tabby/thinking.png",
+   "output": "characters/orange-tabby/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 210251,
+   "outputBytes": 43026,
+   "sourceSha256": "05dcd76cb7a558c8ba6bb5494e0402053d435a97bbda1a812ce6edfdf24e6256",
+   "outputSha256": "e41aa1ce8fb9db7aeae74a4ebc03c873ec117d978512e87423106e469c2955ad",
+   "renamed": false
+  },
+  {
+   "id": "characters/orange-tabby/victory",
+   "category": "characters",
+   "source": "characters/orange-tabby/victory.png",
+   "output": "characters/orange-tabby/victory.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 249450,
+   "outputBytes": 53182,
+   "sourceSha256": "ee2ed12759c876b3c615418ee56ff8dde3cf3c3078b0bee9c957406d739ecdd1",
+   "outputSha256": "9cd7b1e59eb5abdfe3b4d1b3acb9a79d9bf5517f8ca945cc96c2b01cca588698",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/attack",
+   "category": "characters",
+   "source": "characters/black-white/attack.png",
+   "output": "characters/black-white/attack.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 265862,
+   "outputBytes": 56678,
+   "sourceSha256": "94d6f378853d8e0b33cb72470ccd95813c4ae7694a6cbbcf1447ac03f3ba8723",
+   "outputSha256": "8546ad024e3f90032fabbbd9196e71f53c81d1611ffa4d762c1b385ee23b9e2f",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/avatar",
+   "category": "characters",
+   "source": "characters/black-white/avatar.png",
+   "output": "characters/black-white/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 369900,
+   "outputBytes": 72342,
+   "sourceSha256": "3e5f700409a284d4b365a3edcbd6ad0bb3068e7ab3ffe6817d1e9fdfa3444e21",
+   "outputSha256": "0398517196ae380cc92296c8a2beb0973e825a516656229c3f8e3681f55b083a",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/defeat",
+   "category": "characters",
+   "source": "characters/black-white/defeat.png",
+   "output": "characters/black-white/defeat.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 190164,
+   "outputBytes": 42534,
+   "sourceSha256": "580fef3864f05f6faec7ed16a2c961374dac4e6c2856e33c79a130e920fa4724",
+   "outputSha256": "887251ff32a601839b282fa2ad09def2d98b898744be3d0bbd612cdb83df4cc4",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/hurt",
+   "category": "characters",
+   "source": "characters/black-white/hurt.png",
+   "output": "characters/black-white/hurt.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 208456,
+   "outputBytes": 48208,
+   "sourceSha256": "46393e6678354b44967509ca29432fb55745a5cbc77add62e179867cf2f84981",
+   "outputSha256": "c8f34b431d8f4cbc543a809faf249db58a7fe45cddd164b3535dcf16982995a3",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/idle",
+   "category": "characters",
+   "source": "characters/black-white/idle.png",
+   "output": "characters/black-white/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 189636,
+   "outputBytes": 40096,
+   "sourceSha256": "50fa0e3d65dcd1483cd51cdc3e34ffe9c2185afeedeed3b86402a8d6dcc1716f",
+   "outputSha256": "9c8eb14f9cbe579d2784d6c3904679bb28ae6cf388a0b7ec985f3e5e505b74d3",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/portrait",
+   "category": "characters",
+   "source": "characters/black-white/portrait.png",
+   "output": "characters/black-white/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 868583,
+   "outputBytes": 49430,
+   "sourceSha256": "ffe6a411a6fec6959d1e6276686d9e71c66074e2b60fa8e966bb8e244f1a76ec",
+   "outputSha256": "e7421ba366512437b4202985067f10af9b729cf22bf8b1c89d12af5b646f98cd",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/thinking",
+   "category": "characters",
+   "source": "characters/black-white/thinking.png",
+   "output": "characters/black-white/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 196362,
+   "outputBytes": 41802,
+   "sourceSha256": "76715fc902af1f80c67b7c9c32fdbde400652eecde63676ba6e74d78d0558960",
+   "outputSha256": "bee97652f9e2d042b34d255425e9749852ae35bc53fc20b0c00595ab0a00173a",
+   "renamed": false
+  },
+  {
+   "id": "characters/black-white/victory",
+   "category": "characters",
+   "source": "characters/black-white/victory.png",
+   "output": "characters/black-white/victory.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 231587,
+   "outputBytes": 49834,
+   "sourceSha256": "78c3202dd8f879fc494a0475e5a769a92d1e3df53bc9eceefb676c11ad0f2109",
+   "outputSha256": "ebe9d5e115eb9af7c4394f37578774389049226e5646e726cb644c9af5f0d0de",
+   "renamed": false
+  },
+  {
+   "id": "economics/ch04/producer-surplus",
+   "category": "economics",
+   "source": "economics/ch04/producer-surplus.svg",
+   "output": "economics/ch04/producer-surplus.svg",
+   "sourceBytes": 1674,
+   "outputBytes": 1674,
+   "sourceSha256": "80ab21c29402aba84b852c833e9de7ac61fb0e7ffbaef86bf8ee1e5bbcd13697",
+   "outputSha256": "80ab21c29402aba84b852c833e9de7ac61fb0e7ffbaef86bf8ee1e5bbcd13697",
+   "renamed": false,
+   "viewBox": "0 0 660 500"
+  },
+  {
+   "id": "economics/ch04/production-blank",
+   "category": "economics",
+   "source": "economics/ch04/production-blank.svg",
+   "output": "economics/ch04/production-blank.svg",
+   "sourceBytes": 1474,
+   "outputBytes": 1474,
+   "sourceSha256": "bbb0e499e1e2339f85074a339c95bae010c7f35cfce62025924048f472584a00",
+   "outputSha256": "bbb0e499e1e2339f85074a339c95bae010c7f35cfce62025924048f472584a00",
+   "renamed": false,
+   "viewBox": "0 0 660 690"
+  },
+  {
+   "id": "economics/ch04/production-full",
+   "category": "economics",
+   "source": "economics/ch04/production-full.svg",
+   "output": "economics/ch04/production-full.svg",
+   "sourceBytes": 46229,
+   "outputBytes": 46229,
+   "sourceSha256": "fcae26b119d1a58440b7b0a92a711cdc6c7567708d7e1ff690732656143ec019",
+   "outputSha256": "fcae26b119d1a58440b7b0a92a711cdc6c7567708d7e1ff690732656143ec019",
+   "renamed": false,
+   "viewBox": "0 0 660 690"
+  },
+  {
+   "id": "economics/ch04/production-stages",
+   "category": "economics",
+   "source": "economics/ch04/production-stages.svg",
+   "output": "economics/ch04/production-stages.svg",
+   "sourceBytes": 46806,
+   "outputBytes": 46806,
+   "sourceSha256": "bf4e1c0b4695b90202943336b85c41cc3691b462820bc573ca93219a98993cd0",
+   "outputSha256": "bf4e1c0b4695b90202943336b85c41cc3691b462820bc573ca93219a98993cd0",
+   "renamed": false,
+   "viewBox": "0 0 660 690"
+  },
+  {
+   "id": "economics/ch04/returns-stages",
+   "category": "economics",
+   "source": "economics/ch04/returns-stages.svg",
+   "output": "economics/ch04/returns-stages.svg",
+   "sourceBytes": 46806,
+   "outputBytes": 46806,
+   "sourceSha256": "c0c593121520b6dae57150984e5f3091a30c860ef0852adec8223b779c1de9aa",
+   "outputSha256": "c0c593121520b6dae57150984e5f3091a30c860ef0852adec8223b779c1de9aa",
+   "renamed": false,
+   "viewBox": "0 0 660 690"
+  },
+  {
+   "id": "economics/ch04/social-welfare",
+   "category": "economics",
+   "source": "economics/ch04/social-welfare.svg",
+   "output": "economics/ch04/social-welfare.svg",
+   "sourceBytes": 1959,
+   "outputBytes": 1959,
+   "sourceSha256": "820daf56037fad178e4a25c65e751e500681117bcce7322a3fe6da4c297c630e",
+   "outputSha256": "820daf56037fad178e4a25c65e751e500681117bcce7322a3fe6da4c297c630e",
+   "renamed": false,
+   "viewBox": "0 0 660 500"
+  },
+  {
+   "id": "economics/ch04/surplus-quiz",
+   "category": "economics",
+   "source": "economics/ch04/surplus-quiz.svg",
+   "output": "economics/ch04/surplus-quiz.svg",
+   "sourceBytes": 1676,
+   "outputBytes": 1676,
+   "sourceSha256": "2dac02af95975795a5a780747f22fee2d9b913cdf67aa0404e7eaf6c0296d87b",
+   "outputSha256": "2dac02af95975795a5a780747f22fee2d9b913cdf67aa0404e7eaf6c0296d87b",
+   "renamed": false,
+   "viewBox": "0 0 660 500"
+  },
+  {
+   "id": "economics/ch06/imperfect-competition-revenue",
+   "category": "economics",
+   "source": "economics/ch06/imperfect-competition-revenue.svg",
+   "output": "economics/ch06/imperfect-competition-revenue.svg",
+   "sourceBytes": 4844,
+   "outputBytes": 4844,
+   "sourceSha256": "e9879bcc977cd75fb94778577b7bf0d6bc5de999bce40913819b7625dfe120bf",
+   "outputSha256": "e9879bcc977cd75fb94778577b7bf0d6bc5de999bce40913819b7625dfe120bf",
+   "renamed": false,
+   "viewBox": "0 0 820 1100"
+  },
+  {
+   "id": "economics/ch06/market-firm-demand",
+   "category": "economics",
+   "source": "economics/ch06/market-firm-demand.svg",
+   "output": "economics/ch06/market-firm-demand.svg",
+   "sourceBytes": 2486,
+   "outputBytes": 2486,
+   "sourceSha256": "16ccdf4b9c2a9ba844e38fa8b7353d87361d91b071705b939ec6ec2408c3571c",
+   "outputSha256": "16ccdf4b9c2a9ba844e38fa8b7353d87361d91b071705b939ec6ec2408c3571c",
+   "renamed": false,
+   "viewBox": "0 0 790 560"
+  },
+  {
+   "id": "economics/ch06/perfect-competition-ar-mr",
+   "category": "economics",
+   "source": "economics/ch06/perfect-competition-ar-mr.svg",
+   "output": "economics/ch06/perfect-competition-ar-mr.svg",
+   "sourceBytes": 1050,
+   "outputBytes": 1050,
+   "sourceSha256": "41a99aedd02b339d02830165251ceaacb9102262cdf5329d383c06f17d439cee",
+   "outputSha256": "41a99aedd02b339d02830165251ceaacb9102262cdf5329d383c06f17d439cee",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch06/perfect-competition-tr",
+   "category": "economics",
+   "source": "economics/ch06/perfect-competition-tr.svg",
+   "output": "economics/ch06/perfect-competition-tr.svg",
+   "sourceBytes": 2403,
+   "outputBytes": 2403,
+   "sourceSha256": "ca4a4c044dfcc7f1274af79f876ef815506490dd742c60eb2e092a2948f3ce72",
+   "outputSha256": "ca4a4c044dfcc7f1274af79f876ef815506490dd742c60eb2e092a2948f3ce72",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch06/revenue-comparison-quiz",
+   "category": "economics",
+   "source": "economics/ch06/revenue-comparison-quiz.svg",
+   "output": "economics/ch06/revenue-comparison-quiz.svg",
+   "sourceBytes": 4607,
+   "outputBytes": 4607,
+   "sourceSha256": "514d027f6a4d9e2f579bd6de521510847de25a982713414be59b83e8464cdde1",
+   "outputSha256": "514d027f6a4d9e2f579bd6de521510847de25a982713414be59b83e8464cdde1",
+   "renamed": false,
+   "viewBox": "0 0 820 1100"
+  },
+  {
+   "id": "economics/ch03/consumer-surplus-quiz",
+   "category": "economics",
+   "source": "economics/ch03/consumer-surplus-quiz.svg",
+   "output": "economics/ch03/consumer-surplus-quiz.svg",
+   "sourceBytes": 931,
+   "outputBytes": 931,
+   "sourceSha256": "617d4346ec61c8a231e5a7a2d3b49145648de48da573acf2ea021a8bf7306118",
+   "outputSha256": "617d4346ec61c8a231e5a7a2d3b49145648de48da573acf2ea021a8bf7306118",
+   "renamed": false,
+   "viewBox": "0 0 660 500"
+  },
+  {
+   "id": "economics/ch03/consumer-surplus",
+   "category": "economics",
+   "source": "economics/ch03/consumer-surplus.svg",
+   "output": "economics/ch03/consumer-surplus.svg",
+   "sourceBytes": 1187,
+   "outputBytes": 1187,
+   "sourceSha256": "68ebb869807686bbd9eed569d8b18852ab8b6aa842679a537d368d12f23ba2f6",
+   "outputSha256": "68ebb869807686bbd9eed569d8b18852ab8b6aa842679a537d368d12f23ba2f6",
+   "renamed": false,
+   "viewBox": "0 0 660 500"
+  },
+  {
+   "id": "economics/ch03/water-diamond-quiz",
+   "category": "economics",
+   "source": "economics/ch03/water-diamond-quiz.svg",
+   "output": "economics/ch03/water-diamond-quiz.svg",
+   "sourceBytes": 3382,
+   "outputBytes": 3382,
+   "sourceSha256": "81d3b961da1b1c3b44b8c44daae8d55b945cd4f8bd6172d745a4166fcb10b189",
+   "outputSha256": "81d3b961da1b1c3b44b8c44daae8d55b945cd4f8bd6172d745a4166fcb10b189",
+   "renamed": false,
+   "viewBox": "0 0 690 430"
+  },
+  {
+   "id": "economics/ch03/water-diamond",
+   "category": "economics",
+   "source": "economics/ch03/water-diamond.svg",
+   "output": "economics/ch03/water-diamond.svg",
+   "sourceBytes": 3385,
+   "outputBytes": 3385,
+   "sourceSha256": "2c22a8b55a8952c45f6d13947b3f2d3a6a738ad755a3a1ad022e114e85c8d34f",
+   "outputSha256": "2c22a8b55a8952c45f6d13947b3f2d3a6a738ad755a3a1ad022e114e85c8d34f",
+   "renamed": false,
+   "viewBox": "0 0 690 430"
+  },
+  {
+   "id": "economics/ch07/economic-loss",
+   "category": "economics",
+   "source": "economics/ch07/economic-loss.svg",
+   "output": "economics/ch07/economic-loss.svg",
+   "sourceBytes": 8036,
+   "outputBytes": 8036,
+   "sourceSha256": "d9f5b8d4637d5965bbd8a9c1ac533eff7c7ab16be3ae6722211e332243e65190",
+   "outputSha256": "d9f5b8d4637d5965bbd8a9c1ac533eff7c7ab16be3ae6722211e332243e65190",
+   "renamed": false,
+   "viewBox": "0 0 850 560"
+  },
+  {
+   "id": "economics/ch07/normal-profit",
+   "category": "economics",
+   "source": "economics/ch07/normal-profit.svg",
+   "output": "economics/ch07/normal-profit.svg",
+   "sourceBytes": 7722,
+   "outputBytes": 7722,
+   "sourceSha256": "544535a457a0f82251a6baeddd8a6351fa270a9f1119f68f813edea97f473697",
+   "outputSha256": "544535a457a0f82251a6baeddd8a6351fa270a9f1119f68f813edea97f473697",
+   "renamed": false,
+   "viewBox": "0 0 850 560"
+  },
+  {
+   "id": "economics/ch07/profit-maximization",
+   "category": "economics",
+   "source": "economics/ch07/profit-maximization.svg",
+   "output": "economics/ch07/profit-maximization.svg",
+   "sourceBytes": 4914,
+   "outputBytes": 4914,
+   "sourceSha256": "a8004b9de2e019ee26f0ccb312f5dff17d7c9e795420c4c5ba6305b9ed25672f",
+   "outputSha256": "a8004b9de2e019ee26f0ccb312f5dff17d7c9e795420c4c5ba6305b9ed25672f",
+   "renamed": false,
+   "viewBox": "0 0 850 560"
+  },
+  {
+   "id": "economics/ch07/short-run-equilibrium-quiz",
+   "category": "economics",
+   "source": "economics/ch07/short-run-equilibrium-quiz.svg",
+   "output": "economics/ch07/short-run-equilibrium-quiz.svg",
+   "sourceBytes": 7952,
+   "outputBytes": 7952,
+   "sourceSha256": "bc64236cbfdbd451fe53a47c328958c1f2df4f6087b4af670d7cc36faf780761",
+   "outputSha256": "bc64236cbfdbd451fe53a47c328958c1f2df4f6087b4af670d7cc36faf780761",
+   "renamed": false,
+   "viewBox": "0 0 850 560"
+  },
+  {
+   "id": "economics/ch07/supernormal-profit",
+   "category": "economics",
+   "source": "economics/ch07/supernormal-profit.svg",
+   "output": "economics/ch07/supernormal-profit.svg",
+   "sourceBytes": 8056,
+   "outputBytes": 8056,
+   "sourceSha256": "6008e247024f6a472121b133a4686ca8dc3c60198e651ef6c1e168de78a9e506",
+   "outputSha256": "6008e247024f6a472121b133a4686ca8dc3c60198e651ef6c1e168de78a9e506",
+   "renamed": false,
+   "viewBox": "0 0 850 560"
+  },
+  {
+   "id": "economics/ch05/cost-correspondence",
+   "category": "economics",
+   "source": "economics/ch05/cost-correspondence.svg",
+   "output": "economics/ch05/cost-correspondence.svg",
+   "sourceBytes": 21786,
+   "outputBytes": 21786,
+   "sourceSha256": "9ee1299b6debbe994217eb56a89148e53ff161ea8c33687e7b4d6b1bce4509c4",
+   "outputSha256": "9ee1299b6debbe994217eb56a89148e53ff161ea8c33687e7b4d6b1bce4509c4",
+   "renamed": false,
+   "viewBox": "0 0 770 1120"
+  },
+  {
+   "id": "economics/ch05/cost-quiz",
+   "category": "economics",
+   "source": "economics/ch05/cost-quiz.svg",
+   "output": "economics/ch05/cost-quiz.svg",
+   "sourceBytes": 21570,
+   "outputBytes": 21570,
+   "sourceSha256": "025b1cd2e8fdc152cbacca95b7f0349b0061de6d15305bc849d59dba8e115930",
+   "outputSha256": "025b1cd2e8fdc152cbacca95b7f0349b0061de6d15305bc849d59dba8e115930",
+   "renamed": false,
+   "viewBox": "0 0 770 1120"
+  },
+  {
+   "id": "economics/ch05/external-economies",
+   "category": "economics",
+   "source": "economics/ch05/external-economies.svg",
+   "output": "economics/ch05/external-economies.svg",
+   "sourceBytes": 14590,
+   "outputBytes": 14590,
+   "sourceSha256": "72483bdffb0a3d6a61d964ba372312c96342139cdf4307d7e133ba21f6975c8f",
+   "outputSha256": "72483bdffb0a3d6a61d964ba372312c96342139cdf4307d7e133ba21f6975c8f",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch05/fixed-cost",
+   "category": "economics",
+   "source": "economics/ch05/fixed-cost.svg",
+   "output": "economics/ch05/fixed-cost.svg",
+   "sourceBytes": 8920,
+   "outputBytes": 8920,
+   "sourceSha256": "4ec104a081ea2cbb28fc49abc0b5e08a7c8d4a4f9e03861c547f9e7bf051247b",
+   "outputSha256": "4ec104a081ea2cbb28fc49abc0b5e08a7c8d4a4f9e03861c547f9e7bf051247b",
+   "renamed": false,
+   "viewBox": "0 0 770 1120"
+  },
+  {
+   "id": "economics/ch05/long-run-cost-quiz",
+   "category": "economics",
+   "source": "economics/ch05/long-run-cost-quiz.svg",
+   "output": "economics/ch05/long-run-cost-quiz.svg",
+   "sourceBytes": 9814,
+   "outputBytes": 9814,
+   "sourceSha256": "b6904d0c5407126f0cf9c17994dbf0e3b283e3ef8b372f6df77cdf086441ff59",
+   "outputSha256": "b6904d0c5407126f0cf9c17994dbf0e3b283e3ef8b372f6df77cdf086441ff59",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch05/long-run-total-cost",
+   "category": "economics",
+   "source": "economics/ch05/long-run-total-cost.svg",
+   "output": "economics/ch05/long-run-total-cost.svg",
+   "sourceBytes": 5170,
+   "outputBytes": 5170,
+   "sourceSha256": "26e6cb47662a82c2b85dbdc8f4d7b802007c694ec4332a6baa6a986c5b592547",
+   "outputSha256": "26e6cb47662a82c2b85dbdc8f4d7b802007c694ec4332a6baa6a986c5b592547",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch05/long-run-unit-cost",
+   "category": "economics",
+   "source": "economics/ch05/long-run-unit-cost.svg",
+   "output": "economics/ch05/long-run-unit-cost.svg",
+   "sourceBytes": 10154,
+   "outputBytes": 10154,
+   "sourceSha256": "311b26af2ee72a4a5a00a980b6d957f3a6a127993a9cfc73318d98bdf2f22e48",
+   "outputSha256": "311b26af2ee72a4a5a00a980b6d957f3a6a127993a9cfc73318d98bdf2f22e48",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch05/total-cost",
+   "category": "economics",
+   "source": "economics/ch05/total-cost.svg",
+   "output": "economics/ch05/total-cost.svg",
+   "sourceBytes": 9463,
+   "outputBytes": 9463,
+   "sourceSha256": "18a0bb5fca8dc73681c9102952866d18a6eb298370413fd7f294d1627c6416c6",
+   "outputSha256": "18a0bb5fca8dc73681c9102952866d18a6eb298370413fd7f294d1627c6416c6",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "economics/ch05/unit-cost",
+   "category": "economics",
+   "source": "economics/ch05/unit-cost.svg",
+   "output": "economics/ch05/unit-cost.svg",
+   "sourceBytes": 12287,
+   "outputBytes": 12287,
+   "sourceSha256": "b2d1dd9d9611adf6dcb6ffd7bff3563f6497344db3ceaff4c32460fcab613ee7",
+   "outputSha256": "b2d1dd9d9611adf6dcb6ffd7bff3563f6497344db3ceaff4c32460fcab613ee7",
+   "renamed": false,
+   "viewBox": "0 0 770 560"
+  },
+  {
+   "id": "items/achievement-badge",
+   "category": "items",
+   "source": "items/achievement-badge.png",
+   "output": "items/achievement-badge.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 86111,
+   "outputBytes": 20898,
+   "sourceSha256": "f3a576f1c4aae4279cc20ec236015f4d860592df9323ec87548df8b67edd029f",
+   "outputSha256": "97e5953444656386c6d2a3177e322da1bbb5d945bb00e687418a3e99b01b8328",
+   "renamed": false,
+   "description": "成就徽章"
+  },
+  {
+   "id": "items/cat-kibble",
+   "category": "items",
+   "source": "items/cat-kibble.png",
+   "output": "items/cat-kibble.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 56933,
+   "outputBytes": 14378,
+   "sourceSha256": "d5b6250f401021aa5f090a7f7038cfcc4fb4e8963dc907af7af4914ed19087c0",
+   "outputSha256": "c172a1e499881ae488cf86e1352dd5435f9285a89ca3e39ba6fce58f743ab58a",
+   "renamed": false,
+   "description": "貓乾乾：單顆小魚形，回復 HP"
+  },
+  {
+   "id": "items/coin",
+   "category": "items",
+   "source": "items/coin.png",
+   "output": "items/coin.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 93892,
+   "outputBytes": 20278,
+   "sourceSha256": "0a769b78e4a04539006f787afbb8db46e37a579c1a46019bcd1890aa188ed6c0",
+   "outputSha256": "35879335e4ced2e65775b49720e8d2a62e2d1d3d08f0b0124397b838b50ca5b4",
+   "renamed": false,
+   "description": "金幣"
+  },
+  {
+   "id": "items/memory-shard",
+   "category": "items",
+   "source": "items/memory-shard.png",
+   "output": "items/memory-shard.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 53869,
+   "outputBytes": 14460,
+   "sourceSha256": "d6db318607f1227d8e030a34a93ac733acb265d8eb5095e73a3c81a44377b227",
+   "outputSha256": "bbde2b0d67c1f55eb68ad832b66d2e47f27679b39879136e366cc8a71021c130",
+   "renamed": false,
+   "description": "記憶碎片"
+  },
+  {
+   "id": "items/treasure-chest",
+   "category": "items",
+   "source": "items/treasure-chest.png",
+   "output": "items/treasure-chest.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 91962,
+   "outputBytes": 21140,
+   "sourceSha256": "03e8522b8b20030d7e83a903a6cce8b1109be6cdf20e79bf134ab2934a88a602",
+   "outputSha256": "51827792c4be5efa1d40c93f17efe425cb334de6fe61fcd536b9787135ebc884",
+   "renamed": false,
+   "description": "寶箱"
+  },
+  {
+   "id": "items/future/kibble-pack",
+   "category": "items",
+   "source": "items/future/kibble-pack.png",
+   "output": "items/future/kibble-pack.webp",
+   "sourceSize": [
+    256,
+    256
+   ],
+   "outputSize": [
+    256,
+    256
+   ],
+   "sourceBytes": 90627,
+   "outputBytes": 21826,
+   "sourceSha256": "ea3a551bcbb16d430edac995d000c51bf67361f6cbf15c5f935c03541b38c0f4",
+   "outputSha256": "cefb752100abe5679f288c675221ce779204d721921f7b9bb9d82b15ccf1e99a",
+   "renamed": false,
+   "description": "貓乾乾補給包（預留，非 MVP）"
+  },
+  {
+   "id": "npc/jhujhu-gu/announce",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/announce.png",
+   "output": "npc/jhujhu-gu/announce.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 349748,
+   "outputBytes": 61440,
+   "sourceSha256": "23593fec14bdc32650e48b8010352f1da44ff7653982cff2161fe12db9949ac2",
+   "outputSha256": "c00d1b21f2490b7052e160fecb514f2eed1cf34b879b86d69ef5531bbc77a60d",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/avatar",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/avatar.png",
+   "output": "npc/jhujhu-gu/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 363684,
+   "outputBytes": 63084,
+   "sourceSha256": "4c4187aa1cab0801e4b66d9b7ffdfded2b78fd700e06046084e1b99dd35d3074",
+   "outputSha256": "3130bcf4a5f8e2b830722d7b21671040135dd2f935a661cf02ef4df4b3d190f8",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/celebrate",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/celebrate.png",
+   "output": "npc/jhujhu-gu/celebrate.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 336903,
+   "outputBytes": 61644,
+   "sourceSha256": "d4643ab4141537b5fc4da4c3c1a1792b05d9a93b78dae51658bf8ac54d01f8aa",
+   "outputSha256": "d0517340fdc70ed45279f50db2043b97e3651c1318b35d9fed743450d346f664",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/explain",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/explain.png",
+   "output": "npc/jhujhu-gu/explain.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 323786,
+   "outputBytes": 58786,
+   "sourceSha256": "35b39dbf1377250d96572df424eb7dde3783010991c7284611f36a8338676e5d",
+   "outputSha256": "21bcf41024c1acce8457de048ebae1783d6f3ef3a493690997bf8addfa7bec21",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/happy",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/happy.png",
+   "output": "npc/jhujhu-gu/happy.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 261367,
+   "outputBytes": 48706,
+   "sourceSha256": "171c10b3f7c2e1d89965288c468cf5d054d8014211410d0806720364ba369909",
+   "outputSha256": "d02f138f3cde975e7aa7bd58209ec00c1b1dc24accdb1cb93a0d9789b3af236d",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/listen",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/listen.png",
+   "output": "npc/jhujhu-gu/listen.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 314955,
+   "outputBytes": 52588,
+   "sourceSha256": "398f43714b255d6aeb17c4542290eb70e3e2768e5919d8d8cbf6fb2928ff0f50",
+   "outputSha256": "94ce7514df02741f0621b903719e9d7d38cd997595aa6ede9ac889825d073b77",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/neutral",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/neutral.png",
+   "output": "npc/jhujhu-gu/neutral.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 310935,
+   "outputBytes": 52694,
+   "sourceSha256": "064422b74f41a42ee420cb47e9976a0cad6ab39380eee2735d2dee3b919759de",
+   "outputSha256": "6d812b56fdfc161e264c5a42a514ea6772f06ac76f80e79bd2205a6b9f29b996",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/portrait",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/portrait.png",
+   "output": "npc/jhujhu-gu/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 668313,
+   "outputBytes": 36032,
+   "sourceSha256": "d4720e2a28d7f9e26854efabc289b6d2ffbd11d0078ca45f58e408b2e9785b39",
+   "outputSha256": "943676e06821f6ff037c20098989dea84055d3c27c37948745dbb5260246af19",
+   "renamed": false
+  },
+  {
+   "id": "npc/jhujhu-gu/thinking",
+   "category": "npc",
+   "source": "npc/jhujhu-gu/thinking.png",
+   "output": "npc/jhujhu-gu/thinking.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 296352,
+   "outputBytes": 53988,
+   "sourceSha256": "9f095441e0bd641c3d27c892756fac4102432c488445c06e8da6fd8d073e467c",
+   "outputSha256": "89a1d1d3d0c73ae2cb4acf1432e31b2be963a0fd30effbc84c2b9d4921ae6a56",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/avatar",
+   "category": "npc",
+   "source": "npc/tortie-companion/avatar.png",
+   "output": "npc/tortie-companion/avatar.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 301416,
+   "outputBytes": 59686,
+   "sourceSha256": "cd65f4af14c216682e7bef16cbd84a25559f5d9faeb0221606d04379f631d3dd",
+   "outputSha256": "8c22d02935252fe620edd1f198c50a4de861491f0213957fd10f74b605044d9c",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/celebrate",
+   "category": "npc",
+   "source": "npc/tortie-companion/celebrate.png",
+   "output": "npc/tortie-companion/celebrate.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 273595,
+   "outputBytes": 54742,
+   "sourceSha256": "04a60df33d6335ddfc68e5dd409ee9cada6ad983f9416eaad2b7cc1dfac00f87",
+   "outputSha256": "283cf6fa3197d2c09f61a4c86ca58acc3425a1312a3a19f15b7dc44255fb0b3e",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/curious",
+   "category": "npc",
+   "source": "npc/tortie-companion/curious.png",
+   "output": "npc/tortie-companion/curious.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 249131,
+   "outputBytes": 49052,
+   "sourceSha256": "95be89f8f776239f844deb86d75b64fbc4e2e8538a0191575ea3f2a8579c8262",
+   "outputSha256": "c034703b8c1d5ba27bc8ceda66fefccc0bfe87ea4aff8b30910df72de43a174a",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/happy",
+   "category": "npc",
+   "source": "npc/tortie-companion/happy.png",
+   "output": "npc/tortie-companion/happy.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 265873,
+   "outputBytes": 52020,
+   "sourceSha256": "b92b5bc8c62f97a06a8d4b85701e33b476aa69dd8f7a246f38937addfa3e95d5",
+   "outputSha256": "f4ed0566b14cb20224f0cfa48826c88b9dd401c488d61f37ca049de2de96d768",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/idle",
+   "category": "npc",
+   "source": "npc/tortie-companion/idle.png",
+   "output": "npc/tortie-companion/idle.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 259685,
+   "outputBytes": 49772,
+   "sourceSha256": "b3bdfc36189b860097204b8f3691e36469549163378276cf94882cac0fef3148",
+   "outputSha256": "3649585369a9ddbe809d16261a67074c51780f6a0bf5c887f881505ee1a4ad5f",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/portrait",
+   "category": "npc",
+   "source": "npc/tortie-companion/portrait.png",
+   "output": "npc/tortie-companion/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 895755,
+   "outputBytes": 51330,
+   "sourceSha256": "0b827ebd9a0e9c9f4c8d99a983edb9bb91155ae592970669dfc0cab0077f1622",
+   "outputSha256": "6ffa48fcc23219b195ac3df55d4b554682ec8886b9e39fce5cf041a9e4051242",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/sleep",
+   "category": "npc",
+   "source": "npc/tortie-companion/sleep.png",
+   "output": "npc/tortie-companion/sleep.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 244780,
+   "outputBytes": 44486,
+   "sourceSha256": "1863283a6646a3b1cbd4ede714ca3a071fbc4455bd153bcc3470e6fc84e6013a",
+   "outputSha256": "35d4c5ae5eef63a124ec39c1c37c699618bdbc5051fc7dae51fb926be2db4644",
+   "renamed": false
+  },
+  {
+   "id": "npc/tortie-companion/walk",
+   "category": "npc",
+   "source": "npc/tortie-companion/walk.png",
+   "output": "npc/tortie-companion/walk.webp",
+   "sourceSize": [
+    512,
+    512
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 277811,
+   "outputBytes": 57864,
+   "sourceSha256": "87f95d3b8150bed7e6807eeca013da30db9c2ccb3c871204458fbb841a253019",
+   "outputSha256": "f7f4015b7418c134a2ce7d6859778b86cab22aa8a85a3a9fae58cc7b0b0d2f32",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/mushroom-worker/attack",
+   "category": "enemies",
+   "source": "enemies/ch04/mushroom-worker/attack.png",
+   "output": "enemies/ch04/mushroom-worker/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 572829,
+   "outputBytes": 73900,
+   "sourceSha256": "ec1503338b939b0ccf0ddcb630239a4a9897c0667cfa7f6e62d56ae4cfec3c51",
+   "outputSha256": "bacc336ded6b7b251001ce6b5f3382a577e528e86d59f04741a9e0d4afa57306",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/mushroom-worker/hurt",
+   "category": "enemies",
+   "source": "enemies/ch04/mushroom-worker/hurt.png",
+   "output": "enemies/ch04/mushroom-worker/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 400046,
+   "outputBytes": 48062,
+   "sourceSha256": "5f9f1b83fb37faa2153740cccb08b0dafb94cccdc46cc4132f8732278c0e3f42",
+   "outputSha256": "8e0e9014e0e99188b6ce54fd0b05516bedf726901dfd289cb451c2d783e74456",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/mushroom-worker/idle",
+   "category": "enemies",
+   "source": "enemies/ch04/mushroom-worker/idle.png",
+   "output": "enemies/ch04/mushroom-worker/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 416375,
+   "outputBytes": 46074,
+   "sourceSha256": "ebeaaa4fd9f8fd2d01b4b33252addae08745d3aedf771bd6dcc8e97ef88d31e3",
+   "outputSha256": "bf71efdd3d3936a72cf3121886a78d7b35fb4061ce316655bcaa40018500ec6f",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/gear-spirit/attack",
+   "category": "enemies",
+   "source": "enemies/ch04/gear-spirit/attack.png",
+   "output": "enemies/ch04/gear-spirit/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 491449,
+   "outputBytes": 69598,
+   "sourceSha256": "32cbcd291b9c8c312ca2aa616477a889981cc76bdcdfd6ed6ee8da069c0da76f",
+   "outputSha256": "3aa8eac9d2289c6714ceb0c0f69b0e223fbe43236b511abb8ccdc9572c8a232a",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/gear-spirit/hurt",
+   "category": "enemies",
+   "source": "enemies/ch04/gear-spirit/hurt.png",
+   "output": "enemies/ch04/gear-spirit/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 332488,
+   "outputBytes": 40416,
+   "sourceSha256": "51a989ad6498cbfb30e1e31375d9109e1ab275070031d14f7c707e0ab1bb2cc9",
+   "outputSha256": "abc5c705896c3097ac31aa0b730d589f14229bcf53f80bbdb529148c57539ae8",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/gear-spirit/idle",
+   "category": "enemies",
+   "source": "enemies/ch04/gear-spirit/idle.png",
+   "output": "enemies/ch04/gear-spirit/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 323734,
+   "outputBytes": 36842,
+   "sourceSha256": "c892480482145615d12712adfcfa4fe7886eee8c2fdc560958464f1ab9f53d34",
+   "outputSha256": "859fde51218e1077908c1518b17b263b8434abd8c859eb6f44579d2aa2430d11",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/workshop-guardian-boss/attack",
+   "category": "enemies",
+   "source": "enemies/ch04/workshop-guardian-boss/attack.png",
+   "output": "enemies/ch04/workshop-guardian-boss/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 632462,
+   "outputBytes": 75594,
+   "sourceSha256": "6847421254088edd0e41a8a2f830d4a9f13ed34961eccf253090f6e172b81e2f",
+   "outputSha256": "aa732774cf78f4898d7735397a9cbc6c7c5b45f457972366a0ce4795d317d873",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/workshop-guardian-boss/defeated",
+   "category": "enemies",
+   "source": "enemies/ch04/workshop-guardian-boss/defeated.png",
+   "output": "enemies/ch04/workshop-guardian-boss/defeated.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 474231,
+   "outputBytes": 56302,
+   "sourceSha256": "e4bb2268260dba02cde640e1bbb5ff8936b1f25a9b48aaec7a722460b96b1d03",
+   "outputSha256": "091bb07aa726a3da97bbfe535d487b12142f14ce6cb3078d4b6f9fd382a0befb",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/workshop-guardian-boss/hurt",
+   "category": "enemies",
+   "source": "enemies/ch04/workshop-guardian-boss/hurt.png",
+   "output": "enemies/ch04/workshop-guardian-boss/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 436052,
+   "outputBytes": 51456,
+   "sourceSha256": "6b9c396d26f03b18a4fe83a3a9abbfb86fba904f6017f89dd173c26238523e03",
+   "outputSha256": "a0ae5693219082c973fca85710e55de91602dac79df981abc3dfedd0b927248e",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch04/workshop-guardian-boss/idle",
+   "category": "enemies",
+   "source": "enemies/ch04/workshop-guardian-boss/idle.png",
+   "output": "enemies/ch04/workshop-guardian-boss/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 468484,
+   "outputBytes": 48842,
+   "sourceSha256": "4d7e4bd7a7ed409dc1057f1ff8b79ee1b33a7b2b1113ee347ba9d1fbd093648a",
+   "outputSha256": "13358ca7bfa7de90f7a5115120bfef97839fd463e3b175194b69d002b3d85d66",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/cluster-phantom/attack",
+   "category": "enemies",
+   "source": "enemies/ch06/cluster-phantom/attack.png",
+   "output": "enemies/ch06/cluster-phantom/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 456801,
+   "outputBytes": 67900,
+   "sourceSha256": "ff8b304f9a2430307450721adf40280aa50fb8fe2f29fb455c9e2bc8a1cd2767",
+   "outputSha256": "c975ca4ff0c2a5b58959123cc843f4abdff6042301db764944889bec25078c10",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/cluster-phantom/hurt",
+   "category": "enemies",
+   "source": "enemies/ch06/cluster-phantom/hurt.png",
+   "output": "enemies/ch06/cluster-phantom/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 333405,
+   "outputBytes": 38486,
+   "sourceSha256": "b821528618d8d801ab7e6ec1c47a3c48363ee53a25fd5e76f991037769ea932f",
+   "outputSha256": "8e241b598aca1aa5dc30d6ebaa1d4f382fc21fade65caf479098942fb610928b",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/cluster-phantom/idle",
+   "category": "enemies",
+   "source": "enemies/ch06/cluster-phantom/idle.png",
+   "output": "enemies/ch06/cluster-phantom/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 320232,
+   "outputBytes": 34732,
+   "sourceSha256": "7b080fe6a5674d00ac9502e951b0b82c73ac3c746876c7cecc5984163e62c8e9",
+   "outputSha256": "487caf858d32aa31735c2dd91eb9045243591adb29257e79cd24f3afefb2d1e1",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/market-phantom-boss/attack",
+   "category": "enemies",
+   "source": "enemies/ch06/market-phantom-boss/attack.png",
+   "output": "enemies/ch06/market-phantom-boss/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 635732,
+   "outputBytes": 83434,
+   "sourceSha256": "4e7346f276773ad244af2f0f7299eb01f73c826e3ac7425a859adb37833be5ef",
+   "outputSha256": "0e5e6fc50095b246680527f53d3861066601357cb066d5e959cf744776d90ea7",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/market-phantom-boss/defeated",
+   "category": "enemies",
+   "source": "enemies/ch06/market-phantom-boss/defeated.png",
+   "output": "enemies/ch06/market-phantom-boss/defeated.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 444236,
+   "outputBytes": 46234,
+   "sourceSha256": "c1ec84664ced82f497eef1f91fed9af27119041bf9c5f72875980b64a995c627",
+   "outputSha256": "efef569e9b2e8552386f87568190aedbcec630748351a32bd3ce61a7d9174662",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/market-phantom-boss/hurt",
+   "category": "enemies",
+   "source": "enemies/ch06/market-phantom-boss/hurt.png",
+   "output": "enemies/ch06/market-phantom-boss/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 448566,
+   "outputBytes": 47568,
+   "sourceSha256": "69aa8b07647d6703ff2d07a2aaed71aad81f7e68ac7f80a49238f363413470e5",
+   "outputSha256": "4de32edd6279cfb0ad5f7a1d4d8d5c01f49015c10900206903c0eb23af3f392b",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/market-phantom-boss/idle",
+   "category": "enemies",
+   "source": "enemies/ch06/market-phantom-boss/idle.png",
+   "output": "enemies/ch06/market-phantom-boss/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 437990,
+   "outputBytes": 46344,
+   "sourceSha256": "bdff72a23058d9a3e6a2ef8feacf4b0c35fe44aef4f363b4a80c7faf251169fd",
+   "outputSha256": "5a0254db7da4e0230693cae5e57a9bb6faaa645d14081cc5783e73035812ab64",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/crown-phantom/attack",
+   "category": "enemies",
+   "source": "enemies/ch06/crown-phantom/attack.png",
+   "output": "enemies/ch06/crown-phantom/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 598591,
+   "outputBytes": 79854,
+   "sourceSha256": "c57f9a581e2733e661843598b0a64450121646c63d1eeeb88b077ad5aef3ebfb",
+   "outputSha256": "404e382b61ecd9f8f125b4fcd7bcd318606dd81f2cd70c54ab4a12fb92837e20",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/crown-phantom/hurt",
+   "category": "enemies",
+   "source": "enemies/ch06/crown-phantom/hurt.png",
+   "output": "enemies/ch06/crown-phantom/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 471119,
+   "outputBytes": 52374,
+   "sourceSha256": "df8cd447e2db89d3e95a4800fbd1e57458fb68d9fab5078fc85941dcbb3e283c",
+   "outputSha256": "30cd57672f8a1514c8fab7426813f050b896f962ed94e8b0e8460eb6b7ef8054",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch06/crown-phantom/idle",
+   "category": "enemies",
+   "source": "enemies/ch06/crown-phantom/idle.png",
+   "output": "enemies/ch06/crown-phantom/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 452227,
+   "outputBytes": 47528,
+   "sourceSha256": "d42f4c530bc36e46489048c661bf893b3c0f313bb5d62158831ad54eb36b2017",
+   "outputSha256": "a18f1490c282f007a1f8f7608bf5c5c11adb776ee2aa1d9b0824486436b37871",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/balance-scale-boss/attack",
+   "category": "enemies",
+   "source": "enemies/ch03/balance-scale-boss/attack.png",
+   "output": "enemies/ch03/balance-scale-boss/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 514580,
+   "outputBytes": 71998,
+   "sourceSha256": "97503a77c505c356d654601e2482cee415d54883a85794bc4967810ee5416a8b",
+   "outputSha256": "380318d0ae6b687b7cabd51d1fdf5be2a14adebf3bd6cc892110b6c776a84ddd",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/balance-scale-boss/defeated",
+   "category": "enemies",
+   "source": "enemies/ch03/balance-scale-boss/defeated.png",
+   "output": "enemies/ch03/balance-scale-boss/defeated.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 459917,
+   "outputBytes": 59642,
+   "sourceSha256": "0ca4af27f9d79c1e6478df58c6c1ebd7f9f353f2616c4711f9ac88647e35df95",
+   "outputSha256": "cabf56b3a42ecb20bfa2dc2d37824cf97edf60c95acec00969f581806a1ea7ba",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/balance-scale-boss/hurt",
+   "category": "enemies",
+   "source": "enemies/ch03/balance-scale-boss/hurt.png",
+   "output": "enemies/ch03/balance-scale-boss/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 470330,
+   "outputBytes": 58284,
+   "sourceSha256": "fc21d7bb074b7c739986f58aed00af841d54731faaeddb67723d428512c73ecd",
+   "outputSha256": "c16e8fb51706bacad4c59a8a2683c61e2aae115f0711455ff5e779c986e18fde",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/balance-scale-boss/idle",
+   "category": "enemies",
+   "source": "enemies/ch03/balance-scale-boss/idle.png",
+   "output": "enemies/ch03/balance-scale-boss/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 458926,
+   "outputBytes": 56470,
+   "sourceSha256": "b181141e38a8bc7973e3a8799484fd8746e558fb78cee515b5e01e10756b05b0",
+   "outputSha256": "a75ee558ddcf981b083c22d07b9baba126fa01a0be1006291ad6bf93cc69c427",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/supply-demand-slime/attack",
+   "category": "enemies",
+   "source": "enemies/ch03/supply-demand-slime/attack.png",
+   "output": "enemies/ch03/supply-demand-slime/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 435018,
+   "outputBytes": 57578,
+   "sourceSha256": "4a322ab756d208f8b61f0af14e39c8a9816cff15c83b673147fb8cfe47f4e143",
+   "outputSha256": "1d65b5ef40d2bdc70a22950c91d56274cd888cd9bdf45f5ada931c61cd64a13d",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/supply-demand-slime/hurt",
+   "category": "enemies",
+   "source": "enemies/ch03/supply-demand-slime/hurt.png",
+   "output": "enemies/ch03/supply-demand-slime/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 334974,
+   "outputBytes": 42204,
+   "sourceSha256": "6bdb4481896c766d949969e4aecf7af4c86d505d297d998df773336c6c01b8aa",
+   "outputSha256": "bee16a613f8c82a4e5dc96270cfba405f1c5b83f2baa9889ef96c2b7fd8c5a7e",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/supply-demand-slime/idle",
+   "category": "enemies",
+   "source": "enemies/ch03/supply-demand-slime/idle.png",
+   "output": "enemies/ch03/supply-demand-slime/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 312203,
+   "outputBytes": 34860,
+   "sourceSha256": "9934bc105f46e49d5b2465e367a4e1f96e4ee9677b2552d64d715baed2ac0b95",
+   "outputSha256": "a831d1fd44d955685fa2953a2ee3b4ee11caae0d946ad70446f4e7a8ab60fa58",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/imbalance-twin-tail/attack",
+   "category": "enemies",
+   "source": "enemies/ch03/imbalance-twin-tail/attack.png",
+   "output": "enemies/ch03/imbalance-twin-tail/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 557731,
+   "outputBytes": 76820,
+   "sourceSha256": "415375fef05fc34ee34eddb98c246fc8de9100ab0879e494116a3d52be6b24bb",
+   "outputSha256": "a437cb8edf87fc959317b476761540a959821bf296a577c19c3c12e749ef3fff",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/imbalance-twin-tail/hurt",
+   "category": "enemies",
+   "source": "enemies/ch03/imbalance-twin-tail/hurt.png",
+   "output": "enemies/ch03/imbalance-twin-tail/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 439505,
+   "outputBytes": 51622,
+   "sourceSha256": "9991defa2068acac1812307c2b9751d0a441b673ba5b6f76eca2a376648ae337",
+   "outputSha256": "36b849504a72e8f4aadb92aa8c7431e3578d9a97e0ca762e4d1694b0e0745add",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch03/imbalance-twin-tail/idle",
+   "category": "enemies",
+   "source": "enemies/ch03/imbalance-twin-tail/idle.png",
+   "output": "enemies/ch03/imbalance-twin-tail/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 433156,
+   "outputBytes": 48052,
+   "sourceSha256": "76db4f7b6ef118d2c33b3c099d3438a0eacf957e6a82ad7a74f9a63e3084f064",
+   "outputSha256": "d1e09e96c2a53f60ecf2d37f3aaf64a38c0a38e9a5de47c07a247f4d1cbf4e62",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/lost-memory-guardian-boss/attack",
+   "category": "enemies",
+   "source": "enemies/ch07/lost-memory-guardian-boss/attack.png",
+   "output": "enemies/ch07/lost-memory-guardian-boss/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 696655,
+   "outputBytes": 81438,
+   "sourceSha256": "dceb65c1b961a2273f41c6be69739430b2280ab6b88d406447895402e73c219d",
+   "outputSha256": "172952ca67ae1bfa26e19a35fe2af7db248dcd607d5c276e18574f486c2ad73d",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/lost-memory-guardian-boss/defeated",
+   "category": "enemies",
+   "source": "enemies/ch07/lost-memory-guardian-boss/defeated.png",
+   "output": "enemies/ch07/lost-memory-guardian-boss/defeated.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 353825,
+   "outputBytes": 40564,
+   "sourceSha256": "0e18cde8950018009741365a11b4d2fe170c5ee6505f20be7da4cc7cb0280a77",
+   "outputSha256": "99fd1956717c57974b67d00682d23bef500876350ba5d624d77c3b6b5bf2f996",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/lost-memory-guardian-boss/hurt",
+   "category": "enemies",
+   "source": "enemies/ch07/lost-memory-guardian-boss/hurt.png",
+   "output": "enemies/ch07/lost-memory-guardian-boss/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 512175,
+   "outputBytes": 57404,
+   "sourceSha256": "8999e31007bf948b96253abebac7e479cf97792f267dbfbc1753aeabef6beb76",
+   "outputSha256": "1ea90566bec72261fa51e77dd16807c4b15cc81e663fbe3076fa25578c31fda2",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/lost-memory-guardian-boss/idle",
+   "category": "enemies",
+   "source": "enemies/ch07/lost-memory-guardian-boss/idle.png",
+   "output": "enemies/ch07/lost-memory-guardian-boss/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 523130,
+   "outputBytes": 55790,
+   "sourceSha256": "603dcb20bc6b481b73752e484c7c4596059909e356471fd0b92092c243e7b4d4",
+   "outputSha256": "208716f3c7aed87bf3fd99bd233643cd2517777c68b97daf56ce440ca12690f6",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/crown-guard/attack",
+   "category": "enemies",
+   "source": "enemies/ch07/crown-guard/attack.png",
+   "output": "enemies/ch07/crown-guard/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 536125,
+   "outputBytes": 69030,
+   "sourceSha256": "022c0554960475a3eff0904faa3b1158d8ff56e870a64801cb9961eb82a9a81f",
+   "outputSha256": "debda66be8c35f4a0f03643f0f9d60394d596e6263f30a51af41f6775a927639",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/crown-guard/hurt",
+   "category": "enemies",
+   "source": "enemies/ch07/crown-guard/hurt.png",
+   "output": "enemies/ch07/crown-guard/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 424161,
+   "outputBytes": 56542,
+   "sourceSha256": "9db20129c7c3d5396479923cd21b28eb46635a184c3d0952771afca51c6f2e23",
+   "outputSha256": "a0dec023f247e4fe587190584afd00731a66394286ebe2cbf3c84a09973b89de",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/crown-guard/idle",
+   "category": "enemies",
+   "source": "enemies/ch07/crown-guard/idle.png",
+   "output": "enemies/ch07/crown-guard/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 440541,
+   "outputBytes": 49412,
+   "sourceSha256": "45769cfd4e64fc0b979aa5f7eaa4a50c3b2af00db21070df13e75624736642fb",
+   "outputSha256": "8e8b581118b475e946ba9651aad63c7813880699254eb89c7b7d89e35f8d7f31",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/coin-spirit/attack",
+   "category": "enemies",
+   "source": "enemies/ch07/coin-spirit/attack.png",
+   "output": "enemies/ch07/coin-spirit/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 471353,
+   "outputBytes": 65382,
+   "sourceSha256": "78e4765d2a048749b9ca3aa5bf8e1c88b70d453afbafb9eac47b444445c7bf72",
+   "outputSha256": "f1a0c0f0a9d45cb4398d4163cc7a24246951a11421cbb6ea063222b30a731c37",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/coin-spirit/hurt",
+   "category": "enemies",
+   "source": "enemies/ch07/coin-spirit/hurt.png",
+   "output": "enemies/ch07/coin-spirit/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 322255,
+   "outputBytes": 38202,
+   "sourceSha256": "cd7c696bbdbbdb4c815dcb6d6277aaca2e2943d2ba8c51f88520e63207855be7",
+   "outputSha256": "353c97dc8c40952bcc57555ecd1ab9f3b656dbb3935634a4c5caea68494abdd3",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch07/coin-spirit/idle",
+   "category": "enemies",
+   "source": "enemies/ch07/coin-spirit/idle.png",
+   "output": "enemies/ch07/coin-spirit/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 288406,
+   "outputBytes": 32682,
+   "sourceSha256": "3a62f94ea2d9405369ec9892fe183023357d3fa3aa3b93be0f6fcbc9d75b19a0",
+   "outputSha256": "89f7d711992d06633ff1abea9840ba3ed694ffc8127cc6f8888cefdb0fb1ba8d",
+   "renamed": false
+  },
+  {
+   "id": "enemies/novis/attack",
+   "category": "enemies",
+   "source": "enemies/novis/attack.png",
+   "output": "enemies/novis/attack.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 821664,
+   "outputBytes": 76600,
+   "sourceSha256": "5ae40863a2a90cbada0b2d8c65f891765b1c04f4722545667aebddabc095ce32",
+   "outputSha256": "7c427b40a40ca1694033250c8f81c2b4b3618c5a2c055802b08c87ecd4c14618",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/novis/defeated",
+   "category": "enemies",
+   "source": "enemies/novis/defeated.png",
+   "output": "enemies/novis/defeated.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 666793,
+   "outputBytes": 66116,
+   "sourceSha256": "c3dc29d7c4dece0071c3df5d4c8dc14d907c4fb9f7b22d2a212a14c8434c694a",
+   "outputSha256": "d548baae5f397fcd92925896fa0ca54af280f72a5eb694fd28feca785f1e030f",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/novis/hurt",
+   "category": "enemies",
+   "source": "enemies/novis/hurt.png",
+   "output": "enemies/novis/hurt.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 566296,
+   "outputBytes": 57002,
+   "sourceSha256": "0f41f4dae04380a4ed6013e5d1295f7e47cd6a94a0a92cc482126f8832a50e9e",
+   "outputSha256": "cf83131dc3ecd8d735a0ef39d0937148651c0d8a6511af058300c35ef9ad7af3",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/novis/idle",
+   "category": "enemies",
+   "source": "enemies/novis/idle.png",
+   "output": "enemies/novis/idle.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 672962,
+   "outputBytes": 65740,
+   "sourceSha256": "38543a2acb8292dcf9c39d2bf8df19499079f6f92c56bc46684467de9bbe4e8a",
+   "outputSha256": "bbf76582affdd3e6302719feb3240533537e6d62ba2dd267048d2f63a31837e8",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/novis/portrait",
+   "category": "enemies",
+   "source": "enemies/novis/portrait.png",
+   "output": "enemies/novis/portrait.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 801870,
+   "outputBytes": 67182,
+   "sourceSha256": "135bc743002ec39fd7edd6af9b276d14d716c354abe7e430602fb726907f20a8",
+   "outputSha256": "97193b9ae36318e18ac6786bf1117f38056a7fe0b17b80f84a6ce287022aa17a",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/novis/restored",
+   "category": "enemies",
+   "source": "enemies/novis/restored.png",
+   "output": "enemies/novis/restored.webp",
+   "sourceSize": [
+    1024,
+    1024
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 851774,
+   "outputBytes": 75872,
+   "sourceSha256": "7a6c5cfc23383dc45125993642d899dd9851c6556cdb7fc1aa115624021bd875",
+   "outputSha256": "090e9b045c0354f126594d6049cf0e5b38e63af2f136caeb94eb16731e392f5e",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "enemies/ch05/burden-rock-beast/attack",
+   "category": "enemies",
+   "source": "enemies/ch05/burden-rock-beast/attack.png",
+   "output": "enemies/ch05/burden-rock-beast/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 407231,
+   "outputBytes": 48044,
+   "sourceSha256": "72c908e556a0723129bd2434755eafaa960671fe5f0e7b2fc8078cbb91d72818",
+   "outputSha256": "67407fbe5de305722fbbca24b0da749d2f2cbca76e08cd36db75421aa88ec125",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/burden-rock-beast/hurt",
+   "category": "enemies",
+   "source": "enemies/ch05/burden-rock-beast/hurt.png",
+   "output": "enemies/ch05/burden-rock-beast/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 340061,
+   "outputBytes": 38470,
+   "sourceSha256": "56d0f8cb5467224b18db368a59138351399a6b52bc62d22e9ebd6684a4442b10",
+   "outputSha256": "78da4d2f98db5225ae0d6bcc33d31e8ac4ab4aa59dec046a308574b4c6577b43",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/burden-rock-beast/idle",
+   "category": "enemies",
+   "source": "enemies/ch05/burden-rock-beast/idle.png",
+   "output": "enemies/ch05/burden-rock-beast/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 313552,
+   "outputBytes": 31576,
+   "sourceSha256": "f41389696fcb1f1471a276664b73a273c285ca9e31f95725ee6262cd5eba2a88",
+   "outputSha256": "ce3170472145c6ca1669cc7761530dc980d89b22e3a5c859e61e61682c7f32ca",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-monster/attack",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-monster/attack.png",
+   "output": "enemies/ch05/crystal-monster/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 451080,
+   "outputBytes": 61282,
+   "sourceSha256": "8e906ff0e2527346380b82c39227dd1802868a6ba16f6c9f48e6c8c446d095b0",
+   "outputSha256": "0d09b2f898ffa2d044a80df79da4aef512bd731b4945992d9cb68493a49be15b",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-monster/hurt",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-monster/hurt.png",
+   "output": "enemies/ch05/crystal-monster/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 345981,
+   "outputBytes": 39126,
+   "sourceSha256": "bb242901429b8f2f035cb8b0c8141c8d825d27fa496945b20027ef93fa7ffac6",
+   "outputSha256": "1aa10afbfb406f4062791812baec14fcbff63600c2914bf4900f165a84122c8b",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-monster/idle",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-monster/idle.png",
+   "output": "enemies/ch05/crystal-monster/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 348835,
+   "outputBytes": 36850,
+   "sourceSha256": "bbe29e3e302dc998a1aa80ffff68ddb4d481cc4108d551aad3442b9c74d55d11",
+   "outputSha256": "8f1e782c0ad8297370546657a9a714f5d2c472860e04a5368a6113f86c9965ec",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-giant-boss/attack",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-giant-boss/attack.png",
+   "output": "enemies/ch05/crystal-giant-boss/attack.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 584431,
+   "outputBytes": 70548,
+   "sourceSha256": "1f4b4bf8317fd683cf8e40c4b960d5f3f1ba4f18dab4ce80a2158de02a1ccd34",
+   "outputSha256": "3fb0c42942f412928ff21de464067db27fc75013a4e97fec02634f1a52674772",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-giant-boss/defeated",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-giant-boss/defeated.png",
+   "output": "enemies/ch05/crystal-giant-boss/defeated.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 392541,
+   "outputBytes": 42890,
+   "sourceSha256": "08c275c4fb812fdb721502f40518433c2df8b648bb70ffea11947f6dfb90db26",
+   "outputSha256": "0b8f78b90db54f010a3dc62426355534b21de83ac955a985f653e4779fd903a6",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-giant-boss/hurt",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-giant-boss/hurt.png",
+   "output": "enemies/ch05/crystal-giant-boss/hurt.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 492070,
+   "outputBytes": 56240,
+   "sourceSha256": "2d42d30ba573b9a0ac2d06af01772731ec1557517245289a0a7d3aa6ace59c55",
+   "outputSha256": "a3fcf19b02cf657b583fa17e8de9e92437d0e7cf14f5574a340c4683b8b61727",
+   "renamed": false
+  },
+  {
+   "id": "enemies/ch05/crystal-giant-boss/idle",
+   "category": "enemies",
+   "source": "enemies/ch05/crystal-giant-boss/idle.png",
+   "output": "enemies/ch05/crystal-giant-boss/idle.webp",
+   "sourceSize": [
+    768,
+    768
+   ],
+   "outputSize": [
+    512,
+    512
+   ],
+   "sourceBytes": 451264,
+   "outputBytes": 43160,
+   "sourceSha256": "f980c1e6a2ab20821ec502415c2d24b921b333ae906945183ee82bf45a8943e4",
+   "outputSha256": "bbd59758de260969f796baa7a8c338f83e9d93599b99259af902797fa5f1831b",
+   "renamed": false
+  },
+  {
+   "id": "backgrounds/final/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/final/boss.png",
+   "output": "backgrounds/final/boss.webp",
+   "sourceSize": [
+    1920,
+    1080
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 3593429,
+   "outputBytes": 250724,
+   "sourceSha256": "0e8a80b925ce097558bd282a5fbcad94ca74cca067bb590ff9682862a540cd1e",
+   "outputSha256": "d538cc5f78f852f8c3bc135723f8b0a5cc7efa90ba90b3ff7a1c4462d9c5a320",
+   "renamed": false,
+   "status": "ready_for_integration_review"
+  },
+  {
+   "id": "backgrounds/ch04/battle",
+   "category": "backgrounds",
+   "source": "backgrounds/ch04/battle.png",
+   "output": "backgrounds/ch04/battle.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 2218190,
+   "outputBytes": 113896,
+   "sourceSha256": "2d5815f0fdbcbc05108fef5ad313af92195d3d0c7c56940274050cde98b66d95",
+   "outputSha256": "de49f9306ff3294eceb1e3dc9c9fa8567a826ffc39759b6f37576b4e7a912e9f",
+   "renamed": false,
+   "alt": "戶外水車工坊",
+   "manifestId": "ch04-battle"
+  },
+  {
+   "id": "backgrounds/ch04/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/ch04/boss.png",
+   "output": "backgrounds/ch04/boss.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 2269315,
+   "outputBytes": 109938,
+   "sourceSha256": "110465d050e16737c13b03aa2d965b7678c31713fcfa289f785fcb6d2d9fec4d",
+   "outputSha256": "c880d4a3ef5559402dfa0c505f4b14ccc8916b16bbdb77725c28e46d217b4dda",
+   "renamed": false,
+   "alt": "大型齒輪工坊",
+   "manifestId": "ch04-boss"
+  },
+  {
+   "id": "backgrounds/ch06/battle",
+   "category": "backgrounds",
+   "source": "backgrounds/ch06/battle.png",
+   "output": "backgrounds/ch06/battle.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 3887834,
+   "outputBytes": 204810,
+   "sourceSha256": "d04cff29bd3522b6543307b02938dbd6153e7799eaa072f600bcc28a193018fb",
+   "outputSha256": "1c6ca16da5c331dede5ff334afec38def5fddb340eef9ebdb3d41f55beb2b1ef",
+   "renamed": false,
+   "alt": "迷霧遺跡",
+   "manifestId": "ch06-battle"
+  },
+  {
+   "id": "backgrounds/ch06/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/ch06/boss.png",
+   "output": "backgrounds/ch06/boss.webp",
+   "sourceSize": [
+    1671,
+    941
+   ],
+   "outputSize": [
+    1600,
+    901
+   ],
+   "sourceBytes": 3894894,
+   "outputBytes": 221958,
+   "sourceSha256": "137fc33925b18dbec3d15673ac47876d9c99ffffd3d9ecfe70b776704092144e",
+   "outputSha256": "089ef9aa0c5d1e4becccc906640a3a36d95ac31dc3be3dc8e2a7cfef14b7cc59",
+   "renamed": false,
+   "alt": "古代商人祭壇",
+   "manifestId": "ch06-boss"
+  },
+  {
+   "id": "backgrounds/ch03/battle",
+   "category": "backgrounds",
+   "source": "backgrounds/ch03/battle.png",
+   "output": "backgrounds/ch03/battle.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 2244474,
+   "outputBytes": 98112,
+   "sourceSha256": "36c9d20d73ce7b0ffc956d84fb0a1d439b025c7e0b99d38474f38b3345ef442f",
+   "outputSha256": "e9c5ea7ea3b6a9589f97bb3c26d6fd28c8eb0c46310a5f545c6b1d7c4151b560",
+   "renamed": false,
+   "alt": "消費者小鎮市集廣場",
+   "manifestId": "ch03-battle"
+  },
+  {
+   "id": "backgrounds/ch03/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/ch03/boss.png",
+   "output": "backgrounds/ch03/boss.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 2277636,
+   "outputBytes": 101554,
+   "sourceSha256": "3dd381c42e58fa64a94db5399c214788a09731f790e2867f758d92985a79c3ff",
+   "outputSha256": "61894474a2181fef32ce3e2ea66825bac549c7c9199128e750e445db1e35cbdc",
+   "renamed": false,
+   "alt": "消費者小鎮石拱門試煉廣場",
+   "manifestId": "ch03-boss"
+  },
+  {
+   "id": "backgrounds/ch07/battle",
+   "category": "backgrounds",
+   "source": "backgrounds/ch07/battle.png",
+   "output": "backgrounds/ch07/battle.webp",
+   "sourceSize": [
+    1671,
+    941
+   ],
+   "outputSize": [
+    1600,
+    901
+   ],
+   "sourceBytes": 4067589,
+   "outputBytes": 261772,
+   "sourceSha256": "005949adc86f281c05ad55c2f197d6131abb08ce04d0a39d2c4a83f66b21e282",
+   "outputSha256": "e48c107caeb55324234ad5f9a18818f6bb3acb8889915e77ab0e7bbaffbaf0a5",
+   "renamed": false,
+   "alt": "公會庭院",
+   "manifestId": "ch07-battle"
+  },
+  {
+   "id": "backgrounds/ch07/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/ch07/boss.png",
+   "output": "backgrounds/ch07/boss.webp",
+   "sourceSize": [
+    1671,
+    941
+   ],
+   "outputSize": [
+    1600,
+    901
+   ],
+   "sourceBytes": 3871894,
+   "outputBytes": 234036,
+   "sourceSha256": "e43a9aeaeda95a0b2ea7b5d65529ee1476767e0f89891dc7238f0563f2733709",
+   "outputSha256": "7250a0c4bc89489dc441ece34bac307d5a6bc86fdfd9b04e428910d88f0ddd2d",
+   "renamed": false,
+   "alt": "公會試煉大廳",
+   "manifestId": "ch07-boss"
+  },
+  {
+   "id": "backgrounds/shop/shop",
+   "category": "backgrounds",
+   "source": "backgrounds/shop/shop.png",
+   "output": "backgrounds/shop/shop.webp",
+   "sourceSize": [
+    1920,
+    1080
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 2175430,
+   "outputBytes": 107316,
+   "sourceSha256": "3b12617525c93c0224a0f5274da583818271b8aef61939b5e2e81e2348f35c96",
+   "outputSha256": "1ad6160bd5e7fd8fe5bb839a5b8d290dee0dcccd4fb6fd5f94b08b7089fa30a7",
+   "renamed": false,
+   "status": "temporary_low_native_resolution"
+  },
+  {
+   "id": "backgrounds/ch05/battle",
+   "category": "backgrounds",
+   "source": "backgrounds/ch05/battle.png",
+   "output": "backgrounds/ch05/battle.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 3499239,
+   "outputBytes": 140186,
+   "sourceSha256": "343042b7546e38e2e742b23f6ab39f6b63855ce2f065f97b3f9970c46242e590",
+   "outputSha256": "e30de7afe67166132f425ba160280a7b59e80c33b0a6246fa1043094242211f2",
+   "renamed": false,
+   "alt": "成本礦山",
+   "manifestId": "ch05-battle"
+  },
+  {
+   "id": "backgrounds/ch05/boss",
+   "category": "backgrounds",
+   "source": "backgrounds/ch05/boss.png",
+   "output": "backgrounds/ch05/boss.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3854540,
+   "outputBytes": 215286,
+   "sourceSha256": "95dfc71bb9d315ca11cc8fe84fb2a3bae60e7e270588b337bbfa4135b4ae09ef",
+   "outputSha256": "a7575319838b12afa73f38ddef84002c5e6f38eb2668d3dcebff4e7230f38947",
+   "renamed": false,
+   "alt": "深層水晶洞窟",
+   "manifestId": "ch05-boss"
+  },
+  {
+   "id": "maps/island-macroria",
+   "category": "maps",
+   "source": "maps/island-macroria.png.png",
+   "output": "maps/island-macroria.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3698553,
+   "outputBytes": 444396,
+   "sourceSha256": "cbc252c60337c5def8743ffc44dc7f320d3d30b2385fe72ac30e577f820121cc",
+   "outputSha256": "7f9a1a9333104cb04981a6c40cbed80b97decc0bbf62c8c56f56b64ad3b3de24",
+   "renamed": true
+  },
+  {
+   "id": "maps/island-microria",
+   "category": "maps",
+   "source": "maps/island-microria.png.png",
+   "output": "maps/island-microria.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3876312,
+   "outputBytes": 476716,
+   "sourceSha256": "d1706f1dd602ed38c828685cf4d25359c95239d4072d9d7e19d5c2699d11eb55",
+   "outputSha256": "e158eb7f4dd35632f04b6a478ec64eedb751f318b9b3041fe4c67ae73ad81e33",
+   "renamed": true
+  },
+  {
+   "id": "maps/region-ch03",
+   "category": "maps",
+   "source": "maps/region-ch03.png.png",
+   "output": "maps/region-ch03.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3561557,
+   "outputBytes": 422574,
+   "sourceSha256": "5ecaec097a645436794a6f91d9e92db0c24d7b71f5263935d0e137c302b99248",
+   "outputSha256": "f0cff240ee3bf1d9ae56ca6d25c6d69278ef4b10acad6db4e5af716048bbab8c",
+   "renamed": true
+  },
+  {
+   "id": "maps/region-ch04",
+   "category": "maps",
+   "source": "maps/region-ch04.png.png",
+   "output": "maps/region-ch04.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3844631,
+   "outputBytes": 487214,
+   "sourceSha256": "2c6f586b673a34a1ec7c65a9809e3a6079e3c78bb06e27040cd07d5008b1d4b8",
+   "outputSha256": "d71023caf3832957c00b85d99e65048fe4dc4ff133b8e887c24936a7513cc266",
+   "renamed": true
+  },
+  {
+   "id": "maps/region-ch05",
+   "category": "maps",
+   "source": "maps/region-ch05.png.png",
+   "output": "maps/region-ch05.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3690521,
+   "outputBytes": 479456,
+   "sourceSha256": "c162e94dadef08f28dadf4c14cb26e39c2bcabc08f769efb88f61e8ffb26260b",
+   "outputSha256": "ec66c1f1ab079ae0fbd2792cf28a29252e1aeb8f1f086fa7c18c97bfa07997d3",
+   "renamed": true
+  },
+  {
+   "id": "maps/region-ch06",
+   "category": "maps",
+   "source": "maps/region-ch06.png.png",
+   "output": "maps/region-ch06.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3643119,
+   "outputBytes": 435072,
+   "sourceSha256": "6f14b46179a7d8be3b8963e3b32b9aff9c141d27fb88cc8f6fa17c8f300a4ddc",
+   "outputSha256": "dadee228040e8840c610a12b692099e0bde8fc025f21e11b7a61803b3233bd29",
+   "renamed": true
+  },
+  {
+   "id": "maps/region-ch07",
+   "category": "maps",
+   "source": "maps/region-ch07.png.png",
+   "output": "maps/region-ch07.webp",
+   "sourceSize": [
+    1536,
+    1024
+   ],
+   "outputSize": [
+    1536,
+    1024
+   ],
+   "sourceBytes": 3566754,
+   "outputBytes": 456564,
+   "sourceSha256": "f0526c884b9113507f13f4bf6f3d5d86b58d3aef939577a695add3db296b4543",
+   "outputSha256": "ecaecca8a7cde76d071116b7a5e73465d98b8f65e30a69fe683172c638d4ed76",
+   "renamed": true
+  },
+  {
+   "id": "maps/world-map",
+   "category": "maps",
+   "source": "maps/world-map.png.png",
+   "output": "maps/world-map.webp",
+   "sourceSize": [
+    1672,
+    941
+   ],
+   "outputSize": [
+    1600,
+    900
+   ],
+   "sourceBytes": 3644638,
+   "outputBytes": 379386,
+   "sourceSha256": "57c765a496cd3aaee2422ca0f8ee67979613737914bf55d3bce7f80d4413cb76",
+   "outputSha256": "2d38e0db6f57c29a1a96e67ef6051833771d48ce4be76387ac55e7762e6f9bec",
+   "renamed": true
+  }
+ ]
+}

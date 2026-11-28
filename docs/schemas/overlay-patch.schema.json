@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "econoria/overlay-patch.schema.json",
+  "title": "ECONORIA overlay 補充檔（ChatGPT 或教師交回）",
+  "description": "以題目 ID 為鍵。author=chatgpt 時，publish、gameStatus、publishCategory、reviewedBy、reviewedAt、allowExamUsed、confirmNotUpcomingExam、mediaConfirmed、revision 會被剔除。",
+  "type": "object",
+  "required": ["patchVersion", "author", "items"],
+  "properties": {
+    "patchVersion": { "const": 1 },
+    "author": { "enum": ["chatgpt", "teacher"] },
+    "createdAt": { "type": "string" },
+    "description": { "type": "string" },
+    "items": { "type": "object", "additionalProperties": { "$ref": "overlay.schema.json#/$defs/entry" } }
+  }
+}

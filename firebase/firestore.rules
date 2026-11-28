@@ -1,0 +1,266 @@
+rules_version = '2';
+
+// ECONORIA Firestore 安全規則（MVP-05.0.1，未部署；須經 Emulator 測試全數通過並經教師確認後才可部署到正式環境）
+// 原則：預設拒絕、一律需要登入、學生只碰自己的資料、教師只碰自己授權班級的資料、
+//      教師角色只能由 Firebase 主控台（或管理工具）建立，用戶端永遠不能寫 teacherRoles。
+// 限制（Spark 免費方案、無 Cloud Functions）：沒有伺服器判分、沒有速率限制、資產數值由用戶端計算，
+//      因此學習紀錄定位為「練習性紀錄」，不作為正式成績或防作弊依據。
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- 共用函式 ----------
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function roleDoc() { return get(/databases/$(database)/documents/teacherRoles/$(me())); }
+    function isTeacher() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/teacherRoles/$(me()))
+        && roleDoc().data.active == true
+        && roleDoc().data.role in ['teacher', 'admin'];
+    }
+    function isAdmin() { return isTeacher() && roleDoc().data.role == 'admin'; }
+    function classDoc(classId) { return get(/databases/$(database)/documents/classes/$(classId)); }
+    function isClassTeacher(classId) {
+      return isTeacher()
+        && exists(/databases/$(database)/documents/classes/$(classId))
+        && me() in classDoc(classId).data.teacherUids;
+    }
+    function membershipPath(classId, uid) { return /databases/$(database)/documents/memberships/$(classId + '_' + uid); }
+    function isActiveMember(classId) {
+      return signedIn()
+        && exists(membershipPath(classId, me()))
+        && get(membershipPath(classId, me())).data.status == 'active';
+    }
+    function onlyKeys(allowed) { return request.resource.data.keys().hasOnly(allowed); }
+    function changedOnly(allowed) { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(allowed); }
+    function isStr(v, maxLen) { return v is string && v.size() <= maxLen; }
+    function isNonEmptyStr(v, maxLen) { return v is string && v.size() > 0 && v.size() <= maxLen; }
+
+    // ---------- 教師角色：只能由主控台建立，用戶端只能讀自己的 ----------
+    match /teacherRoles/{uid} {
+      allow get: if signedIn() && uid == me();
+      allow list, create, update, delete: if false;
+    }
+
+    // ---------- 玩家基本資料（不含真實姓名；真實姓名只在 memberships） ----------
+    match /users/{uid} {
+      allow get: if signedIn() && uid == me();
+      allow list: if false;
+      allow create, update: if signedIn() && uid == me()
+        && onlyKeys(['nickname', 'characterId', 'activeClassId', 'privacyAckAt', 'createdAt', 'lastLoginAt', 'appVersion'])
+        && isStr(request.resource.data.get('nickname', ''), 12)
+        && isStr(request.resource.data.get('characterId', ''), 32)
+        && (request.resource.data.get('activeClassId', null) == null
+            || exists(membershipPath(request.resource.data.activeClassId, me())));
+      allow delete: if false;
+    }
+
+    // ---------- 班級（學生不能讀；學生只透過加入代碼取得班級名稱） ----------
+    match /classes/{classId} {
+      allow get, list: if isTeacher() && me() in resource.data.teacherUids;
+      allow create: if isTeacher()
+        && request.resource.data.teacherUids == [me()]
+        && onlyKeys(['name', 'schoolYear', 'semester', 'teacherUids', 'archived', 'createdAt', 'updatedAt', 'createdBy', 'joinCode'])
+        && isNonEmptyStr(request.resource.data.name, 40)
+        && request.resource.data.archived == false
+        && request.resource.data.createdBy == me();
+      // 一般教師不能更改授課教師名單；管理員才可以
+      allow update: if isClassTeacher(classId)
+        && onlyKeys(['name', 'schoolYear', 'semester', 'teacherUids', 'archived', 'createdAt', 'updatedAt', 'createdBy', 'joinCode'])
+        && (changedOnly(['name', 'schoolYear', 'semester', 'archived', 'updatedAt', 'joinCode']) || isAdmin());
+      allow delete: if false;
+
+      // 座號佔用：文件 ID＝座號，只有教師在核准時建立；同一班同一座號只能有一份 → 防止冒用
+      match /seats/{seatNo} {
+        allow read: if isClassTeacher(classId);
+        // 只能在核准（同一筆交易把該生設為 active 且座號相符）時建立 → 座號與核准一致
+        allow create: if isClassTeacher(classId) && onlyKeys(['uid', 'membershipId', 'at'])
+          && request.resource.data.membershipId == classId + '_' + request.resource.data.uid
+          && getAfter(membershipPath(classId, request.resource.data.uid)).data.status == 'active'
+          && string(getAfter(membershipPath(classId, request.resource.data.uid)).data.seatNo) == seatNo;
+        allow delete: if isClassTeacher(classId);
+        allow update: if false;
+      }
+    }
+
+    // ---------- 班級加入代碼：只能「指定代碼查詢」（get），不能列出；不含任何名單 ----------
+    match /joinCodes/{code} {
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if isClassTeacher(request.resource.data.classId)
+        && onlyKeys(['classId', 'className', 'schoolYear', 'semester', 'active', 'createdBy', 'createdAt', 'expiresAt'])
+        && request.resource.data.createdBy == me()
+        && code.size() >= 8 && code.size() <= 16 && code.matches('^[A-Z0-9]+$');
+      allow update: if isClassTeacher(resource.data.classId)
+        && changedOnly(['active', 'className', 'expiresAt']);
+      allow delete: if false;
+    }
+
+    // ---------- 班級成員（加入申請）：文件 ID＝<classId>_<uid> ----------
+    match /memberships/{mid} {
+      function codeOk(d) {
+        let jc = get(/databases/$(database)/documents/joinCodes/$(d.code));
+        return exists(/databases/$(database)/documents/joinCodes/$(d.code))
+          && jc.data.classId == d.classId
+          && jc.data.active == true
+          && (jc.data.get('expiresAt', null) == null || jc.data.expiresAt > request.time);
+      }
+      function validRequest(d) {
+        return d.uid == me() && mid == d.classId + '_' + me()
+          && d.status == 'pending'
+          && d.seatNo is int && d.seatNo >= 1 && d.seatNo <= 99
+          && isNonEmptyStr(d.realName, 20)
+          && isStr(d.get('nickname', ''), 12)
+          && d.requestedAt == request.time
+          && codeOk(d);
+      }
+      // 學生可讀「自己的」成員文件（含尚未建立時，加入前要先確認是否已申請過）；文件 ID 結尾必須是自己的 UID
+      allow get: if signedIn() && (
+          (mid.split('_')[mid.split('_').size() - 1] == me() && (resource == null || resource.data.uid == me()))
+          || (resource != null && isClassTeacher(resource.data.classId)));
+      allow list: if isClassTeacher(resource.data.classId);
+      allow create: if signedIn()
+        && onlyKeys(['uid', 'classId', 'code', 'seatNo', 'realName', 'nickname', 'status', 'requestedAt'])
+        && validRequest(request.resource.data);
+      // 學生：只能在「待審核／被退回」時修改自己的申請（座號、姓名、代碼），狀態固定為待審核
+      allow update: if (signedIn() && resource.data.uid == me()
+          && resource.data.status in ['pending', 'rejected']
+          && changedOnly(['code', 'seatNo', 'realName', 'nickname', 'status', 'requestedAt'])
+          && request.resource.data.uid == resource.data.uid
+          && request.resource.data.classId == resource.data.classId
+          && validRequest(request.resource.data))
+        // 教師：審核、更正座號姓名、停用
+        || (isClassTeacher(resource.data.classId)
+          && changedOnly(['status', 'seatNo', 'realName', 'reviewedBy', 'reviewedAt', 'teacherNote'])
+          && request.resource.data.status in ['pending', 'active', 'rejected', 'removed']
+          && request.resource.data.reviewedBy == me()
+          && request.resource.data.reviewedAt == request.time
+          // 核准（或更正已核准學生的座號）時，同一筆交易必須佔用該座號 → 不會有兩位學生同座號
+          && (request.resource.data.status != 'active'
+              || getAfter(/databases/$(database)/documents/classes/$(resource.data.classId)/seats/$(string(request.resource.data.seatNo))).data.uid == resource.data.uid));
+      allow delete: if false;
+    }
+
+    // ---------- 雲端存檔：rev 樂觀鎖由伺服器規則強制（不能用舊版本覆蓋新版本） ----------
+    match /playerSaves/{uid} {
+      allow get: if signedIn() && uid == me();
+      allow list: if false;
+      allow create: if signedIn() && uid == me()
+        && onlyKeys(['uid', 'rev', 'schemaVersion', 'appVersion', 'deviceId', 'data', 'updatedAt'])
+        && request.resource.data.uid == me()
+        && request.resource.data.rev == 1
+        && request.resource.data.updatedAt == request.time;
+      allow update: if signedIn() && uid == me()
+        && onlyKeys(['uid', 'rev', 'schemaVersion', 'appVersion', 'deviceId', 'data', 'updatedAt'])
+        && request.resource.data.uid == me()
+        && request.resource.data.rev == resource.data.rev + 1
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+
+      // 衝突時保留的備份（只能新增與讀取）
+      match /backups/{bid} {
+        allow read: if signedIn() && uid == me();
+        allow create: if signedIn() && uid == me()
+          && onlyKeys(['reason', 'rev', 'data', 'at', 'deviceId'])
+          && request.resource.data.at == request.time;
+        allow update, delete: if false;
+      }
+    }
+
+    // ---------- 作答事件（練習性學習紀錄）：只能新增自己的，不能修改或刪除 ----------
+    match /attempts/{aid} {
+      function validAttempt(d) {
+        return d.uid == me()
+          && aid.split('_')[0] == me()
+          && isActiveMember(d.classId)
+          && d.poolKind == 'official'
+          && d.seasonId is string && d.chapter is string && d.nodeId is string
+          && d.questionId is string && d.revision is int && isStr(d.contentHash, 32)
+          && d.context in ['normal', 'guardian', 'repair', 'final']
+          && d.correct is bool && d.firstAttempt is bool
+          && (d.answer.kind in ['option', 'numeric'])
+          && d.timeMs is int && d.timeMs >= 0
+          && d.heartsBefore is int && d.heartsAfter is int
+          && d.trust == 'client'
+          && d.displayOrder is list && d.displayOrder.size() <= 8
+          && d.conceptTags is list && d.conceptTags.size() <= 12
+          && isStr(d.attemptId, 64) && aid == me() + '_' + d.attemptId
+          && d.serverTime == request.time;
+      }
+      allow get: if signedIn() && (resource.data.uid == me() || isClassTeacher(resource.data.classId));
+      allow list: if signedIn() && (resource.data.uid == me() || isClassTeacher(resource.data.classId));
+      allow create: if signedIn()
+        && onlyKeys(['uid', 'classId', 'seasonId', 'chapter', 'nodeId', 'conceptTags', 'questionId', 'revision', 'contentHash',
+                     'answer', 'displayOrder', 'correct', 'firstAttempt', 'context', 'encounterId', 'attemptId', 'timeMs',
+                     'heartsBefore', 'heartsAfter', 'appVersion', 'clientTime', 'serverTime', 'poolKind', 'trust'])
+        && validAttempt(request.resource.data);
+      allow update, delete: if false;
+    }
+
+    // ---------- 學習進度摘要（教師總覽用，一人一份；用戶端計算，屬練習性紀錄） ----------
+    match /learningProgress/{uid} {
+      allow get: if signedIn() && (uid == me() || isClassTeacher(resource.data.classId));
+      allow list: if isClassTeacher(resource.data.classId);
+      allow create, update: if signedIn() && uid == me()
+        && request.resource.data.uid == me()
+        && isActiveMember(request.resource.data.classId)
+        && onlyKeys(['uid', 'classId', 'nickname', 'seasonId', 'summary', 'updatedAt', 'appVersion'])
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    // ---------- 學生問題回報 ----------
+    match /reports/{rid} {
+      allow get: if signedIn() && (resource.data.uid == me() || isClassTeacher(resource.data.classId));
+      allow list: if signedIn() && (resource.data.uid == me() || isClassTeacher(resource.data.classId));
+      // 文件 ID＝<uid>_<回報代碼>：學生只能用自己的 UID 開頭；重送同一代碼不會產生第二筆（不能覆寫）
+      allow create: if signedIn()
+        && rid.split('_')[0] == me() && rid.size() <= 80
+        && request.resource.data.uid == me()
+        && isActiveMember(request.resource.data.classId)
+        && onlyKeys(['uid', 'classId', 'category', 'message', 'context', 'status', 'createdAt', 'appVersion', 'nickname'])
+        && request.resource.data.status == 'pending'
+        && request.resource.data.category in ['stem-unclear', 'answer-wrong', 'explanation-wrong', 'figure-wrong', 'display', 'hearts', 'coins-items', 'save-system']
+        && isNonEmptyStr(request.resource.data.message, 1000)
+        && request.resource.data.createdAt == request.time;
+      // 只有授權教師能改審核狀態與處理說明；學生不能改自己回報的狀態
+      allow update: if isClassTeacher(resource.data.classId)
+        && changedOnly(['status', 'teacherNote', 'needsCompensation', 'erratumProposal', 'handledBy', 'updatedAt'])
+        && request.resource.data.status in ['pending', 'reviewing', 'confirmed', 'no-fix', 'replied', 'closed']
+        && request.resource.data.handledBy == me()
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
+
+      match /responses/{respId} {
+        allow read: if signedIn() && (get(/databases/$(database)/documents/reports/$(rid)).data.uid == me()
+          || isClassTeacher(get(/databases/$(database)/documents/reports/$(rid)).data.classId));
+        allow create: if isClassTeacher(get(/databases/$(database)/documents/reports/$(rid)).data.classId)
+          && onlyKeys(['message', 'by', 'at'])
+          && request.resource.data.by == me()
+          && isNonEmptyStr(request.resource.data.message, 1000)
+          && request.resource.data.at == request.time;
+        allow update, delete: if false;
+      }
+    }
+
+    // ---------- 補償（預留，尚未開放）：用戶端一律不能讀寫 ----------
+    match /compensations/{id} {
+      allow read, write: if false;
+    }
+
+    // ---------- 稽核紀錄：教師重要操作；只能新增，不能修改或刪除 ----------
+    match /auditLogs/{id} {
+      allow get, list: if signedIn() && (resource.data.actorUid == me() || isAdmin());
+      allow create: if isTeacher()
+        && onlyKeys(['actorUid', 'action', 'classId', 'target', 'detail', 'at'])
+        && request.resource.data.actorUid == me()
+        && request.resource.data.at == request.time;
+      allow update, delete: if false;
+    }
+
+    // 其他所有路徑：預設拒絕（包含任何題庫集合；題庫不上傳 Firestore）
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

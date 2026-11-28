@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "note": "道具定義（顯示名稱在 lexicon.json）。kind：currency 貨幣、consumable 消耗品、collection 收藏（僅顯示）。貓乾乾補給包（future/kibble-pack）只作為商店商品圖示。",
+  "items": [
+    {
+      "id": "coin",
+      "unit": "枚",
+      "kind": "currency",
+      "icon": "assets/items/coin.webp"
+    },
+    {
+      "id": "cat-kibble",
+      "unit": "個",
+      "kind": "consumable",
+      "icon": "assets/items/cat-kibble.webp",
+      "description": "單顆小魚形飼料，布布最喜歡的點心。戰鬥中食用可恢復 1 顆愛心。"
+    },
+    {
+      "id": "memory-shard",
+      "unit": "片",
+      "kind": "collection",
+      "icon": "assets/items/memory-shard.webp",
+      "description": "首次解除區域守護者的迷霧後取得該區專屬碎片，每區一枚，共五枚（價值、生產、成本、市場、均衡）。"
+    },
+    {
+      "id": "treasure-chest",
+      "unit": "個",
+      "kind": "collection",
+      "icon": "assets/items/treasure-chest.webp",
+      "description": "戰鬥結算的獎勵展示。"
+    },
+    {
+      "id": "achievement-badge",
+      "unit": "枚",
+      "kind": "collection",
+      "icon": "assets/items/achievement-badge.webp",
+      "description": "第一季通關成就：通過諾維斯的最終試煉且集齊五枚記憶碎片時取得（練習成就，非正式成績）。"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "source": "01_開發規格/WORLD_LORE_AND_NAMING_V1.1.md（2026-11-28）",
+  "note": "所有顯示名稱集中於此檔。只改顯示文字，不改角色 ID、章節 ID、題庫 ID 或素材路徑。confirmed=false 的項目為尚未定案的提案，見報告『待確認命名清單』。",
+  "game": {
+    "zh": "艾可諾亞：經濟喵險物語",
+    "en": "ECONORIA — A Feline Economics Adventure",
+    "season": "失落的記憶碎片",
+    "tagline": "知識即魔法，冒險即成長"
+  },
+  "world": {
+    "continent": {
+      "zh": "艾可諾亞大陸",
+      "en": "ECONORIA"
+    },
+    "islands": {
+      "microria": {
+        "zh": "米克羅亞島",
+        "en": "Microria",
+        "textbook": "CH01–CH10"
+      },
+      "macroria": {
+        "zh": "馬克羅亞島",
+        "en": "Macroria",
+        "textbook": "CH11–CH19"
+      }
+    }
+  },
+  "regions": {
+    "CH03": {
+      "zh": "星願市集",
+      "en": "Starwish Market",
+      "battleBg": "市集廣場",
+      "bossBg": "石拱門試煉廣場"
+    },
+    "CH04": {
+      "zh": "齒輪工坊",
+      "en": "Gearwind Workshop",
+      "battleBg": "戶外水車工坊",
+      "bossBg": "大型齒輪工坊"
+    },
+    "CH05": {
+      "zh": "紫晶礦山",
+      "en": "Amethyst Mines",
+      "battleBg": "成本礦山",
+      "bossBg": "深層水晶洞窟"
+    },
+    "CH06": {
+      "zh": "迷霧商都遺跡",
+      "en": "Mistveil Ruins",
+      "battleBg": "迷霧遺跡",
+      "bossBg": "古代商人祭壇"
+    },
+    "CH07": {
+      "zh": "銀衡公會",
+      "en": "Silverbalance Guild",
+      "battleBg": "公會庭院",
+      "bossBg": "公會試煉大廳"
+    }
+  },
+  "lockedRegionLabel": "未開放區域",
+  "characters": {
+    "orange-tabby": {
+      "zh": "莫卡",
+      "en": "Moka",
+      "title": "逐光探險家",
+      "fur": "橘虎斑",
+      "personality": "好奇、勇於嘗試",
+      "line": "不知道前面有什麼？去看看就知道啦！"
+    },
+    "tortoiseshell": {
+      "zh": "琥珀",
+      "en": "Amber",
+      "title": "暮光遊俠",
+      "fur": "玳瑁",
+      "personality": "獨立、敏銳",
+      "line": "每一個細節，都可能藏著答案。"
+    },
+    "black-white": {
+      "zh": "諾克斯",
+      "en": "Nox",
+      "title": "星語法師",
+      "fur": "黑白貓",
+      "personality": "冷靜、理性",
+      "line": "魔法不是奇蹟，而是尚未理解的規律。"
+    },
+    "calico": {
+      "zh": "米露",
+      "en": "Milu",
+      "title": "博識學者",
+      "fur": "三花貓",
+      "personality": "細心、樂於分享",
+      "line": "把今天學會的事情，好好記下來吧！"
+    },
+    "gray-tabby": {
+      "zh": "洛恩",
+      "en": "Roun",
+      "title": "銀盾騎士",
+      "fur": "灰虎斑",
+      "personality": "穩重、堅毅",
+      "line": "跌倒並不可怕，重要的是再次站起來。"
+    }
+  },
+  "characterOrder": [
+    "orange-tabby",
+    "tortoiseshell",
+    "black-white",
+    "calico",
+    "gray-tabby"
+  ],
+  "npc": {
+    "mentor": {
+      "assetId": "jhujhu-gu",
+      "zh": "啾啾菇",
+      "en": "Jhujhu Gu",
+      "title": "冒險者公會導師",
+      "line": "每一次思考，都能讓迷霧消散一點。"
+    },
+    "companion": {
+      "assetId": "tortie-companion",
+      "zh": "布布",
+      "en": "bubu",
+      "title": "公會巡旅夥伴",
+      "description": "四足玳瑁貓，聰明、慵懶、貪吃，最喜歡貓乾乾。"
+    }
+  },
+  "terms": {
+    "player": "喵險家",
+    "mainQuest": "記憶修復之旅",
+    "trial": "知識試煉",
+    "monster": "迷霧魔物",
+    "guardian": "區域守護者",
+    "currency": "喵幣",
+    "heart": "愛心",
+    "exp": "冒險經驗",
+    "expShort": "EXP",
+    "level": "冒險等級",
+    "levelShort": "LV",
+    "repair": "記憶修復",
+    "journal": "冒險日誌",
+    "backpack": "冒險背包",
+    "codex": "知識圖鑑",
+    "housing": "喵窩",
+    "challenge": "挑戰試煉",
+    "map": "冒險地圖",
+    "settings": "設定",
+    "fog": "迷霧",
+    "finalBoss": "諾維斯",
+    "finalTrial": "最終試煉",
+    "shop": "冒險補給商店",
+    "trialComplete": "知識試煉完整修復",
+    "seasonClear": "第一季通關成就"
+  },
+  "nav": {
+    "map": "地圖",
+    "journal": "日誌",
+    "backpack": "背包",
+    "repair": "修復",
+    "settings": "設定"
+  },
+  "items": {
+    "coin": "喵幣",
+    "cat-kibble": "貓乾乾",
+    "memory-shard": "記憶碎片",
+    "treasure-chest": "冒險寶箱",
+    "achievement-badge": "榮譽徽章",
+    "kibble-pack": "貓乾乾補給包"
+  },
+  "events": {
+    "encounter": "發現迷霧魔物！",
+    "trialStart": "知識試煉開始",
+    "correct": "知識之力生效！",
+    "wrong": "受到迷霧侵蝕！",
+    "heal": "恢復 1 顆愛心",
+    "rescue": "導師的守護",
+    "regionClear": "區域迷霧已解除",
+    "shard": "知識試煉完整修復！",
+    "levelUp": "喵險家等級提升！",
+    "guidance": "導師的提點",
+    "finalPass": "最終試煉通過！",
+    "finalFail": "迷霧還未完全散去",
+    "shardGet": "取得記憶碎片！",
+    "seasonClear": "達成第一季通關成就！"
+  },
+  "outcomes": {
+    "full": "記憶完整修復！",
+    "partial": "記憶部分修復",
+    "pending": "記憶等待修復"
+  },
+  "enemies": {
+    "supply-demand-slime": {
+      "zh": "供需波波怪",
+      "confirmed": true
+    },
+    "imbalance-twin-tail": {
+      "zh": "失衡雙尾獸",
+      "confirmed": true
+    },
+    "balance-scale-boss": {
+      "zh": "衡星・天秤守護者",
+      "confirmed": true
+    },
+    "gear-spirit": {
+      "zh": "齒輪精靈",
+      "confirmed": true
+    },
+    "mushroom-worker": {
+      "zh": "工匠菇菇",
+      "confirmed": true
+    },
+    "workshop-guardian-boss": {
+      "zh": "格蘭・工坊守護者",
+      "confirmed": true
+    },
+    "crystal-monster": {
+      "zh": "紫晶獸",
+      "confirmed": true
+    },
+    "burden-rock-beast": {
+      "zh": "負岩獸",
+      "confirmed": true
+    },
+    "crystal-giant-boss": {
+      "zh": "克里斯・晶岩巨靈",
+      "confirmed": true
+    },
+    "cluster-phantom": {
+      "zh": "群聚幻靈",
+      "confirmed": true
+    },
+    "crown-phantom": {
+      "zh": "王冠幻獸",
+      "confirmed": true
+    },
+    "market-phantom-boss": {
+      "zh": "米拉・四面幻靈",
+      "confirmed": true
+    },
+    "coin-spirit": {
+      "zh": "金幣小精靈",
+      "confirmed": true
+    },
+    "crown-guard": {
+      "zh": "皇冠守衛獸",
+      "confirmed": true
+    },
+    "lost-memory-guardian-boss": {
+      "zh": "艾爾・記憶守護者",
+      "confirmed": true
+    },
+    "novis": {
+      "zh": "諾維斯",
+      "en": "Novis",
+      "title": "失憶迷霧之主",
+      "confirmed": true
+    }
+  },
+  "trials": {
+    "CH03-03": {
+      "zh": "魔法購物籃",
+      "confirmed": true
+    },
+    "CH03-04": {
+      "zh": "價值天秤",
+      "confirmed": true
+    },
+    "CH03-05": {
+      "zh": "幸福帳簿",
+      "confirmed": true
+    },
+    "CH03-06": {
+      "zh": "市集守護站",
+      "confirmed": true
+    },
+    "CH04-01": {
+      "zh": "百變材料庫",
+      "confirmed": true
+    },
+    "CH04-02": {
+      "zh": "商販的天秤",
+      "confirmed": true
+    },
+    "CH04-03": {
+      "zh": "工坊擴建計畫",
+      "confirmed": true
+    },
+    "CH04-04": {
+      "zh": "產量齒輪",
+      "confirmed": true
+    },
+    "CH04-05": {
+      "zh": "三階段迷宮",
+      "confirmed": true
+    },
+    "CH04-06": {
+      "zh": "豐穗之谷",
+      "confirmed": true
+    },
+    "CH05-01": {
+      "zh": "礦商密帳",
+      "confirmed": true
+    },
+    "CH05-02": {
+      "zh": "成本水晶洞",
+      "confirmed": true
+    },
+    "CH05-03": {
+      "zh": "深層礦脈",
+      "confirmed": true
+    },
+    "CH06-01": {
+      "zh": "失落的四座商會",
+      "confirmed": true
+    },
+    "CH06-02": {
+      "zh": "收益密碼",
+      "confirmed": true
+    },
+    "CH06-03": {
+      "zh": "迷霧雙塔",
+      "confirmed": true
+    },
+    "CH07-01-01": {
+      "zh": "均衡之門",
+      "confirmed": true
+    },
+    "CH07-01-02": {
+      "zh": "三色利潤水晶",
+      "confirmed": true
+    }
+  },
+  "rewardLabels": {
+    "starter-kit": "起始補給",
+    "first-correct": "首次答對",
+    "first-repair": "首次記憶修復",
+    "node-clear": "知識試煉首次完整修復",
+    "guardian-clear": "區域迷霧已解除",
+    "final-clear": "最終試煉首次通過",
+    "season-clear": "第一季通關成就"
+  },
+  "finalBoss": {
+    "enemyId": "novis",
+    "zh": "諾維斯",
+    "en": "Novis",
+    "title": "失憶迷霧之主"
+  },
+  "narrator": "旁白",
+  "system": "系統",
+  "shards": {
+    "CH03": "價值之碎片",
+    "CH04": "生產之碎片",
+    "CH05": "成本之碎片",
+    "CH06": "市場之碎片",
+    "CH07": "均衡之碎片"
+  }
+}

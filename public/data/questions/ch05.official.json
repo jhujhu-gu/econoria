@@ -1,0 +1,2794 @@
+{
+ "schemaVersion": 1,
+ "note": "由 convert-bank.mjs 自主題庫產生；僅含 overlay 核准公開（publish=student & published）的題目。請勿手動編輯。",
+ "questions": [
+  {
+   "id": "c5_002",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "內含成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "大雄經營購物商場，為了節省成本，要求女友靜香在商場幫忙，每月可少付 3萬元；大雄自認為這樣比較划算。以經濟學來看，大雄少算了",
+   "options": [
+    {
+     "id": "a",
+     "text": "會計成本"
+    },
+    {
+     "id": "b",
+     "text": "外顯成本"
+    },
+    {
+     "id": "c",
+     "text": "支付成本"
+    },
+    {
+     "id": "d",
+     "text": "內含成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "使用未支薪的勞務仍有放棄其他用途的機會成本，屬內含成本。",
+   "explanationSource": "overlay",
+   "hint": "未實際支付的自有資源也有機會成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_002",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "87ee31ff70da7ab7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_003",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "內含成本",
+    "正常利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在經濟學上，內含成本等於",
+   "options": [
+    {
+     "id": "a",
+     "text": "商業利潤"
+    },
+    {
+     "id": "b",
+     "text": "純粹利潤"
+    },
+    {
+     "id": "c",
+     "text": "正常利潤"
+    },
+    {
+     "id": "d",
+     "text": "經濟損失"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "正常利潤等於內含成本，是經濟成本的一部分。",
+   "explanationSource": "overlay",
+   "hint": "想想企業家留在原事業所需的最低報酬。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_003",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "2f3d54a00dae268b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_009",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "外顯成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "廠商使用他人的生產要素所實際支付的成本，在經濟學上稱為",
+   "options": [
+    {
+     "id": "a",
+     "text": "外顯成本"
+    },
+    {
+     "id": "b",
+     "text": "內含成本"
+    },
+    {
+     "id": "c",
+     "text": "經濟成本"
+    },
+    {
+     "id": "d",
+     "text": "機會成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "實際支付他人生產要素的費用屬外顯成本，又稱支付成本。",
+   "explanationSource": "overlay",
+   "hint": "判斷是否實際支付他人的要素報酬。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_009",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "e4abb9f888158a43",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_010",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "會計利潤",
+    "經濟利潤",
+    "正常利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "當廠商享有超額利潤時，表示",
+   "options": [
+    {
+     "id": "a",
+     "text": "會計利潤 < 正常利潤"
+    },
+    {
+     "id": "b",
+     "text": "會計利潤 > 正常利潤"
+    },
+    {
+     "id": "c",
+     "text": "會計利潤 = 正常利潤"
+    },
+    {
+     "id": "d",
+     "text": "會計利潤 = 0"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "經濟利潤＝會計利潤－正常利潤；超額利潤為正，故會計利潤大於正常利潤。",
+   "explanationSource": "overlay",
+   "hint": "比較會計利潤與正常利潤的差額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_010",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "ef5b1b8a79bdf9e7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_011",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "會計利潤",
+    "經濟利潤",
+    "正常利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列有關利潤的概念，何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "經濟利潤 = 總收益 − 經濟成本"
+    },
+    {
+     "id": "b",
+     "text": "經濟利潤 ＝ 會計利潤 + 正常利潤"
+    },
+    {
+     "id": "c",
+     "text": "正常利潤 ＝ 內含成本"
+    },
+    {
+     "id": "d",
+     "text": "會計利潤 ＝ 總收益 − 會計成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "經濟利潤＝會計利潤－正常利潤，不是兩者相加。",
+   "explanationSource": "overlay",
+   "hint": "從兩種成本的差異推導利潤公式。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_011",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "c489641ef56f0611",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_013",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "外顯成本"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "廠商使用他人的生產要素所實際支付的成本為會計成本，又稱為外顯成本或非支付成本。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "會計成本又稱為「外顯成本」或「支付成本」。",
+   "hint": "實際付款的成本是否屬非支付成本？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_013",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "09aa87cb1c6366f3",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_015",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "外顯成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "阿蔥經營一家麵包店，常常需要進貨麵粉、砂糖等製作麵包的材料，請問阿蔥的進貨成本屬於其",
+   "options": [
+    {
+     "id": "a",
+     "text": "社會成本"
+    },
+    {
+     "id": "b",
+     "text": "會計成本"
+    },
+    {
+     "id": "c",
+     "text": "外部成本"
+    },
+    {
+     "id": "d",
+     "text": "內含成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "在會計帳上可看見的支出，為「會計成本」。",
+   "hint": "進貨是否需要實際支付款項？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_015",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "a4b15695d959ec54",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_016",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "會計利潤",
+    "經濟利潤",
+    "正常利潤"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "關於利潤的概念，下列公式何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "正常利潤＝經濟利潤"
+    },
+    {
+     "id": "b",
+     "text": "經濟利潤＝內含成本"
+    },
+    {
+     "id": "c",
+     "text": "內含成本＝會計利潤"
+    },
+    {
+     "id": "d",
+     "text": "會計利潤＝經濟利潤＋內含成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "A、B、C：正常利潤＝內含成本。",
+   "hint": "會計利潤扣掉內含成本後剩下什麼？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_016",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "38a3fe1ae48d68f9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_017",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "會計利潤",
+    "經濟利潤",
+    "經濟成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "假設貴賓寵物店的正常利潤為$100,000，會計利潤為$300,000，會計成本$500,000，請問下列有關寵物店的經濟利潤、經濟成本、總收益的敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "經濟利潤為$200,000、經濟成本為$500,000"
+    },
+    {
+     "id": "b",
+     "text": "經濟成本為$600,000、總收益為$700,000"
+    },
+    {
+     "id": "c",
+     "text": "經濟利潤為$200,000、經濟成本為$600,000"
+    },
+    {
+     "id": "d",
+     "text": "經濟利潤為$400,000、總收益為$900,000"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "經濟利潤＝會計利潤－正常利潤＝$300,000－$100,000＝$200,000。經濟成本＝會計成本＋正常利潤＝$500,000＋$100,000＝$600,000。總收益＝會計成本＋會計利潤＝$500,000＋$300,000＝$800,000。",
+   "hint": "先求經濟利潤，再把內含成本加入會計成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_017",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "3380ab62ec80102c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_019",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "會計利潤",
+    "經濟利潤",
+    "經濟成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "若班比公司今年的營運狀況為會計利潤10萬元、會計成本13萬元、超額利潤4萬元，請問其經濟成本為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "14萬元"
+    },
+    {
+     "id": "b",
+     "text": "9萬元"
+    },
+    {
+     "id": "c",
+     "text": "19萬元"
+    },
+    {
+     "id": "d",
+     "text": "13萬元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "會計利潤 = 總收益 − 會計成本；超額利潤（經濟利潤）= 總收益 − 經濟成本。 10萬 = 總收益 − 13萬 ⇒ 總收益 = 23萬；4萬 = 23萬 − 經濟成本 ⇒ 經濟成本 = 19萬元。",
+   "hint": "先由會計利潤及成本求總收益。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_019",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "283e5b727c8fa09e",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_021",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "內含成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "內含成本是指",
+   "options": [
+    {
+     "id": "a",
+     "text": "廠商使用自有的資源所估算的成本"
+    },
+    {
+     "id": "b",
+     "text": "會計帳上所登錄的成本"
+    },
+    {
+     "id": "c",
+     "text": "廠商使用他人生產要素所實付的成本"
+    },
+    {
+     "id": "d",
+     "text": "外顯成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "自有資源用於生產所放棄的其他用途報酬，屬內含成本。",
+   "explanationSource": "overlay",
+   "hint": "自有資源沒有付款是否代表沒有成本？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_021",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "c8fe15c38ca872be",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_022",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-01",
+   "conceptTags": [
+    "內含成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "咪咪認為利用自己的店面做生意較划算，因為可以省下店面的租金，較容易賺錢。就經濟學的觀點而言，咪咪的想法",
+   "options": [
+    {
+     "id": "a",
+     "text": "正確，省下的租金就是會計利潤"
+    },
+    {
+     "id": "b",
+     "text": "錯，因為他忽略了內含成本"
+    },
+    {
+     "id": "c",
+     "text": "正確，省下的租金就是超額利潤"
+    },
+    {
+     "id": "d",
+     "text": "錯，因為他忽略了外顯成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "使用自有店面放棄可收取的租金，這是內含成本，不能因為未付款就忽略。",
+   "explanationSource": "overlay",
+   "hint": "自有店面若出租，可以得到什麼？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_022",
+    "ch": "c5",
+    "sec": "5-1",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "f02be79adf7d396c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_028",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "當產量逐漸增加時，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "TFC 會遞減"
+    },
+    {
+     "id": "b",
+     "text": "AVC 固定不變"
+    },
+    {
+     "id": "c",
+     "text": "AFC 會遞減"
+    },
+    {
+     "id": "d",
+     "text": "MC 會先遞增後遞減"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "AFC＝TFC/Q，TFC固定不變，產量增加使每單位分攤的固定成本下降。",
+   "explanationSource": "overlay",
+   "hint": "固定成本總額除以逐漸增加的產量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_028",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "170c7877d125dbeb",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_029",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本",
+    "平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "平均成本曲線與平均變動成本曲線之間的垂直距離，等於",
+   "options": [
+    {
+     "id": "a",
+     "text": "平均固定成本曲線與橫軸的垂直距離"
+    },
+    {
+     "id": "b",
+     "text": "邊際成本曲線與橫軸的垂直距離"
+    },
+    {
+     "id": "c",
+     "text": "總變動成本曲線與縱軸的水平距離"
+    },
+    {
+     "id": "d",
+     "text": "總固定成本與橫軸的垂直距離"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "AC－AVC＝AFC，因此兩條曲線的垂直距離等於 AFC。",
+   "explanationSource": "overlay",
+   "hint": "利用 AC＝AVC＋AFC。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_029",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "b03c864a2424ba52",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_036",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本",
+    "成本曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "下列短期成本曲線，何者非呈現U字形？",
+   "options": [
+    {
+     "id": "a",
+     "text": "AC"
+    },
+    {
+     "id": "b",
+     "text": "AVC"
+    },
+    {
+     "id": "c",
+     "text": "MC"
+    },
+    {
+     "id": "d",
+     "text": "AFC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "AFC＝TFC/Q，呈持續下降的曲線；短期成本模型中的 AC、AVC、MC 呈 U 型。",
+   "explanationSource": "overlay",
+   "hint": "哪條曲線會隨產量增加持續下降？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_036",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "9f9b7609624aeaa5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_037",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均成本",
+    "邊際成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "就短期成本結構而言，當MC大於AC時，下列何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "AC在遞減"
+    },
+    {
+     "id": "b",
+     "text": "AC是最低點"
+    },
+    {
+     "id": "c",
+     "text": "AC在遞增"
+    },
+    {
+     "id": "d",
+     "text": "MC是最低點"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "在標準平滑成本曲線中，MC 大於 AC 時，AC 上升。",
+   "explanationSource": "overlay",
+   "hint": "比較新增成本與原本平均成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_037",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "201145bd74812c1f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_039",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "邊際成本計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知產量為10單位時，總成本為100元，若增用一單位生產要素後，產量變為12單位，總成本變為130元，則邊際成本為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "30元"
+    },
+    {
+     "id": "b",
+     "text": "20元"
+    },
+    {
+     "id": "c",
+     "text": "15元"
+    },
+    {
+     "id": "d",
+     "text": "10元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "MC＝ΔTC÷ΔQ＝(130－100)÷(12－10)＝30÷2＝15 元。",
+   "explanationSource": "overlay-override",
+   "hint": "成本增加量除以產量增加量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_039",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "c7666fa392a5355b",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_040",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均成本",
+    "邊際成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知花媽開設的泡菜工廠其 TC＝1,000＋10Q<sup>2</sup>，MC＝20Q，當 AC 最小時，AC＝MC，此時 Q 為多少？",
+   "options": [
+    {
+     "id": "a",
+     "text": "10"
+    },
+    {
+     "id": "b",
+     "text": "20"
+    },
+    {
+     "id": "c",
+     "text": "100"
+    },
+    {
+     "id": "d",
+     "text": "1,000"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "AC＝1,000/Q＋10Q＝20Q，Q＝10。",
+   "hint": "先將 TC 除以 Q，再令 AC＝MC。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_040",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "b633f72df5742e0c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_041",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "固定成本",
+    "總成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "已知花爸開設的成衣廠其短期總成本函數為 STC(Q)＝100＋10Q<sup>2</sup>，則當 Q＝10 時，總固定成本為",
+   "options": [
+    {
+     "id": "a",
+     "text": "10"
+    },
+    {
+     "id": "b",
+     "text": "100"
+    },
+    {
+     "id": "c",
+     "text": "110"
+    },
+    {
+     "id": "d",
+     "text": "1,100"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "固定成本不隨產量變動，STC 的常數項為 100。",
+   "explanationSource": "overlay",
+   "hint": "找出成本函數中與 Q 無關的常數項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "html-subset",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_041",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "d8bd11e158ed30ea",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_045",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "固定成本",
+    "變動成本",
+    "成本曲線"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "TVC線、TFC線的起點為原點。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "TFC線為固定不變的水平線，起點不是原點。",
+   "hint": "比較零產量時固定與變動成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_045",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "83186daab5034278",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_050",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "總成本",
+    "邊際成本",
+    "成本曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "TFC與AFC均為接近L型"
+    },
+    {
+     "id": "b",
+     "text": "MC線的上升部分會先穿過AC的最低點，再通過AVC的最低點"
+    },
+    {
+     "id": "c",
+     "text": "AC與AFC線間的垂直距離為TVC"
+    },
+    {
+     "id": "d",
+     "text": "MC線最低點的產量等於TC線反曲點所對應的產量"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "A：TFC為「水平線」。 B：會先穿過「AVC」最低點，再通過「AC」最低點。 C：為「AVC」。",
+   "hint": "TC 或 TVC 線上各點的切線斜率與 MC 有何關係？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_050",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "dcb0b7ca9bf12c9c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_052",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "邊際成本計算",
+    "總成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "假設某廠商當產量為 100 單位時，TFC＝300，TC＝800；當產量為 120 單位時，TVC＝560，則 MC 為",
+   "options": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "3"
+    },
+    {
+     "id": "c",
+     "text": "4"
+    },
+    {
+     "id": "d",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "Q＝120 時，TC＝TFC＋TVC＝300＋560＝860。MC＝ΔTC÷ΔQ＝(860－800)÷(120－100)＝60÷20＝3。",
+   "explanationSource": "overlay-override",
+   "hint": "先把兩個產量的成本換成同一種總成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_052",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "46882c5764977a5c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_056",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "固定成本",
+    "變動成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在短期，當廠商停產時，哪一種成本將為零？",
+   "options": [
+    {
+     "id": "a",
+     "text": "TC"
+    },
+    {
+     "id": "b",
+     "text": "TFC"
+    },
+    {
+     "id": "c",
+     "text": "AC"
+    },
+    {
+     "id": "d",
+     "text": "TVC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "短期產量為零時 TVC＝0，正的 TFC 仍存在，TC＝TFC；AC 在零產量時無定義。",
+   "explanationSource": "overlay",
+   "hint": "零產量時哪些成本仍須負擔？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_056",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "e864eb4dd9acf37c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_058",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本",
+    "平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "以下敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "AC − AVC = MC"
+    },
+    {
+     "id": "b",
+     "text": "TC + TFC = TVC"
+    },
+    {
+     "id": "c",
+     "text": "TVC + TC = TFC"
+    },
+    {
+     "id": "d",
+     "text": "AVC + AFC = AC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "TC＝TFC＋TVC，Q 大於零時兩邊除以 Q，得到 AC＝AFC＋AVC。",
+   "explanationSource": "overlay",
+   "hint": "將總成本等式各項除以產量。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_058",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "d21fe5838944f2e7",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_062",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本",
+    "固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "當總產出為100單位時，其AVC = 10，AC = 12，試計算其固定成本？",
+   "options": [
+    {
+     "id": "a",
+     "text": "40元"
+    },
+    {
+     "id": "b",
+     "text": "140元"
+    },
+    {
+     "id": "c",
+     "text": "200元"
+    },
+    {
+     "id": "d",
+     "text": "2,200元"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "AVC = 10，AC = 12 ⇒ AFC = 12 − 10 = 2 ⇒ TFC = 2 × 100 = 200。",
+   "hint": "先求每單位分攤的固定成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_062",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 2,
+    "pts": 2
+   },
+   "contentHash": "7b697b147b6ec6f5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_063",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均成本",
+    "邊際成本",
+    "成本曲線"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "關於廠商的短期成本結構，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "AC與AVC線之垂直距離恰等於TC與TVC線之垂直距離"
+    },
+    {
+     "id": "b",
+     "text": "MC線的上升部分，會通過AC與AVC線之最低點"
+    },
+    {
+     "id": "c",
+     "text": "TFC與AFC線皆為水平線"
+    },
+    {
+     "id": "d",
+     "text": "AC與AVC線是兩條互相平行的曲線，且垂直距離恰等於AFC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "C：AFC為曲線。D：AC曲線與AVC曲線不平行，但其垂直距離為AFC。",
+   "hint": "觀察 MC 與兩條平均成本曲線最低點的關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_063",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "2e7afd0ee2d6bfce",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_066",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均變動成本",
+    "邊際成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "關於MC與AVC的關係，下列敘述何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "當AVC上升時，其對應之MC下降"
+    },
+    {
+     "id": "b",
+     "text": "當AVC上升時，其對應之AVC > MC"
+    },
+    {
+     "id": "c",
+     "text": "當AVC下降時，其對應之MC > AVC"
+    },
+    {
+     "id": "d",
+     "text": "當AVC最低時，其對應之MC = AVC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "A：AVC上升時，MC上升。B：MC > AVC。C：MC < AVC。",
+   "hint": "平均值在最低點時與邊際值的關係為何？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_066",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "78812e74235ffaea",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_068",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均固定成本",
+    "固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列有關平均固定成本（AFC）的敘述，何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "為TFC線上任何一點與原點之連線的斜率"
+    },
+    {
+     "id": "b",
+     "text": "為TC減TVC之值"
+    },
+    {
+     "id": "c",
+     "text": "為每一單位產量所須負擔的固定成本"
+    },
+    {
+     "id": "d",
+     "text": "呈現L字型"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "TC－TVC＝TFC，不是 AFC；AFC＝TFC/Q。",
+   "explanationSource": "overlay",
+   "hint": "區別固定成本總額與每單位分攤額。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_068",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "b9cf61b8752f34d6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_069",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "固定成本",
+    "總成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "已知某廠商短期成本函數為 TC＝400＋2Q²，當 Q＝0 時，下列何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "TC = 400"
+    },
+    {
+     "id": "b",
+     "text": "TFC = 400"
+    },
+    {
+     "id": "c",
+     "text": "TVC = 0"
+    },
+    {
+     "id": "d",
+     "text": "TC = 0"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "Q＝0 時 TC＝400，TFC＝400，TVC＝0，因此 TC＝0 的敘述錯誤。",
+   "explanationSource": "overlay",
+   "hint": "代入 Q＝0，並辨認常數項。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_069",
+    "ch": "c5",
+    "sec": "5-2",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2
+   },
+   "contentHash": "574b7a056b25ef1d",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_078",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期平均成本",
+    "包絡線"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "在 LAC 線上的每一點，皆為該產量下的最低短期平均成本。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "LAC 線上的每一點，均為該產量下不同生產規模中的最低短期平均成本。",
+   "hint": "比較同一產量下不同規模的平均成本。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_078",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "51e834b27a2e3fb8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_079",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "包絡線",
+    "長期邊際成本"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "長期邊際成本 LMC 線是短期邊際成本 SMC 線的包絡線。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "LAC 是 SAC 的包絡線，LMC 不是 SMC 的包絡線。",
+   "explanationSource": "overlay",
+   "hint": "區分平均成本與邊際成本的包絡關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_079",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "90626428984eeed5",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_080",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期總成本",
+    "包絡線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "長期生產規模中，STC與LTC的關係為何？",
+   "options": [
+    {
+     "id": "a",
+     "text": "STC > LTC"
+    },
+    {
+     "id": "b",
+     "text": "STC < LTC"
+    },
+    {
+     "id": "c",
+     "text": "STC ≥ LTC"
+    },
+    {
+     "id": "d",
+     "text": "STC ≤ LTC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "在相同產量及要素價格下，長期可選擇短期規模，因此 LTC 不大於 STC。",
+   "explanationSource": "overlay",
+   "hint": "長期可以選擇最省成本的生產規模。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_080",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "2c87d74ac7695602",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_087",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "規模經濟",
+    "規模不經濟",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "長期平均成本曲線呈U字形的原因為",
+   "options": [
+    {
+     "id": "a",
+     "text": "邊際報酬遞增"
+    },
+    {
+     "id": "b",
+     "text": "邊際報酬遞減"
+    },
+    {
+     "id": "c",
+     "text": "內部經濟與內部不經濟"
+    },
+    {
+     "id": "d",
+     "text": "生產要素價格不變"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "內部經濟使 LAC 下降，內部不經濟使 LAC 上升。",
+   "explanationSource": "overlay",
+   "hint": "思考規模擴大帶來的平均成本變化。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_087",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "1600203421cdc473",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_088",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "外部不經濟",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "整條LAC線向上移動，表示產生",
+   "options": [
+    {
+     "id": "a",
+     "text": "規模經濟"
+    },
+    {
+     "id": "b",
+     "text": "規模不經濟"
+    },
+    {
+     "id": "c",
+     "text": "外部經濟"
+    },
+    {
+     "id": "d",
+     "text": "外部不經濟"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "外部不經濟使同一產量的長期平均成本增加，LAC 整條向上移動。",
+   "explanationSource": "overlay",
+   "hint": "區別曲線整體移動與沿曲線移動。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_088",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "62b97e4e7c633987",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_091",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期平均成本",
+    "包絡線"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "LAC線是下列何者之包絡線？",
+   "options": [
+    {
+     "id": "a",
+     "text": "STC線"
+    },
+    {
+     "id": "b",
+     "text": "SAC線"
+    },
+    {
+     "id": "c",
+     "text": "SMC線"
+    },
+    {
+     "id": "d",
+     "text": "LMC線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "LAC 是不同生產規模下 SAC 的下包絡線，代表各產量可達到的最低平均成本。",
+   "explanationSource": "overlay",
+   "hint": "長期平均成本由哪一組短期曲線形成？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_091",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "1b2fed749e716560",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_092",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "規模不經濟",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "廠商擴大生產規模後，若產生規模不經濟的現象，則表示該廠商的LAC會隨產量增加而",
+   "options": [
+    {
+     "id": "a",
+     "text": "遞減"
+    },
+    {
+     "id": "b",
+     "text": "遞增"
+    },
+    {
+     "id": "c",
+     "text": "不變"
+    },
+    {
+     "id": "d",
+     "text": "增減不定"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "規模不經濟表示產量擴大時長期平均成本增加，因此 LAC 遞增。",
+   "explanationSource": "overlay",
+   "hint": "規模擴大後每單位成本如何變化？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_092",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "96df765f2f4bc862",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_094",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "外部經濟",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "國道六號「水沙連高速公路」通車，大幅縮短了埔里花農配送花卉的時間與運輸成本，使得埔里花農的LAC線整條向下移動，此現象謂之",
+   "options": [
+    {
+     "id": "a",
+     "text": "外部經濟"
+    },
+    {
+     "id": "b",
+     "text": "內部經濟"
+    },
+    {
+     "id": "c",
+     "text": "規模經濟"
+    },
+    {
+     "id": "d",
+     "text": "規模報酬遞增"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "道路改善是外部條件變動，降低運輸成本，使 LAC 整體下移，依課程分類屬外部經濟。",
+   "explanationSource": "overlay",
+   "hint": "成本降低來自廠商自身規模或外部交通改善？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_094",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "18312e898f11c6a8",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_098",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "最適生產規模",
+    "長期平均成本",
+    "長期邊際成本"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "在LAC最低點，SAC = LAC = SMC = LMC，此時生產效率最高。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "t"
+   },
+   "explanation": "在標準平滑成本模型下，LAC 最低點與對應 SAC 最低點相切，且 LMC＝SMC＝LAC＝SAC。",
+   "explanationSource": "overlay",
+   "hint": "在標準平滑 U 型模型的 LAC 最低點比較四條成本線。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_098",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "c5a514496998b5e9",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_099",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期邊際成本"
+   ],
+   "type": "true_false",
+   "difficulty": 1,
+   "stem": "廠商每增加一單位產量所引起長期總成本的變動量，稱為長期平均成本。",
+   "options": [
+    {
+     "id": "t",
+     "text": "正確"
+    },
+    {
+     "id": "f",
+     "text": "錯誤"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "f"
+   },
+   "explanation": "稱為「長期邊際成本」。",
+   "hint": "區別每單位平均成本與新增產量的成本變動。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_099",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "是非",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "13edc41403a8aed1",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_101",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "最適生產規模",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "在LAC線的最低點時，會有下列何種情況？",
+   "options": [
+    {
+     "id": "a",
+     "text": "LMC大於LAC"
+    },
+    {
+     "id": "b",
+     "text": "此時生產效率最差"
+    },
+    {
+     "id": "c",
+     "text": "廠商達到最適生產規模"
+    },
+    {
+     "id": "d",
+     "text": "此時LAC = SAC > LMC = SMC"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "A：LMC = LAC。B：生產效率最佳。 D：LAC = SAC = LMC = SMC。",
+   "hint": "最低長期平均成本對應何種規模？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_101",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "4cd12222b461c913",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_102",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期總成本",
+    "包絡線"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "長期總成本（LTC）在生產要素價格不變時，下列敘述何者不正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "LTC會隨著產量增加而增加"
+    },
+    {
+     "id": "b",
+     "text": "當產量Q = 0，LTC = 0"
+    },
+    {
+     "id": "c",
+     "text": "LTC線由原點出發"
+    },
+    {
+     "id": "d",
+     "text": "LTC線不是STC線的包絡曲線"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "D：LTC線「是」STC線的包絡曲線。",
+   "hint": "長期可調整所有要素，思考與 STC 的關係。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_102",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "33def9801d2315ad",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_108",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "外部經濟",
+    "長期平均成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "受到國際油價持續大跌的影響，國內客運、航空的運輸成本大降，這是屬於",
+   "options": [
+    {
+     "id": "a",
+     "text": "規模報酬上升"
+    },
+    {
+     "id": "b",
+     "text": "規模報酬遞減"
+    },
+    {
+     "id": "c",
+     "text": "外部經濟"
+    },
+    {
+     "id": "d",
+     "text": "外部不經濟"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "國際油價下跌是外部投入價格變動，使運輸成本下降，依課程分類屬外部經濟。",
+   "explanationSource": "overlay",
+   "hint": "油價變動是否來自個別廠商擴張規模？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_108",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2
+   },
+   "contentHash": "c6deaeff6a8ac78e",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_111",
+   "revision": 2,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期無固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 1,
+   "stem": "成本理論中，長期而言",
+   "options": [
+    {
+     "id": "a",
+     "text": "廠商沒有變動成本"
+    },
+    {
+     "id": "b",
+     "text": "廠商沒有固定成本"
+    },
+    {
+     "id": "c",
+     "text": "廠商的總成本線呈現U字形"
+    },
+    {
+     "id": "d",
+     "text": "廠商的長期平均成本會高於短期平均成本"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "長期所有生產要素皆可調整，因此沒有固定成本，所有成本皆為變動成本。標準長期總成本曲線並非 U 字形；相同產量下，LAC 不大於 SAC。",
+   "explanationSource": "overlay-override",
+   "hint": "長期是否仍有無法調整的生產要素？",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_111",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 1,
+    "lv": 0,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "551ca91bc8b6ad82",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "c5_112",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "包絡線",
+    "長期邊際成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "下列有關長期成本的敘述，何者錯誤？",
+   "options": [
+    {
+     "id": "a",
+     "text": "LMC是SMC的包絡線"
+    },
+    {
+     "id": "b",
+     "text": "LTC是STC 的包絡線"
+    },
+    {
+     "id": "c",
+     "text": "LAC是SAC的包絡線"
+    },
+    {
+     "id": "d",
+     "text": "LAC為先遞減後遞增的U字形"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "LMC「不是」SMC的包絡線。",
+   "hint": "比較 LTC、LAC、LMC 與相應短期曲線。",
+   "status": "published",
+   "mode": "official",
+   "textFormat": "plain",
+   "origin": {
+    "bank": "題庫_經濟學上.json",
+    "id": "c5_112",
+    "ch": "c5",
+    "sec": "5-3",
+    "type": "選擇",
+    "d": 2,
+    "lv": 1,
+    "pts": 2,
+    "long": true
+   },
+   "contentHash": "a4bb29b67e81f8bf",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH05-QA-G001",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "邊際成本",
+    "成本曲線"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中 TC 與 TVC 的反曲點，對應下方哪條曲線的最低點？",
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "MC 為 TC 或 TVC 線上各點的切線斜率，總成本曲線的反曲點對應 MC 最低點。",
+   "hint": "觀察a與a′的垂直對應。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch05/cost-correspondence.svg",
+     "alt": "上方TC、TVC標示a、b、c；下方MC、AVC、AC標示a′、b′、c′。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "MC"
+    },
+    {
+     "id": "b",
+     "text": "AC"
+    },
+    {
+     "id": "c",
+     "text": "AVC"
+    },
+    {
+     "id": "d",
+     "text": "AFC"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "dc3e3ec62c2d1062",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH05-QA-G002",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "平均變動成本",
+    "邊際成本",
+    "成本曲線"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中 b′ 點所在的 MC 與 AVC 交點，代表何種情形？",
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "MC由下往上通過AVC最低點。",
+   "hint": "觀察AVC在交點前後的變化。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch05/unit-cost.svg",
+     "alt": "AVC與MC交於b′，AC與MC交於c′。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "AC達到最低"
+    },
+    {
+     "id": "b",
+     "text": "AVC達到最低"
+    },
+    {
+     "id": "c",
+     "text": "MC達到最低"
+    },
+    {
+     "id": "d",
+     "text": "TFC為零"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "16ce7ed4f57a863f",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH05-QA-G003",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "固定成本",
+    "平均固定成本"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "當產量增加時，圖中 TFC 與 AFC 的變化為何？",
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "TFC固定不變；AFC＝TFC÷Q，隨Q增加而下降。",
+   "hint": "同一筆固定成本由更多產量分攤。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch05/fixed-cost.svg",
+     "alt": "上方TFC為水平線，下方AFC隨產量增加下降。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "兩者都增加"
+    },
+    {
+     "id": "b",
+     "text": "兩者都不變"
+    },
+    {
+     "id": "c",
+     "text": "TFC不變，AFC下降"
+    },
+    {
+     "id": "d",
+     "text": "TFC下降，AFC不變"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "5fa67e3b3fb091a4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH05-QA-G004",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期平均成本",
+    "長期邊際成本"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "圖中甲、乙兩曲線，哪一條是長期邊際成本線 LMC？",
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "乙由下往上通過甲的最低點，所以乙是LMC，甲是LAC。",
+   "hint": "找出穿過另一曲線最低點的曲線。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch05/long-run-cost-quiz.svg",
+     "alt": "甲、乙皆為U形，乙較陡，乙由下往上通過甲的最低點。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "甲"
+    },
+    {
+     "id": "b",
+     "text": "乙"
+    },
+    {
+     "id": "c",
+     "text": "兩者都是"
+    },
+    {
+     "id": "d",
+     "text": "兩者都不是"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "aefed4fc516b8782",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "id": "CH05-QA-G005",
+   "revision": 1,
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "外部經濟",
+    "長期平均成本"
+   ],
+   "type": "graph",
+   "difficulty": 2,
+   "stem": "若其他條件不變，產業擴張使廠商享有外部經濟，原 LAC 將移到哪條曲線？",
+   "answer": {
+    "kind": "option",
+    "optionId": "a"
+   },
+   "explanation": "外部經濟使各產量的長期平均成本下降，LAC向下移至LAC1。",
+   "hint": "比較各曲線在同一產量的成本。",
+   "media": [
+    {
+     "kind": "svg",
+     "src": "assets/economics/ch05/external-economies.svg",
+     "alt": "LAC2位於LAC上方，LAC1位於LAC下方。"
+    }
+   ],
+   "status": "published",
+   "mode": "official",
+   "options": [
+    {
+     "id": "a",
+     "text": "LAC1"
+    },
+    {
+     "id": "b",
+     "text": "LAC2"
+    },
+    {
+     "id": "c",
+     "text": "仍為原LAC"
+    },
+    {
+     "id": "d",
+     "text": "沿原LAC向右移動"
+    }
+   ],
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "042318d4be291c11",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH05-RP-001",
+   "chapter": "CH05",
+   "section": "CH05-02",
+   "conceptTags": [
+    "邊際成本計算"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某廠商產量從 20 單位增至 24 單位，總成本由 200 元增至 260 元。這段產量變動的每單位邊際成本為多少元？",
+   "options": [
+    {
+     "id": "a",
+     "text": "60"
+    },
+    {
+     "id": "b",
+     "text": "10"
+    },
+    {
+     "id": "c",
+     "text": "15"
+    },
+    {
+     "id": "d",
+     "text": "20"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "c"
+   },
+   "explanation": "MC＝ΔTC÷ΔQ＝(260－200)÷(24－20)＝60÷4＝15 元。",
+   "hint": "總成本變化量除以產量變化量。",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "25331101345182a6",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 1,
+   "status": "published",
+   "mode": "official",
+   "id": "CH05-RP-002",
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期無固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "依長期成本理論，廠商可以調整所有生產要素，此時何者正確？",
+   "options": [
+    {
+     "id": "a",
+     "text": "所有成本皆為固定成本"
+    },
+    {
+     "id": "b",
+     "text": "所有成本皆為變動成本"
+    },
+    {
+     "id": "c",
+     "text": "所有成本皆為零"
+    },
+    {
+     "id": "d",
+     "text": "總成本不隨產量變動"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "b"
+   },
+   "explanation": "長期所有生產要素皆可調整，因此沒有固定成本，所有成本皆屬變動成本。",
+   "hint": "長期是否仍有固定不變的生產要素？",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "283bb561f5c8d3f4",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-28"
+  },
+  {
+   "revision": 2,
+   "status": "published",
+   "mode": "official",
+   "id": "CH05-RP-003",
+   "chapter": "CH05",
+   "section": "CH05-03",
+   "conceptTags": [
+    "長期無固定成本"
+   ],
+   "type": "single_choice",
+   "difficulty": 2,
+   "stem": "某工廠在長期可自由調整廠房、設備及勞動投入。依成本理論，其總固定成本為多少？",
+   "options": [
+    {
+     "id": "a",
+     "text": "等於總成本"
+    },
+    {
+     "id": "b",
+     "text": "等於總變動成本"
+    },
+    {
+     "id": "c",
+     "text": "大於總變動成本"
+    },
+    {
+     "id": "d",
+     "text": "0"
+    }
+   ],
+   "answer": {
+    "kind": "option",
+    "optionId": "d"
+   },
+   "explanation": "長期所有生產要素皆可調整，沒有固定成本，因此 TFC＝0。",
+   "hint": "短期會有固定成本",
+   "textFormat": "plain",
+   "origin": {
+    "source": "game-only",
+    "file": "game-only-questions.json"
+   },
+   "contentHash": "48a4669f6ee8284c",
+   "publishCategory": "practice",
+   "reviewedBy": "啾啾菇",
+   "reviewedAt": "2026-11-29"
+  }
+ ]
+}
