@@ -145,6 +145,15 @@ export async function createApp(): Promise<App> {
     window.addEventListener('pagehide', () => { void cloud!.push(); });
     // 開啟遊戲時同步一次：老師核准後，先前暫存的作答紀錄與暱稱／學習摘要立即上傳（摘要沒變不重寫，省額度）
     if (cloudStage === 'ready' && !pendingApproval && app.save.profile) setTimeout(() => { void app.syncNow('battle'); }, 1500);
+    // 先玩後審：老師一核准就自動切換成正式成員、上傳暫存作答與學習摘要，學生不必重新整理
+    if (pendingApproval) {
+      cloud.onApproved(() => {
+        app.pendingApproval = false;
+        void app.syncNow('battle');
+        window.dispatchEvent(new CustomEvent('econoria:approved'));
+      });
+      cloud.startPendingWatch();
+    }
   }
   // 遷移後立即寫回新版本，避免舊格式殘留（較新版本存檔為唯讀，不會被覆寫）
   if (loaded.migrated) app.persist();

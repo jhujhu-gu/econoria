@@ -1,6 +1,6 @@
 import './styles.css';
 import { createApp, type App } from './app.ts';
-import { h, img } from './ui/dom.ts';
+import { h, img, toast } from './ui/dom.ts';
 import { levelInfo } from './engine/game.ts';
 import { L } from './lexicon.ts';
 import { renderTitle, renderSelect, renderTutorial } from './ui/screens/intro.ts';
@@ -81,6 +81,8 @@ createApp().then((app) => {
   applyMotion(app);
   window.matchMedia?.('(prefers-reduced-motion: reduce)').addEventListener?.('change', () => applyMotion(app));
   window.addEventListener('hashchange', () => route(app));
+  // 老師核准後：提示學生，並重畫目前頁面（例如帳號頁的「老師稍後確認」提示會消失）
+  window.addEventListener('econoria:approved', () => { toast('老師已確認你加入班級！作答紀錄開始同步。'); if (!/^#\/(battle|explore)/.test(location.hash)) route(app); });
   window.addEventListener('econoria:render', () => route(app));
   (window as any).__econoria = app; // 測試與除錯用
   (window as any).__econoriaVersion = APP_VERSION;

@@ -136,15 +136,34 @@ export class CloudSession {
   private schedule(ms = this.cfg.syncDebounceMs) { if (this.timer) clearTimeout(this.timer); this.timer = setTimeout(() => { void this.push(); }, ms); }
 
   /** 立即上傳存檔（戰鬥結束、購買時呼叫）。回傳是否已確認寫入雲端。 */
-  /** 先玩後審：學生畫面開著時老師才核准，也要能偵測到並開始上傳（最多每 60 秒查一次，節省讀取額度） */
+  /** 先玩後審：學生畫面開著時老師才核准，也要能偵測到並開始上傳（一般同步時最多每 15 秒查一次） */
   private lastMembershipCheck = 0;
   async refreshPendingMembership(force = false) {
     const m = this.membership;
     if (!this.user || !m || m.status !== 'pending') return;
     const now = Date.now();
-    if (!force && now - this.lastMembershipCheck < 60_000) return;
+    if (!force && now - this.lastMembershipCheck < 15_000) return;
     this.lastMembershipCheck = now;
-    try { const fresh = await this.backend.getMembership(m.classId, this.user.uid); if (fresh) this.membership = fresh; } catch { /* 離線時下次再查 */ }
+    try {
+      const fresh = await this.backend.getMembership(m.classId, this.user.uid);
+      if (fresh) this.membership = fresh;
+      if (fresh?.status === 'active') { this.stopPendingWatch(); for (const l of this.approvedListeners) l(); }
+    } catch { /* 離線時下次再查 */ }
+  }
+  private approvedListeners: (() => void)[] = [];
+  /** 老師核准（待審核 → 已加入）時通知畫面更新 */
+  onApproved(cb: () => void) { this.approvedListeners.push(cb); }
+  private watchTimer: ReturnType<typeof setInterval> | null = null;
+  /** 待審核期間每 30 秒、或學生切回遊戲畫面時，確認老師是否已核准（不需要學生重新整理） */
+  startPendingWatch() {
+    if (this.watchTimer || this.membership?.status !== 'pending') return;
+    this.watchTimer = setInterval(() => { void this.refreshPendingMembership(true); }, 30_000);
+    if (typeof document !== 'undefined') document.addEventListener('visibilitychange', this.onVisible);
+  }
+  private onVisible = () => { if (document.visibilityState === 'visible') void this.refreshPendingMembership(); };
+  stopPendingWatch() {
+    if (this.watchTimer) { clearInterval(this.watchTimer); this.watchTimer = null; }
+    if (typeof document !== 'undefined') document.removeEventListener('visibilitychange', this.onVisible);
   }
 
   async push(): Promise<boolean> {
@@ -245,6 +264,7 @@ export class CloudSession {
       if (clear) for (const k of ['save', 'outbox', 'membership']) try { localStorage.removeItem(this.key(k)); } catch { /* ignore */ }
     }
     await this.backend.signOut();
+    this.stopPendingWatch();
     this.user = null; this.userDoc = null; this.membership = null; this.baseRev = 0; this.conflictRemote = null;
     this.setStatus('signed-out');
   }
