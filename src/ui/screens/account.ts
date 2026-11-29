@@ -9,6 +9,9 @@ import { loadSave, migrate, freshSave } from '../../store/save.ts';
 import { levelInfo } from '../../engine/game.ts';
 
 const reload = (hash = '#/account') => { location.hash = hash; location.reload(); };
+// 登入或送出加入申請後重新載入：若已可遊玩，直接帶到「選擇喵險家」或地圖，學生不必自己找入口（教師 2026-11-29 回饋）
+const AFTER_AUTH = 'econoria.afterAuth';
+const markAfterAuth = () => { try { sessionStorage.setItem(AFTER_AUTH, '1'); } catch { /* 無法使用時維持原流程 */ } };
 
 /** 學生資料使用說明（簡明版；完整版見 docs/STUDENT_DATA_NOTICE.md） */
 export function privacyNotice() {
@@ -28,7 +31,7 @@ function loginBox(app: App, msg: HTMLElement) {
   const go = async (mode: 'popup' | 'redirect') => {
     msg.textContent = '登入中…';
     const r = await app.cloud!.backend.signIn(mode);
-    if (r.ok) { reload('#/account'); return; }
+    if (r.ok) { markAfterAuth(); reload('#/account'); return; }
     if (r.redirecting) { msg.textContent = '正在前往 Google 登入頁…'; return; }
     msg.textContent = friendlyError(r.code);
   };
@@ -52,6 +55,12 @@ export function renderAccount(app: App, root: HTMLElement) {
   if (!c) { root.append(h('section', { class: 'page' }, h('h1', null, '帳號'), h('p', { class: 'paper note' }, '目前是訪客或教師測試模式，進度只存在這台裝置，不連雲端。'))); return; }
   const msg = h('p', { class: 'error', role: 'alert', 'data-testid': 'account-msg' });
   const stage = app.cloudStage;
+  let after = false; try { after = sessionStorage.getItem(AFTER_AUTH) === '1'; } catch { /* ignore */ }
+  if (after) { try { sessionStorage.removeItem(AFTER_AUTH); } catch { /* ignore */ } }
+  if (after && stage === 'ready' && c.status !== 'conflict') {
+    location.replace(!app.save.profile ? '#/select' : app.save.tutorialDone ? '#/world' : '#/tutorial');
+    return;
+  }
   const page = h('section', { class: 'page account' }, h('h1', null, icon('quest', 'ic md'), '冒險者帳號'));
   root.append(page);
 
@@ -119,7 +128,7 @@ function joinForm(app: App, msg: HTMLElement) {
     const n = Number(seat.value);
     if (!Number.isInteger(n) || n < 1 || n > 99) { msg.textContent = '座號請輸入 1～99。'; return; }
     if (!name.value.trim()) { msg.textContent = '請輸入姓名（老師用來確認身分，其他同學看不到）。'; return; }
-    try { await c.join({ classId: found.classId, code: found.code, seatNo: n, realName: name.value.trim(), nickname: '' }); reload(); }
+    try { await c.join({ classId: found.classId, code: found.code, seatNo: n, realName: name.value.trim(), nickname: '' }); markAfterAuth(); reload(); }
     catch (e: any) { msg.textContent = friendlyError(e?.code ?? 'unknown'); }
   };
   return h('div', { class: 'paper stack', 'data-testid': 'join-form' },
