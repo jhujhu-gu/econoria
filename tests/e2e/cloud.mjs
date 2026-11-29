@@ -326,6 +326,8 @@ try {
     await s1.goto(GAME + '#/account'); await s1.getByText('你已被移出這個班級').waitFor();
     await s1.screenshot({ path: 'test-results/390-92-removed.png', fullPage: true });
     await teacher.reload(); await teacher.getByTestId('tab-classes').click(); await teacher.getByTestId('class-detail').waitFor();
+    // 已移出的學生收在「已退回／已移出」摺疊區
+    await teacher.getByTestId('past-members').locator('summary').click();
     await teacher.locator('[data-testid=member-row]').filter({ has: teacher.locator('input[value="李小華"]') }).getByTestId('approve').click(); await teacher.waitForTimeout(400);
     await handoff(teacher, s1); await s1.reload(); await s1.waitForFunction(() => window.__econoria?.cloudStage === 'ready' || !!document.querySelector('[data-testid=go-select],[data-testid=sync-panel]'), null, { timeout: 8000 });
   });

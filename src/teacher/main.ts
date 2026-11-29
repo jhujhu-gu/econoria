@@ -67,7 +67,18 @@ async function boot() {
   root.replaceChildren(shell);
   const audit = (action: string, target: string, detail: Record<string, unknown> = {}) => cloud.backend.audit(S.uid, { action, classId: S.classId, target, detail }).catch(() => undefined);
 
-  async function loadClasses() { S.classes = (await cloud.backend.listMyClasses(S.uid)).sort((a, b) => Number(a.archived) - Number(b.archived) || a.name.localeCompare(b.name)); if (!S.classId || !S.classes.some((c) => c.id === S.classId)) S.classId = S.classes.find((c) => !c.archived)?.id ?? S.classes[0]?.id ?? null; }
+  // 班級排序（教師回饋 2026-11-29）：正式班在前 → 名稱以「【測試】」開頭的測試班 → 封存班；同類依學年、學期新到舊，再依班名。
+  // 選單預設停在「上次選的班級」（記在這台裝置）；沒有紀錄時停在第一個正式班。
+  const isTest = (c: { name: string }) => c.name.trim().startsWith('【測試】');
+  const LAST_KEY = () => `econoria.teacher.lastClass.${S.uid}`;
+  const rememberClass = (id: string | null) => { try { if (id) localStorage.setItem(LAST_KEY(), id); } catch { /* ignore */ } };
+  async function loadClasses() {
+    S.classes = (await cloud.backend.listMyClasses(S.uid)).sort((a, b) => Number(a.archived) - Number(b.archived) || Number(isTest(a)) - Number(isTest(b)) || b.schoolYear - a.schoolYear || b.semester - a.semester || a.name.localeCompare(b.name, 'zh-Hant'));
+    if (!S.classId || !S.classes.some((c) => c.id === S.classId)) {
+      let last: string | null = null; try { last = localStorage.getItem(LAST_KEY()); } catch { /* ignore */ }
+      S.classId = (last && S.classes.some((c) => c.id === last) ? last : null) ?? S.classes.find((c) => !c.archived && !isTest(c))?.id ?? S.classes.find((c) => !c.archived)?.id ?? S.classes[0]?.id ?? null;
+    }
+  }
   function resetClassData() { S.members = null; S.progress = null; S.attempts = []; S.attemptsNext = null; S.attemptsLoaded = false; S.reports = null; }
   const ensureMembers = async () => (S.members ??= await cloud.backend.listMemberships(S.classId!));
   const ensureProgress = async () => (S.progress ??= await cloud.backend.listProgress(S.classId!));
@@ -85,7 +96,7 @@ async function boot() {
     shell.replaceChildren(
       h('header', { class: 'topbar' }, h('b', null, '艾可諾亞 教師管理中心'),
         h('span', { class: 'chips' },
-          h('select', { class: 'field', 'aria-label': '班級', 'data-testid': 't-class', on: { change: (e: Event) => { S.classId = (e.target as HTMLSelectElement).value; resetClassData(); draw(); } } },
+          h('select', { class: 'field', 'aria-label': '班級', 'data-testid': 't-class', on: { change: (e: Event) => { S.classId = (e.target as HTMLSelectElement).value; rememberClass(S.classId); resetClassData(); draw(); } } },
             S.classes.length ? S.classes.map((c) => h('option', { value: c.id, selected: c.id === S.classId }, `${c.schoolYear}-${c.semester} ${c.name}${c.archived ? '（封存）' : ''}`)) : h('option', null, '尚未建立班級')),
           h('span', { class: 'muted small' }, user!.email ?? ''),
           h('button', { class: 'btn small ghost', on: { click: async () => { await cloud.backend.signOut(); location.reload(); } } }, '登出'))),
@@ -113,7 +124,7 @@ async function boot() {
       h('button', { class: 'btn primary', 'data-testid': 'create-class', on: { click: async () => {
         if (!name.value.trim()) { toast('請輸入班級名稱'); return; }
         const id = await cloud.backend.createClass(S.uid, { name: name.value.trim(), schoolYear: Number(yr.value), semester: Number(sem.value) });
-        await audit('class.create', id, { name: name.value.trim() }); S.classId = id; resetClassData(); await loadClasses(); draw();
+        await audit('class.create', id, { name: name.value.trim() }); S.classId = id; rememberClass(id); resetClassData(); await loadClasses(); draw();
       } } }, '建立'))));
     if (!cls) return;
     const nm = h('input', { class: 'field', value: cls.name, maxLength: 40 });
@@ -139,7 +150,8 @@ async function boot() {
     const nickOf = new Map(ps.map((p) => [p.uid, p.nickname]));
     const seatCount = new Map<number, number>(); for (const m of ms) if (['pending', 'active'].includes(m.status)) seatCount.set(m.seatNo, (seatCount.get(m.seatNo) ?? 0) + 1);
     const order = { pending: 0, active: 1, rejected: 2, removed: 3 } as const;
-    const rows = [...ms].sort((a, b) => order[a.status] - order[b.status] || a.seatNo - b.seatNo).map((m) => {
+    const sorted = [...ms].sort((a, b) => order[a.status] - order[b.status] || a.seatNo - b.seatNo);
+    const rowFor = (m: Membership) => {
       const seat = h('input', { class: 'field seat', type: 'number', min: 1, max: 99, value: m.seatNo, 'aria-label': '座號' });
       const real = h('input', { class: 'field', value: m.realName, maxLength: 20, 'aria-label': '姓名' });
       const act = async (status: Membership['status'], label: string) => {
@@ -156,9 +168,14 @@ async function boot() {
           m.status !== 'active' ? h('button', { class: 'btn small primary', 'data-testid': 'approve', on: { click: () => act('active', '核准') } }, '核准') : h('button', { class: 'btn small', on: { click: () => act('active', '更正') } }, '儲存更正'),
           m.status === 'pending' ? h('button', { class: 'btn small ghost', 'data-testid': 'reject', on: { click: () => act('rejected', '退回') } }, '退回') : null,
           m.status === 'active' ? h('button', { class: 'btn small ghost', 'data-testid': 'remove', on: { click: () => act('removed', '移出班級') } }, '移出') : null));
-    });
+    };
+    // 教師回饋（2026-11-29）：已退回／已移出的紀錄收進下方摺疊區，班級名單只看目前成員與待審核
+    const current = sorted.filter((m) => m.status === 'pending' || m.status === 'active');
+    const past = sorted.filter((m) => m.status === 'rejected' || m.status === 'removed');
+    const table = (list: Membership[]) => h('div', { class: 'table-scroll' }, h('table', { class: 'qtable members' }, h('thead', null, h('tr', null, ['座號', '姓名', '暱稱', '狀態', '申請時間', '操作'].map((t) => h('th', null, t)))), h('tbody', null, list.map(rowFor))));
     body.append(h('div', { class: 'paper' }, h('h2', null, `班級成員（${ms.filter((m) => m.status === 'active').length} 人；待審核 ${ms.filter((m) => m.status === 'pending').length}）`),
-      ms.length ? h('div', { class: 'table-scroll' }, h('table', { class: 'qtable members' }, h('thead', null, h('tr', null, ['座號', '姓名', '暱稱', '狀態', '申請時間', '操作'].map((t) => h('th', null, t)))), h('tbody', null, rows))) : h('p', { class: 'muted' }, '尚無學生申請。'),
+      current.length ? table(current) : h('p', { class: 'muted' }, '尚無學生申請。'),
+      past.length ? h('details', { class: 'past-members', 'data-testid': 'past-members' }, h('summary', null, `已退回／已移出（${past.length}）— 需要時可重新核准`), table(past)) : null,
       h('p', { class: 'small muted' }, '更正座號姓名、移出班級都不會刪除學生的遊戲進度與作答紀錄。')));
   }
 
