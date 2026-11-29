@@ -136,12 +136,24 @@ export class CloudSession {
   private schedule(ms = this.cfg.syncDebounceMs) { if (this.timer) clearTimeout(this.timer); this.timer = setTimeout(() => { void this.push(); }, ms); }
 
   /** 立即上傳存檔（戰鬥結束、購買時呼叫）。回傳是否已確認寫入雲端。 */
+  /** 先玩後審：學生畫面開著時老師才核准，也要能偵測到並開始上傳（最多每 60 秒查一次，節省讀取額度） */
+  private lastMembershipCheck = 0;
+  async refreshPendingMembership(force = false) {
+    const m = this.membership;
+    if (!this.user || !m || m.status !== 'pending') return;
+    const now = Date.now();
+    if (!force && now - this.lastMembershipCheck < 60_000) return;
+    this.lastMembershipCheck = now;
+    try { const fresh = await this.backend.getMembership(m.classId, this.user.uid); if (fresh) this.membership = fresh; } catch { /* 離線時下次再查 */ }
+  }
+
   async push(): Promise<boolean> {
     if (!this.user || this.status === 'conflict') return false;
     if (this.pushing) return this.pushing;
     this.pushing = (async () => {
       if (this.timer) { clearTimeout(this.timer); this.timer = null; }
       const c = this.readCache();
+      await this.refreshPendingMembership();
       const netFail = await this.flushAttempts();
       if (!c?.dirty || !c.data) { this.setStatus(netFail ? 'offline' : this.outbox().length ? 'pending-local' : 'synced'); return !c?.dirty && !netFail; }
       this.setStatus('syncing');

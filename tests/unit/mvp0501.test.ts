@@ -111,3 +111,18 @@ test('等待核准期間可先玩：作答紀錄留在本機，不送出也不�
   assert.equal(sent, 1);
   assert.equal((s as any).outbox().length, 0);
 });
+
+test('先玩後審：遊戲開著時老師才核准，下一次同步會重新確認身分並上傳暫存作答', async () => {
+  mem.clear();
+  let sent = 0; let status = 'pending';
+  const backend: any = { currentUser: () => ({ uid: 'u8' }), getMembership: async () => ({ classId: 'c1', uid: 'u8', status }), writeAttempts: async (o: any[]) => { sent += o.length; return { written: o.map((x) => x.id), failed: [] }; } };
+  const s = new CloudSession(backend, { ...cfg, allowPlayWhilePending: true }, 't', 'S01');
+  (s as any).user = { uid: 'u8' };
+  (s as any).membership = { classId: 'c1', status: 'pending' };
+  s.recordAttempt({ poolKind: 'official', attemptId: 'b1', seasonId: 'S01', chapter: 'CH04', nodeId: 'CH04-01', conceptTags: [], questionId: 'q', revision: 1, contentHash: 'h', answer: 'a', displayOrder: ['a'], correct: true, firstAttempt: true, context: 'normal', encounterId: 'e', timeMs: 1, heartsBefore: 3, heartsAfter: 3, clientTime: 'x' } as any);
+  await s.refreshPendingMembership(true); await s.flushAttempts();
+  assert.equal(sent, 0, '尚未核准不送出');
+  status = 'active';
+  await s.refreshPendingMembership(true); await s.flushAttempts();
+  assert.equal(sent, 1, '核准後送出');
+});
