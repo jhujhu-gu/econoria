@@ -1,7 +1,8 @@
 /** 顯示名稱集中管理：資料來源 public/data/lexicon.json（WORLD_LORE_AND_NAMING.md V1.0）。
  *  程式中不得另外寫死角色、區域、NPC、道具或系統用語名稱。 */
 export interface NamedThing { zh: string; en?: string; confirmed?: boolean }
-export interface CharacterName { zh: string; en: string; title: string; fur: string; personality: string; line: string }
+/** trait／blurb：角色專屬特質（世界觀背景設定，不代表任何遊戲能力；完整設定見 docs/ECONORIA_CHARACTER_LORE.md） */
+export interface CharacterName { zh: string; en: string; title: string; fur: string; personality: string; line: string; trait?: { zh: string; en: string }; blurb?: string }
 export interface Lexicon {
   schemaVersion: 1;
   game: { zh: string; en: string; season: string; tagline: string };

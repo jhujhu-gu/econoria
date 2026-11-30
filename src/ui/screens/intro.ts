@@ -37,17 +37,19 @@ export function renderSelect(app: App, root: HTMLElement) {
   const showDetail = () => {
     if (!chosen) { detail.replaceChildren(h('p', { class: 'muted' }, `選一位${L.terms.player}，看看他的介紹。`)); return; }
     const c = characterName(chosen);
-    detail.replaceChildren(
+    detail.replaceChildren(...[
       h('p', { class: 'char-name' }, h('b', null, c.zh), ` ${c.en}｜${c.title}`),
+      c.trait ? h('p', { class: 'char-trait-line' }, h('span', { class: 'trait-tag' }, c.trait.zh), c.blurb ? ' ' + c.blurb : '') : null,
       h('p', { class: 'small muted' }, `${c.fur}・${c.personality}`),
-      h('p', { class: 'char-line' }, `「${c.line}」`));
+      h('p', { class: 'char-line' }, `「${c.line}」`)].filter((x): x is HTMLParagraphElement => !!x));
   };
   const cards = L.characterOrder.map((id) => {
     const c = characterName(id);
     const b = h('button', { class: 'char-card', 'aria-pressed': String(id === chosen), 'data-testid': 'char-' + id, 'aria-label': `${c.zh} ${c.en}，${c.title}`,
       on: { click: () => { chosen = id; cards.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.id === chosen))); showDetail(); } } },
       img(`assets/characters/${id}/portrait.webp`, `${c.zh}（${c.fur}）`, 'char-portrait', { loading: 'lazy' }),
-      h('strong', null, c.zh, h('span', { class: 'en' }, ' ' + c.en)), h('small', null, c.title));
+      h('strong', null, c.zh, h('span', { class: 'en' }, ' ' + c.en)), h('small', null, c.title),
+      c.trait ? h('span', { class: 'char-trait', 'data-testid': 'trait-' + id }, c.trait.zh) : null);
     b.dataset.id = id;
     return b;
   });
@@ -64,7 +66,8 @@ export function renderSelect(app: App, root: HTMLElement) {
   };
   root.append(h('section', { class: 'page' },
     h('h1', null, `選擇你的${L.terms.player}`),
-    h('p', { class: 'muted' }, '職稱只是角色設定，不影響能力、難度或獎勵。'),
+    h('p', { class: 'muted' }, '每一位冒險者，都擁有屬於自己的天賦。'),
+    h('p', { class: 'small muted', 'data-testid': 'trait-note' }, '職稱與角色特質僅為背景設定，所有角色的初始能力相同，也不影響難度或獎勵。'),
     h('div', { class: 'char-grid', role: 'group', 'aria-label': '角色' }, cards),
     detail,
     h('label', { for: 'nick', class: 'field-label' }, '你的暱稱（請勿使用真實姓名）'),
