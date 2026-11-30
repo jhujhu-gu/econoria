@@ -524,7 +524,9 @@ try {
     await page.getByTestId('start').click();
     await page.getByTestId('char-orange-tabby').click();
     const detail = await page.locator('.char-detail').textContent();
-    assert(detail.includes('莫卡') && detail.includes('Moka') && detail.includes('逐光探險家'), '角色介紹');
+    assert(detail.includes('逐風之心') && detail.includes('聆聽微風捎來的訊息') && !detail.includes('逐光探險家'), '角色介紹（只放特質簡介與台詞，不重複卡片資訊）');
+    const moka = await page.getByTestId('char-orange-tabby').textContent();
+    assert(moka.includes('莫卡') && moka.includes('Moka') && moka.includes('逐光探險家') && moka.includes('逐風之心'), '角色卡（名字、職稱、特質）');
     const cards = await page.locator('.char-card').allTextContents();
     for (const n of ['莫卡', '琥珀', '諾克斯', '米露', '洛恩']) assert(cards.some((c) => c.includes(n)), n);
     await noOverflow(page, '選角 320');

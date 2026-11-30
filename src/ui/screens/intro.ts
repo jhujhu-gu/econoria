@@ -37,10 +37,9 @@ export function renderSelect(app: App, root: HTMLElement) {
   const showDetail = () => {
     if (!chosen) { detail.replaceChildren(h('p', { class: 'muted' }, `選一位${L.terms.player}，看看他的介紹。`)); return; }
     const c = characterName(chosen);
+    // 卡片已顯示名字、職稱、特質；介紹區只放故事（特質簡介＋台詞），避免重複。毛色與性格保留在設定資料，供未來角色圖鑑使用
     detail.replaceChildren(...[
-      h('p', { class: 'char-name' }, h('b', null, c.zh), ` ${c.en}｜${c.title}`),
       c.trait ? h('p', { class: 'char-trait-line' }, h('span', { class: 'trait-tag' }, c.trait.zh), c.blurb ? ' ' + c.blurb : '') : null,
-      h('p', { class: 'small muted' }, `${c.fur}・${c.personality}`),
       h('p', { class: 'char-line' }, `「${c.line}」`)].filter((x): x is HTMLParagraphElement => !!x));
   };
   const cards = L.characterOrder.map((id) => {
