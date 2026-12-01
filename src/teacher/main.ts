@@ -13,7 +13,7 @@ import type { AttemptRecord, ClassDoc, CloudConfig, Membership, ProgressDoc, Rep
 import { REPORT_CATEGORIES, REPORT_STATUS, friendlyError, reportCode } from '../cloud/types.ts';
 import { chooseCloudMode, setupCloud } from '../cloud/index.ts';
 import type { CloudSession } from '../cloud/session.ts';
-import { classOverview, groupAttempts, itemStats, newJoinCode, pct, toCSV, weakTags } from './analytics.ts';
+import { classOverview, lastActiveOf, groupAttempts, itemStats, newJoinCode, pct, toCSV, weakTags } from './analytics.ts';
 
 const getJSON = async <T>(p: string): Promise<T | null> => { try { const r = await fetch('./' + p, { cache: 'no-cache' }); return r.ok ? ((await r.json()) as T) : null; } catch { return null; } };
 const fmt = (t?: string | null) => (t ? new Date(t).toLocaleString('zh-TW', { hour12: false }) : '—');
@@ -197,7 +197,7 @@ async function boot() {
       h('tbody', null, active.map((m) => {
         const p = ps.find((x) => x.uid === m.uid)?.summary;
         return h('tr', { 'data-testid': 'ov-row' }, h('td', null, m.seatNo), h('td', null, m.realName), h('td', null, ps.find((x) => x.uid === m.uid)?.nickname ?? '—'),
-          ...(p ? [h('td', null, p.level), h('td', null, p.attempts), h('td', null, pct(p.correct, p.attempts)), h('td', null, pct(p.firstCorrect, p.firstAttempted)), h('td', null, `${p.trialsCompleted.length}/${SEASON.nodes.length}`), h('td', null, `${p.shards.length}/5`), h('td', null, p.repairsPending), h('td', null, p.finalPassed ? '通過' : p.finalAttempts ? '未通過' : '—'), h('td', null, fmt(p.lastActiveAt))]
+          ...(p ? [h('td', null, p.level), h('td', null, p.attempts), h('td', null, pct(p.correct, p.attempts)), h('td', null, pct(p.firstCorrect, p.firstAttempted)), h('td', null, `${p.trialsCompleted.length}/${SEASON.nodes.length}`), h('td', null, `${p.shards.length}/5`), h('td', null, p.repairsPending), h('td', null, p.finalPassed ? '通過' : p.finalAttempts ? '未通過' : '—'), h('td', null, fmt(lastActiveOf(ps.find((x) => x.uid === m.uid))))]
             : [h('td', { colspan: 9, class: 'muted' }, '尚無學習紀錄')]));
       }))))));
   }
@@ -324,7 +324,7 @@ async function boot() {
           const rows: (string | number | boolean | null)[][] = [['座號', '姓名', '暱稱', '狀態', '等級', '作答次數', '正確次數', '正確率', '不同題目數', '首次作答題數', '首次答對', '知識試煉完整修復', '記憶碎片', '待修復', '已修復', '最終試煉次數', '最終試煉通過', '第一季通關', '最後學習時間']];
           for (const m of [...ms].filter((x) => x.status !== 'rejected').sort((a, b) => a.seatNo - b.seatNo)) {
             const s = ps.find((p) => p.uid === m.uid)?.summary;
-            rows.push([m.seatNo, m.realName, ps.find((p) => p.uid === m.uid)?.nickname ?? '', { pending: '待審核', active: '已加入', rejected: '已退回', removed: '已移除' }[m.status], s?.level ?? '', s?.attempts ?? '', s?.correct ?? '', s ? pct(s.correct, s.attempts) : '尚無學習紀錄', s?.distinctQuestions ?? '', s?.firstAttempted ?? '', s?.firstCorrect ?? '', s ? s.trialsCompleted.length : '', s ? s.shards.join(' ') : '', s?.repairsPending ?? '', s?.repairsDone ?? '', s?.finalAttempts ?? '', s?.finalPassed === undefined ? '' : s.finalPassed ? '是' : '否', s?.seasonClear === undefined ? '' : s.seasonClear ? '是' : '否', s?.lastActiveAt ?? '']);
+            rows.push([m.seatNo, m.realName, ps.find((p) => p.uid === m.uid)?.nickname ?? '', { pending: '待審核', active: '已加入', rejected: '已退回', removed: '已移除' }[m.status], s?.level ?? '', s?.attempts ?? '', s?.correct ?? '', s ? pct(s.correct, s.attempts) : '尚無學習紀錄', s?.distinctQuestions ?? '', s?.firstAttempted ?? '', s?.firstCorrect ?? '', s ? s.trialsCompleted.length : '', s ? s.shards.join(' ') : '', s?.repairsPending ?? '', s?.repairsDone ?? '', s?.finalAttempts ?? '', s?.finalPassed === undefined ? '' : s.finalPassed ? '是' : '否', s?.seasonClear === undefined ? '' : s.seasonClear ? '是' : '否', lastActiveOf(ps.find((p) => p.uid === m.uid)) ?? '']);
           }
           download(`ECONORIA_${cls.schoolYear}-${cls.semester}_${cls.name}_學習總覽_${new Date().toISOString().slice(0, 10)}.csv`, toCSV(rows));
           await audit('export.overview', cls.id, { rows: rows.length - 1 });

@@ -4,6 +4,14 @@ import type { AttemptRecord, Membership, ProgressDoc, ReportDoc } from '../cloud
 export const pct = (n: number, d: number): string => (d > 0 ? `${Math.round((n / d) * 1000) / 10}%` : '尚無學習紀錄');
 export const rate = (n: number, d: number): number | null => (d > 0 ? n / d : null);
 
+/** 最後學習時間：學習摘要記錄的最近作答時間，與摘要上傳時間（伺服器時間）取較晚者。
+ *  2026-12-01 以前的版本把「存檔建立時間」當成最後學習時間；摘要只在學習後上傳，所以上傳時間可以補正舊資料。 */
+export const lastActiveOf = (p: ProgressDoc | undefined | null): string | null => {
+  if (!p) return null;
+  const xs = [p.summary?.lastActiveAt, p.updatedAt].filter((x): x is string => typeof x === 'string' && !!x);
+  return xs.length ? xs.reduce((a, b) => (new Date(a).getTime() >= new Date(b).getTime() ? a : b)) : null;
+};
+
 export interface ClassOverview {
   members: number; participants: number; attempts: number; correct: number; firstAttempted: number; firstCorrect: number;
   trialsCompletedAvg: number | null; guardiansDone: Record<string, number>; repairsPending: number; repairsDone: number;
@@ -22,7 +30,7 @@ export function classOverview(members: Membership[], progress: ProgressDoc[], re
     guardiansDone: Object.fromEntries(regions.map((c) => [c, ps.filter((p) => p.summary.guardians.includes(c)).length])),
     repairsPending: sum((p) => p.summary.repairsPending), repairsDone: sum((p) => p.summary.repairsDone),
     finalParticipants: ps.filter((p) => p.summary.finalAttempts > 0).length, finalPassed: ps.filter((p) => p.summary.finalPassed).length,
-    lastActiveAt: ps.map((p) => p.summary.lastActiveAt).filter(Boolean).sort().pop() ?? null,
+    lastActiveAt: ps.map(lastActiveOf).filter((x): x is string => !!x).sort((a, b) => new Date(a).getTime() - new Date(b).getTime()).pop() ?? null,
   };
 }
 

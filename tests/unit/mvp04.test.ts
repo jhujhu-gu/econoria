@@ -188,3 +188,12 @@ test('學習摘要：最後學習時間＝最近一次作答時間', async () =>
   assert.equal(s.lastActiveAt, save.questionStats[qid].lastAnsweredAt);
   assert.ok(s.lastActiveAt! > '2026-01-01T00:00:00.000Z');
 });
+
+test('教師中心：最後學習時間取摘要時間與上傳時間的較晚者（補正舊版資料）', async () => {
+  const { lastActiveOf, classOverview } = await import('../../src/teacher/analytics.ts');
+  const p: any = { uid: 'u1', classId: 'c', nickname: 'n', seasonId: 's', appVersion: '', summary: { attempts: 1, correct: 1, firstAttempted: 1, firstCorrect: 1, trialsCompleted: [], guardians: [], repairsPending: 0, repairsDone: 0, finalAttempts: 0, finalPassed: false, lastActiveAt: '2026-11-29T05:17:18.000Z' }, updatedAt: '2026-12-01T02:40:00.000Z' };
+  assert.equal(lastActiveOf(p), '2026-12-01T02:40:00.000Z');
+  assert.equal(lastActiveOf({ ...p, updatedAt: null }), '2026-11-29T05:17:18.000Z');
+  const o = classOverview([{ uid: 'u1', status: 'active' } as any], [p], []);
+  assert.equal(o.lastActiveAt, '2026-12-01T02:40:00.000Z');
+});
