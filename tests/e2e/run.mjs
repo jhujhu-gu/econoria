@@ -190,7 +190,7 @@ try {
   });
 
   // 4. 數值輸入驗證、雙擊防重複
-  await t('2026-12-01 作答操作：選擇題點兩次送出（快速連點不算）、結果在選項正下方、戰鬥區捲動時固定並縮小', async () => {
+  await t('2026-12-01 作答操作：選擇題點兩次送出（快速連點不算）、結果在選項正下方、上方固定區不縮放、題目可放大', async () => {
     const page = await newPage({ width: 390, height: 640 });
     await onboard(page);
     await page.goto(BASE + '#/explore/CH04-01');
@@ -216,17 +216,23 @@ try {
     assert((await page.evaluate(() => window.__econoria.save.attempts.length)) - n0 === 1, '只記一次作答');
     const order = await page.evaluate(() => { const fb = document.querySelector('[data-testid=feedback]'); return fb.previousElementSibling?.classList.contains('options') && !document.querySelector('.qcard details.hint'); });
     assert(order, '結果緊接在選項下方，提示區收起');
-    // 捲動：戰鬥區固定並縮小，捲回頂端恢復
-    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(500);
-    const full = await page.locator('.battle-hud .stage').evaluate((e) => e.offsetHeight);
-    await page.evaluate(() => window.scrollTo(0, 200)); await page.waitForTimeout(500);
-    const hud = await page.getByTestId('battle-hud').evaluate((e) => ({ c: e.classList.contains('compact'), top: Math.round(e.getBoundingClientRect().top), h: e.querySelector('.stage').offsetHeight }));
-    assert(hud.c && hud.top === 0 && hud.h < full, '捲動後戰鬥區固定在頂端並縮小：' + JSON.stringify(hud) + ' full=' + full);
-    assert(await page.getByTestId('kibble').isVisible(), '縮小時仍可看到貓乾乾');
-    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(500);
-    assert(!(await page.getByTestId('battle-hud').evaluate((e) => e.classList.contains('compact'))), '捲回頂端恢復原尺寸');
+    // 捲動：上方列＋戰鬥畫面＋愛心整塊固定、大小不變
+    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(300);
+    const full = await page.locator('.battle-head .stage').evaluate((e) => e.offsetHeight);
+    await page.evaluate(() => window.scrollTo(0, 200)); await page.waitForTimeout(300);
+    const hd = await page.getByTestId('battle-head').evaluate((e) => ({ top: Math.round(e.getBoundingClientRect().top), h: e.querySelector('.stage').offsetHeight, exit: !!e.querySelector('[data-testid=exit]') }));
+    assert(hd.top === 0 && hd.h === full && hd.exit, '捲動後固定區在頂端、大小不變、含離開鈕：' + JSON.stringify(hd) + ' full=' + full);
+    assert(await page.getByTestId('kibble').isVisible() && await page.getByTestId('exit').isVisible(), '捲動時仍看得到貓乾乾與離開');
+    // 題目放大：滿版、細條有縮小鈕與愛心；換題維持放大；縮小回到一般畫面
+    await page.getByTestId('q-zoom').click();
+    const z = await page.getByTestId('qwrap').evaluate((e) => { const r = e.getBoundingClientRect(); return { fixed: getComputedStyle(e).position, w: Math.round(r.width), h: Math.round(r.height), vw: innerWidth, vh: innerHeight }; });
+    assert(z.fixed === 'fixed' && z.w === z.vw && z.h === z.vh, '題目區放大為滿版：' + JSON.stringify(z));
+    assert(await page.getByTestId('q-shrink').isVisible() && await page.locator('.zoom-hearts .hearts').count(), '細條有縮小鈕與愛心');
     await page.getByTestId('next').click(); await page.waitForTimeout(600);
-    assert((await page.evaluate(() => window.scrollY)) === 0, '換題回到最上方');
+    assert(await page.getByTestId('qwrap').evaluate((e) => e.classList.contains('is-zoomed')), '換題後維持放大');
+    await page.getByTestId('q-shrink').click();
+    assert(!(await page.getByTestId('qwrap').evaluate((e) => e.classList.contains('is-zoomed'))), '縮小回到一般畫面');
+    assert((await page.evaluate(() => window.scrollY)) === 0, '縮小後回到最上方');
     await page.context().close();
   });
 
@@ -484,11 +490,11 @@ try {
     await page.waitForURL(/#\/battle\//);
     const hearts = async () => Number(await page.getByTestId('hearts').getAttribute('data-hearts'));
     assert(await hearts() === 3, '開場 3 顆');
-    assert(await page.locator('.heart.full').count() === 3 && await page.locator('.heart.empty').count() === 0, '3 顆實心');
+    assert(await page.locator('[data-testid=battle-head] .heart.full').count() === 3 && await page.locator('[data-testid=battle-head] .heart.empty').count() === 0, '3 顆實心');
     assert(await page.getByTestId('kibble').isDisabled(), '愛心已滿時不可用');
     assert(/愛心已滿/.test(await page.locator('.kib-reason').textContent()), '顯示原因');
     await answer(page, false);
-    assert(await hearts() === 2 && await page.locator('.heart.empty').count() === 1, '扣 1 顆，空心 1');
+    assert(await hearts() === 2 && await page.locator('[data-testid=battle-head] .heart.empty').count() === 1, '扣 1 顆，空心 1');
     assert((await page.getByTestId('hearts').getAttribute('aria-label')) === '愛心 2 / 3', '無障礙文字');
     await page.screenshot({ path: 'test-results/390-23-hearts-damage.png', fullPage: true });
     await page.getByTestId('kibble').click();

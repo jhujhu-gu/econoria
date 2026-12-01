@@ -360,33 +360,34 @@ fieldset { border: 1px solid var(--line); border-radius: 10px; margin: 8px 0; }
 .teacher-reply { background: #f0f7f2; border-left: 3px solid var(--ok); padding: .4rem .6rem; border-radius: 6px; }
 .privacy ul { padding-left: 1.2rem; }
 
-/* 2026-12-01：戰鬥區固定在上方，捲動時縮小；點兩次送出；結果放在選項下方 */
+/* 2026-12-01：上方列＋戰鬥畫面＋愛心整塊固定、大小不變；題目區可放大成滿版；點兩次送出；結果放在選項下方 */
 .battle { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
-.battle-hud { position: sticky; top: 0; z-index: 4; background: var(--paper); box-shadow: 0 6px 10px -8px rgba(60, 40, 20, .35); }
-.battle-hud .stage { transition: max-height .25s ease; }
-.battle-hud.compact .stage { aspect-ratio: auto; height: var(--stage-compact, 110px); max-height: var(--stage-compact, 110px); }
-.battle-hud.compact .actor { width: auto; max-width: none; height: 92%; bottom: 3%; }
-.battle-hud.compact .actor .sprite { width: auto; height: 100%; }
-.battle-hud.compact .actor.enemy.final.front-attack { transform: translateX(-50%); }
+.battle-head { position: sticky; top: 0; z-index: 4; background: var(--paper); box-shadow: 0 6px 10px -8px rgba(60, 40, 20, .35); }
+/* 戰鬥畫面高度：手機維持 16:9；寬螢幕最多約螢幕三分之一，整場不變 */
+.battle-head .stage { aspect-ratio: auto; height: min(56.25vw, 540px, 34vh); max-height: none; }
 .battle-tools { padding-bottom: 6px; }
-.battle-hud.compact .battle-tools { flex-wrap: nowrap; padding-top: 4px; padding-bottom: 4px; }
-.battle-hud.compact .kib-reason { display: none; }
-.battle-hud.compact .hearts-label { display: none; }
-.fog-mini { display: none; }
-.battle-hud.compact .fog-mini { display: flex; }
-.fog-mini { gap: 3px; }
+/* 手機橫放等很矮的螢幕：固定區會擠掉題目，改成整頁一起滑 */
+@media (max-height: 560px) { .battle-head { position: static; box-shadow: none; } .battle-head .stage { height: min(56.25vw, 540px); } }
+.qhead .q-zoom { margin-left: auto; min-height: 36px; padding: 2px 12px; }
+.zoom-bar { display: none; }
+.qwrap.is-zoomed { position: fixed; inset: 0; z-index: 30; overflow-y: auto; overscroll-behavior: contain; background: var(--paper);
+  padding: env(safe-area-inset-top) 0 calc(96px + env(safe-area-inset-bottom)); }
+.qwrap.is-zoomed .zoom-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; position: sticky; top: 0; z-index: 2; padding: 6px 12px;
+  background: rgba(246, 240, 227, .96); border-bottom: 1px solid var(--line); }
+.qwrap.is-zoomed .qcard { margin-top: 10px; }
+.qwrap.is-zoomed .qhead .q-zoom { display: none; }
+.zoom-hearts .hearts { gap: 2px; }
+.fog-mini { display: flex; gap: 3px; margin-left: auto; }
 .fog-dot { width: 20px; height: 16px; border-radius: 5px; background: linear-gradient(135deg, #b6a6cf, #8f7fb0); border: 1px solid #6d5a96; color: #fff; font-size: .7rem; font-weight: 800; display: inline-grid; place-items: center; line-height: 1; }
 .fog-dot.clear { background: #e3efe5; border-color: var(--ok); color: var(--ok); }
 .fog-dot.miss { background: #b6a6cf; color: #fff; }
-.reduce-motion .battle-hud .stage { transition: none; }
 .tap-tip { margin: 4px 0 2px; }
 .option { position: relative; }
 .opt-confirm { display: none; position: absolute; top: -11px; right: 10px; padding: 1px 10px; border-radius: 999px; background: var(--clay); color: #fff; font-size: .74rem; font-weight: 700; line-height: 1.6; pointer-events: none; }
 .option[aria-checked="true"]:not(:disabled) .opt-confirm { display: block; }
 .qcard .error:empty { display: none; }
 .feedback [data-testid=next] { scroll-margin-bottom: calc(24px + env(safe-area-inset-bottom)); }
-/* 被捲動到可見範圍的元素（例如鍵盤焦點）不要躲在固定的戰鬥區後面 */
-html:has(.battle-hud) { scroll-padding-top: 200px; }
-.battle .qcard :is(.option, input, button) { scroll-margin-top: 200px; }
-/* 關閉捲動錨定：否則戰鬥區縮小時瀏覽器會自動回捲，造成縮小／恢復來回切換 */
-html:has(.battle-hud), html:has(.battle-hud) body { overflow-anchor: none; }
+/* 被捲動到可見範圍的元素（例如鍵盤焦點）不要躲在固定區後面 */
+html:has(.battle-head) { scroll-padding-top: calc(var(--battle-head, 0px) + 8px); }
+.battle .qcard :is(.option, input, button) { scroll-margin-top: calc(var(--battle-head, 0px) + 8px); }
+.qwrap.is-zoomed .qcard :is(.option, input, button) { scroll-margin-top: 64px; }

@@ -124,7 +124,7 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
   const kibbleReason = h('span', { class: 'kib-reason muted small', id: 'kib-reason', 'aria-live': 'polite' });
   const kibbleBtn = h('button', { class: 'btn small kibble', 'data-testid': 'kibble', 'aria-describedby': 'kib-reason', on: { click: () => {
     const r = app.engine.useKibble(enc.id);
-    if (!r.ok) { kibbleReason.textContent = r.reason; if (hud.classList.contains('compact')) toast(r.reason); return; }
+    if (!r.ok) { kibbleReason.textContent = r.reason; return; }
     toast(`${itemName('cat-kibble')} −1｜${L.events.heal}`);
     floatText(playerBox, '+♥', 'heal');
     drawHearts();
@@ -132,6 +132,7 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
   const drawHearts = () => {
     const { hearts, max } = app.engine.heartsOf(enc);
     heartsBox.replaceChildren(h('span', { class: 'hearts-label' }, L.terms.heart), heartsView(hearts, max));
+    const zh = heartsView(hearts, max) as HTMLElement; zh.removeAttribute('data-testid'); zoomHearts.replaceChildren(zh);
     const st = app.engine.kibbleStatus(enc.id);
     kibbleCount.textContent = `×${st.left}`;
     kibbleBtn.disabled = !st.usable;
@@ -144,6 +145,22 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     box.appendChild(f); setTimeout(() => f.remove(), 900);
   };
   const card = h('div', { class: 'qcard paper' });
+  // 題目放大（滿版）：細條顯示縮小按鈕、愛心與迷霧；整場戰鬥維持學生選的狀態
+  let zoomed = false;
+  const zoomHearts = h('span', { class: 'zoom-hearts' });
+  const zoomBar = h('div', { class: 'zoom-bar', 'data-testid': 'zoom-bar' },
+    h('button', { class: 'btn small', 'data-testid': 'q-shrink', on: { click: () => setZoom(false) } }, '⛶ 縮小'),
+    zoomHearts, fogMini);
+  const qwrap = h('div', { class: 'qwrap', 'data-testid': 'qwrap' }, zoomBar, card);
+  const setZoom = (on: boolean) => {
+    zoomed = on;
+    qwrap.classList.toggle('is-zoomed', on);
+    qwrap.setAttribute('role', on ? 'dialog' : '');
+    if (on) { qwrap.setAttribute('aria-label', '題目（放大）'); qwrap.scrollTop = 0; (zoomBar.querySelector('button') as HTMLElement).focus({ preventScroll: true }); }
+    else { qwrap.removeAttribute('aria-label'); qwrap.removeAttribute('role'); window.scrollTo({ top: 0 }); }
+    const zb = card.querySelector('[data-testid=q-zoom]');
+    if (zb) zb.textContent = on ? '⛶ 縮小' : '⛶ 放大';
+  };
   let timer: number | undefined;
   let drawn = false;
 
@@ -241,7 +258,8 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     document.addEventListener('keydown', keyHandler);
     cleanupKey = () => document.removeEventListener('keydown', keyHandler);
     card.replaceChildren(h('div', { class: 'qbody' },
-      h('div', { class: 'qhead' }, h('span', null, icon('question', 'ic sm'), `第 ${idx + 1} / ${enc.questionIds.length} 題`), h('span', { class: 'badge' }, TYPE_LABEL[q.type]), poolBadge(enc.poolKind)),
+      h('div', { class: 'qhead' }, h('span', null, icon('question', 'ic sm'), `第 ${idx + 1} / ${enc.questionIds.length} 題`), h('span', { class: 'badge' }, TYPE_LABEL[q.type]), poolBadge(enc.poolKind),
+        h('button', { class: 'btn small ghost q-zoom', 'data-testid': 'q-zoom', 'aria-pressed': String(zoomed), on: { click: () => setZoom(!zoomed) } }, zoomed ? '⛶ 縮小' : '⛶ 放大')),
       h('div', { class: 'stem' }, rich(q.stem, q.textFormat)),
       q.table ? h('div', { class: 'table-scroll', tabIndex: 0 }, h('table', { class: 'qtable' },
         h('thead', null, h('tr', null, q.table.columns.map((c) => h('th', { scope: 'col' }, c)))),
@@ -253,7 +271,10 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
       answerArea, err, q.answer.kind === 'option' ? null : confirmBtn, hint));
     (optionBtns[0] ?? input)?.focus({ preventScroll: true });
     // 換下一題時平順回到最上方（戰鬥畫面恢復原尺寸），不先跳到別處
-    if (drawn && window.scrollY > 0) window.scrollTo({ top: 0, behavior: animationsOn(app) ? 'smooth' : 'auto' });
+    if (drawn) {
+      if (zoomed) qwrap.scrollTo({ top: 0, behavior: animationsOn(app) ? 'smooth' : 'auto' });
+      else if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: animationsOn(app) ? 'smooth' : 'auto' });
+    }
     drawn = true;
   };
   let cleanupKey = () => {};
@@ -345,53 +366,25 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     }
   };
 
-  // 教師決定（2026-12-01）：戰鬥畫面＋愛心＋貓乾乾固定在畫面上方；往下捲動時縮小，捲回頂端恢復
+  // 教師決定（2026-12-01）：上方列＋戰鬥畫面＋愛心／貓乾乾整塊固定在畫面上方、大小不變，只有題目區滑動
   const stageEl = h('div', { class: 'stage' }, img(v.bg, '戰鬥背景', 'stage-bg'), playerBox, enemyBox);
-  const hud = h('div', { class: 'battle-hud', 'data-testid': 'battle-hud' }, stageEl,
-    h('div', { class: 'battle-tools' }, heartsBox, fogMini, h('div', { class: 'kib-wrap' }, kibbleBtn, kibbleReason)));
-  const hudSpacer = h('div', { class: 'hud-spacer', 'aria-hidden': 'true' });
-  const setupHud = () => {
-    let compact = false;
-    let attached = false;
-    let toggledAt = 0;
-    const compactPx = () => Math.round(Math.min(180, Math.max(100, window.innerHeight * 0.15)));
-    const apply = (c: boolean) => {
-      if (c === compact) return;
-      compact = c;
-      if (c) {
-        const full = stageEl.offsetHeight;
-        const small = compactPx();
-        hud.style.setProperty('--stage-compact', small + 'px');
-        // 縮小時在頁尾補上等高空白，頁面總高度不變，避免捲動位置被擠動而來回切換
-        hudSpacer.style.height = Math.max(0, full - small) + 'px';
-      } else hudSpacer.style.height = '0px';
-      hud.classList.toggle('compact', c);
-      toggledAt = performance.now();
-    };
-    const short = () => window.innerHeight < 560;
-    const onScroll = () => {
-      // 畫面剛建立時可能尚未掛上文件；離開戰鬥（曾掛上後被移除）才解除監聽
-      if (!hud.isConnected) { if (attached) { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); } return; }
-      attached = true;
-      if (short()) return apply(true);
-      if (performance.now() - toggledAt < 350) return; // 切換後短暫忽略，避免版面變動造成來回切換
-      const y = window.scrollY;
-      if (!compact && y > 40) apply(true);
-      else if (compact && y <= 4) apply(false);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    onScroll();
-  };
-
-  root.append(h('section', { class: 'battle' + (v.boss ? ' is-boss' : '') },
+  const head = h('div', { class: 'battle-head', 'data-testid': 'battle-head' },
     h('div', { class: 'battle-top' },
       h('button', { class: 'btn small ghost', 'data-testid': 'exit', on: { click: exit } }, icon('back', 'ic sm'), '離開'),
       h('strong', null, v.boss ? icon('boss', 'ic sm') : null, v.title), fog),
     enc.shortage ? h('p', { class: 'banner warn', role: 'status' }, `題池不足：本場只有 ${enc.questionIds.length} 題（需要 ${enc.questionIds.length + enc.shortage} 題），結果不計入完整修復。待補題。`) : null,
-    hud,
-    card, hudSpacer));
-  setupHud();
+    stageEl,
+    h('div', { class: 'battle-tools' }, heartsBox, h('div', { class: 'kib-wrap' }, kibbleBtn, kibbleReason)));
+  // 固定區的實際高度給「捲動到可見範圍」用，避免被捲到固定區後面
+  try {
+    const ro = new ResizeObserver(() => {
+      if (!head.isConnected) return;
+      document.documentElement.style.setProperty('--battle-head', head.offsetHeight + 'px');
+    });
+    ro.observe(head);
+  } catch { /* 舊瀏覽器 */ }
+
+  root.append(h('section', { class: 'battle' + (v.boss ? ' is-boss' : '') }, head, qwrap));
   drawHearts();
   draw();
 }
