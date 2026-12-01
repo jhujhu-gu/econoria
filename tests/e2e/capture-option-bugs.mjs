@@ -35,8 +35,8 @@ for (const [label, dir, port] of [['before', OLD, 4191], ['after', NEW, 4192]]) 
       await card.screenshot({ path: `${OUT}/${label}-${kind}-${w}-1-before-answer.png` });
       // 選錯：同時看到紅色（你的答案）與綠色（正確答案）
       const info = await page.evaluate(() => { const a = window.__econoria; const e = a.save.encounters[a.save.activeEncounterId]; const q = a.bank.byId.get(e.questionIds[0]); return { ans: q.answer.optionId, opts: q.options.map((o) => o.id) }; });
-      await page.locator(`[data-option="${info.opts.find((o) => o !== info.ans)}"]`).click();
-      await page.getByTestId('submit').click();
+      const wrongSel = `[data-option="${info.opts.find((o) => o !== info.ans)}"]`;
+      await page.locator(wrongSel).click(); await page.waitForTimeout(350); await page.locator(wrongSel).click();
       await page.getByTestId('feedback').waitFor();
       const post = await measure();
       await page.locator('.options').screenshot({ path: `${OUT}/${label}-${kind}-${w}-2-after-answer.png` });

@@ -138,7 +138,7 @@ try {
       await s1.waitForFunction(() => !document.querySelector('[data-testid=feedback]') && document.querySelectorAll('.option').length === 4);
       const info = await s1.evaluate(() => { const a = window.__econoria; const e = a.save.encounters[a.save.activeEncounterId]; return { qid: e.questionIds.find((id) => !e.answers[id]), order: [...document.querySelectorAll('.option')].map((b) => b.dataset.option) }; });
       const choose = i === 1 ? 'c' : 'b'; // 第 2 題故意選錯
-      await s1.locator(`[data-option="${choose}"]`).click(); await s1.getByTestId('submit').click(); await s1.getByTestId('feedback').waitFor();
+      await s1.locator(`[data-option="${choose}"]`).click(); await s1.waitForTimeout(350); await s1.locator(`[data-option="${choose}"]`).click(); await s1.getByTestId('feedback').waitFor();
       picked.push({ ...info, choose });
       if (i === 1) { await s1.getByTestId('report-question').waitFor(); }
       await s1.getByTestId('next').click();
@@ -174,7 +174,7 @@ try {
 
   await t('問題回報：學生送出 → 教師分組查看、改狀態、回覆 → 學生看到回覆；學生不能改審核狀態、看不到別人的回報', async () => {
     await s1.goto(GAME + '#/explore/CH04-02'); await s1.getByTestId('skip-explore').click(); await s1.waitForURL(/#\/battle\//);
-    await s1.locator('[data-option="c"]').click(); await s1.getByTestId('submit').click(); await s1.getByTestId('feedback').waitFor();
+    await s1.locator('[data-option="c"]').click(); await s1.waitForTimeout(350); await s1.locator('[data-option="c"]').click(); await s1.getByTestId('feedback').waitFor();
     await s1.getByTestId('report-question').click();
     await s1.getByTestId('report-category').selectOption('answer-wrong');
     await s1.getByTestId('report-message').fill('我覺得丙也說得通，因為……');
@@ -184,7 +184,7 @@ try {
     await s1.keyboard.press('Escape').catch(() => {});
     if (await s1.getByTestId('report-dialog').count()) await s1.getByTestId('report-dialog').getByRole('button', { name: /關閉|完成/ }).first().click().catch(() => {});
     await s1.getByTestId('next').click();
-    for (let i = 0; i < 2; i++) { await s1.locator('[data-option="b"]').click(); await s1.getByTestId('submit').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
+    for (let i = 0; i < 2; i++) { await s1.locator('[data-option="b"]').click(); await s1.waitForTimeout(350); await s1.locator('[data-option="b"]').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
     await s1.waitForURL(/#\/result\//);
     let st = await store(s1);
     const rep = Object.values(st.reports)[0];
@@ -218,7 +218,7 @@ try {
     // 另一台裝置把雲端 rev 往前推，並改了喵幣
     await s1.evaluate(() => { const k = 'econoria.mock-cloud'; const s = JSON.parse(localStorage.getItem(k)); const sv = s.saves['mock-student-1']; sv.rev += 1; sv.deviceId = 'other-device'; sv.data.ledger.coins = 999; localStorage.setItem(k, JSON.stringify(s)); });
     await s1.goto(GAME + '#/explore/CH04-03'); await s1.getByTestId('skip-explore').click(); await s1.waitForURL(/#\/battle\//);
-    for (let i = 0; i < 3; i++) { await s1.locator('[data-option="b"]').click(); await s1.getByTestId('submit').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
+    for (let i = 0; i < 3; i++) { await s1.locator('[data-option="b"]').click(); await s1.waitForTimeout(350); await s1.locator('[data-option="b"]').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
     await s1.waitForURL(/#\/result\//);
     await s1.waitForFunction(() => window.__econoria.cloud.status === 'conflict', null, { timeout: 8000 });
     let st = await store(s1);
@@ -241,7 +241,7 @@ try {
   await t('離線：作答先存本機（離線暫存）、商店暫停；恢復連線後同步，作答事件不重複', async () => {
     await s1.evaluate(() => localStorage.setItem('econoria.mock-cloud.offline', '1'));
     await s1.goto(GAME + '#/explore/CH04-04'); await s1.getByTestId('skip-explore').click(); await s1.waitForURL(/#\/battle\//);
-    for (let i = 0; i < 3; i++) { await s1.locator('[data-option="b"]').click(); await s1.getByTestId('submit').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
+    for (let i = 0; i < 3; i++) { await s1.locator('[data-option="b"]').click(); await s1.waitForTimeout(350); await s1.locator('[data-option="b"]').click(); await s1.getByTestId('feedback').waitFor(); await s1.getByTestId('next').click(); }
     await s1.waitForURL(/#\/result\//);
     await s1.waitForFunction(() => ['offline', 'error'].includes(window.__econoria.cloud.status), null, { timeout: 8000 });
     assert(await s1.evaluate(() => window.__econoria.cloud.pendingAttempts() === 3), '3 筆待上傳');
@@ -341,7 +341,7 @@ try {
     if (await p.getByTestId('go-select').count()) { await p.getByTestId('go-select').click(); await p.getByTestId('char-calico').click(); await p.getByTestId('nickname').fill('驗收乙'); await p.getByTestId('confirm-char').click(); await p.getByTestId('story-skip').click(); for (let i = 0; i < 8 && !/#\/world/.test(p.url()); i++) await p.getByTestId('tutorial-next').click(); }
     await p.goto(GAME + '&synthetic=1#/explore/CH04-01'); await p.getByTestId('skip-explore').click(); await p.waitForURL(/#\/battle\//);
     assert((await p.locator('.stem').first().innerText()).includes('合成驗收題'), '題目是合成驗收題');
-    await p.locator('.option').first().click(); await p.getByTestId('submit').click(); await p.getByTestId('feedback').waitFor();
+    await p.locator('.option').first().click(); await p.waitForTimeout(350); await p.locator('.option').first().click(); await p.getByTestId('feedback').waitFor();
     const recs = await p.evaluate(() => JSON.parse(localStorage.getItem('econoria.cloud.mock-student-2.outbox') || '[]').concat(Object.values(JSON.parse(localStorage.getItem('econoria.mock-cloud')).attempts).filter((a) => a.uid === 'mock-student-2')));
     assert(recs.some((a) => a.questionId.startsWith('SYN-')), '作答事件題目 ID 為 SYN-');
     await c.close();

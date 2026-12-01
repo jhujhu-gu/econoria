@@ -8,6 +8,7 @@ import { L, enemyName, trialName, itemName, rewardLabel, regionName, shardName }
 import { storyStepper, storyList, interpolate, regionStory, nodeStory } from '../story.ts';
 import { openReport } from './account.ts';
 
+const CONFIRM_GAP_MS = 300;
 export const animationsOn = (app: App) => app.save.settings.animations && !document.documentElement.classList.contains('reduce-motion');
 
 function encounterVisuals(app: App, enc: Encounter) {
@@ -117,12 +118,13 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
   const playerBox = h('div', { class: 'actor player' }, playerImg);
   const enemyBox = h('div', { class: 'actor enemy' + (v.boss ? ' boss' : '') + (v.final ? ' final' : '') }, enemyImg);
   const fog = h('div', { class: 'fog', role: 'img' });
+  const fogMini = h('div', { class: 'fog fog-mini', 'aria-hidden': 'true' });
   const heartsBox = h('div', { class: 'hearts-wrap' }, h('span', { class: 'hearts-label' }, L.terms.heart));
   const kibbleCount = h('span', { class: 'kib-count' });
   const kibbleReason = h('span', { class: 'kib-reason muted small', id: 'kib-reason', 'aria-live': 'polite' });
   const kibbleBtn = h('button', { class: 'btn small kibble', 'data-testid': 'kibble', 'aria-describedby': 'kib-reason', on: { click: () => {
     const r = app.engine.useKibble(enc.id);
-    if (!r.ok) { kibbleReason.textContent = r.reason; return; }
+    if (!r.ok) { kibbleReason.textContent = r.reason; if (hud.classList.contains('compact')) toast(r.reason); return; }
     toast(`${itemName('cat-kibble')} −1｜${L.events.heal}`);
     floatText(playerBox, '+♥', 'heal');
     drawHearts();
@@ -143,6 +145,7 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
   };
   const card = h('div', { class: 'qcard paper' });
   let timer: number | undefined;
+  let drawn = false;
 
   const pose = (player: string, enemy: string, pc = '', ec = '') => {
     if ((playerImg as any).tagName === 'IMG') playerImg.src = asset(`assets/characters/${cat}/${player}.webp`);
@@ -154,10 +157,12 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     const total = enc.questionIds.length;
     const cleared = enc.questionIds.filter((id) => enc.answers[id]?.correct).length;
     fog.setAttribute('aria-label', `${L.terms.fog} ${total - cleared} / ${total}（已驅散 ${cleared} 格）`);
-    fog.replaceChildren(h('span', { class: 'fog-label' }, L.terms.fog), ...enc.questionIds.map((id) => {
+    const segs = (cls: string) => enc.questionIds.map((id) => {
       const a = enc.answers[id];
-      return h('span', { class: 'fog-seg ' + (a ? (a.correct ? 'clear' : 'miss') : '') }, a ? (a.correct ? '✓' : '✗') : '');
-    }));
+      return h('span', { class: cls + ' ' + (a ? (a.correct ? 'clear' : 'miss') : '') }, a ? (a.correct ? '✓' : '✗') : '');
+    });
+    fog.replaceChildren(h('span', { class: 'fog-label' }, L.terms.fog), ...segs('fog-seg'));
+    fogMini.replaceChildren(...segs('fog-dot'));
   };
 
   const draw = () => {
@@ -172,6 +177,7 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     let displayOrder: string[] = (q.options ?? []).map((o) => o.id);
     pose('thinking', 'idle');
     let selected: string | null = null;
+    let selectedAt = 0;
     let locked = false;
     const err = h('p', { class: 'error', role: 'alert' });
     const confirmBtn = h('button', { class: 'btn primary big', 'data-testid': 'submit', disabled: q.answer.kind === 'option' }, '確認作答');
@@ -183,15 +189,24 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
       displayOrder = opts.map((o) => o.id); // 畫面實際順序（記錄用；判分一律用選項 ID）
       optionBtns = opts.map((o, i) => {
         const b = h('button', { class: 'option', role: 'radio', 'aria-checked': 'false', 'data-option': o.id, 'data-testid': 'option',
-          on: { click: () => { if (locked) return; selected = o.id; optionBtns.forEach((x) => x.setAttribute('aria-checked', String(x.dataset.option === selected))); confirmBtn.disabled = false; err.textContent = ''; } } },
+          // 教師決定（2026-12-01）：點一次＝選取，再點同一個選項＝送出；0.3 秒內的連點不算確認，避免手滑
+          on: { click: () => {
+            if (locked) return;
+            const now = performance.now();
+            if (selected === o.id) { if (now - selectedAt >= CONFIRM_GAP_MS) submit(); return; }
+            selected = o.id; selectedAt = now;
+            optionBtns.forEach((x) => x.setAttribute('aria-checked', String(x.dataset.option === selected)));
+            err.textContent = '';
+          } } },
           q.type === 'true_false'
             ? h('span', { class: 'opt-key tf', 'data-testid': 'tf-icon' }, img(`assets/ui/icons/icon-${o.id === 't' ? 'complete' : 'close'}.webp`, '', 'tf-icon', { 'aria-hidden': 'true' }))
             : h('span', { class: 'opt-key' }, 'ABCDEFGH'[i]),
           h('span', { class: 'opt-text' }, rich(o.text, q.textFormat)),
+          h('span', { class: 'opt-confirm', 'aria-hidden': 'true' }, '再點一次確認'),
           h('span', { class: 'sr-only opt-result', 'aria-live': 'off' }));
         return b;
       });
-      answerArea = h('div', { class: 'options', role: 'radiogroup', 'aria-label': '選項' }, optionBtns);
+      answerArea = h('div', { class: 'options', role: 'radiogroup', 'aria-label': '選項（點選答案，再點一次確認送出）' }, optionBtns);
     } else {
       input = h('input', { class: 'num-input', inputMode: 'decimal', autocomplete: 'off', 'aria-label': '輸入答案', placeholder: '輸入數字', 'data-testid': 'numeric',
         on: { keydown: (e: KeyboardEvent) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } }, input: () => { err.textContent = ''; } } });
@@ -234,8 +249,12 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
       (q.media ?? []).map((m) => h('figure', { class: 'graph' },
         h('button', { class: 'graph-btn', 'aria-label': '放大圖形：' + m.alt, 'data-testid': 'zoom', on: { click: () => openZoom(m.src, m.alt) } }, img(m.src, m.alt, 'graph-img')),
         h('figcaption', { class: 'muted small' }, '點圖可放大'))),
-      answerArea, hint, err, confirmBtn));
+      q.answer.kind === 'option' ? h('p', { class: 'tap-tip muted small', 'data-testid': 'tap-tip' }, '點選答案，再點一次確認送出') : null,
+      answerArea, err, q.answer.kind === 'option' ? null : confirmBtn, hint));
     (optionBtns[0] ?? input)?.focus({ preventScroll: true });
+    // 換下一題時平順回到最上方（戰鬥畫面恢復原尺寸），不先跳到別處
+    if (drawn && window.scrollY > 0) window.scrollTo({ top: 0, behavior: animationsOn(app) ? 'smooth' : 'auto' });
+    drawn = true;
   };
   let cleanupKey = () => {};
 
@@ -299,7 +318,10 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
         snapshot: { stem: q.stem, options: q.options ?? null, answer: q.answer, explanation: q.explanation },
       }) } }, '回報題目問題')) : null);
     card.querySelector('[data-testid=submit]')?.remove();
-    card.append(fb);
+    card.querySelector('[data-testid=tap-tip]')?.remove();
+    card.querySelector('details.hint')?.remove();
+    const area = card.querySelector('.options, .numeric');
+    if (area) area.after(fb); else card.append(fb);
     const nextBtn = fb.querySelector('[data-testid=next]') as HTMLElement;
     nextBtn.focus({ preventScroll: true });
     // 只在「下一題」不在畫面內時才微幅捲動，讓它剛好出現在畫面底部
@@ -323,14 +345,53 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
     }
   };
 
+  // 教師決定（2026-12-01）：戰鬥畫面＋愛心＋貓乾乾固定在畫面上方；往下捲動時縮小，捲回頂端恢復
+  const stageEl = h('div', { class: 'stage' }, img(v.bg, '戰鬥背景', 'stage-bg'), playerBox, enemyBox);
+  const hud = h('div', { class: 'battle-hud', 'data-testid': 'battle-hud' }, stageEl,
+    h('div', { class: 'battle-tools' }, heartsBox, fogMini, h('div', { class: 'kib-wrap' }, kibbleBtn, kibbleReason)));
+  const hudSpacer = h('div', { class: 'hud-spacer', 'aria-hidden': 'true' });
+  const setupHud = () => {
+    let compact = false;
+    let attached = false;
+    let toggledAt = 0;
+    const compactPx = () => Math.round(Math.min(180, Math.max(100, window.innerHeight * 0.15)));
+    const apply = (c: boolean) => {
+      if (c === compact) return;
+      compact = c;
+      if (c) {
+        const full = stageEl.offsetHeight;
+        const small = compactPx();
+        hud.style.setProperty('--stage-compact', small + 'px');
+        // 縮小時在頁尾補上等高空白，頁面總高度不變，避免捲動位置被擠動而來回切換
+        hudSpacer.style.height = Math.max(0, full - small) + 'px';
+      } else hudSpacer.style.height = '0px';
+      hud.classList.toggle('compact', c);
+      toggledAt = performance.now();
+    };
+    const short = () => window.innerHeight < 560;
+    const onScroll = () => {
+      // 畫面剛建立時可能尚未掛上文件；離開戰鬥（曾掛上後被移除）才解除監聽
+      if (!hud.isConnected) { if (attached) { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); } return; }
+      attached = true;
+      if (short()) return apply(true);
+      if (performance.now() - toggledAt < 350) return; // 切換後短暫忽略，避免版面變動造成來回切換
+      const y = window.scrollY;
+      if (!compact && y > 40) apply(true);
+      else if (compact && y <= 4) apply(false);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    onScroll();
+  };
+
   root.append(h('section', { class: 'battle' + (v.boss ? ' is-boss' : '') },
     h('div', { class: 'battle-top' },
       h('button', { class: 'btn small ghost', 'data-testid': 'exit', on: { click: exit } }, icon('back', 'ic sm'), '離開'),
       h('strong', null, v.boss ? icon('boss', 'ic sm') : null, v.title), fog),
     enc.shortage ? h('p', { class: 'banner warn', role: 'status' }, `題池不足：本場只有 ${enc.questionIds.length} 題（需要 ${enc.questionIds.length + enc.shortage} 題），結果不計入完整修復。待補題。`) : null,
-    h('div', { class: 'stage' }, img(v.bg, '戰鬥背景', 'stage-bg'), playerBox, enemyBox),
-    h('div', { class: 'battle-tools' }, heartsBox, h('div', { class: 'kib-wrap' }, kibbleBtn, kibbleReason)),
-    card));
+    hud,
+    card, hudSpacer));
+  setupHud();
   drawHearts();
   draw();
 }

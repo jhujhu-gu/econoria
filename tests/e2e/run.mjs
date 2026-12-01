@@ -59,6 +59,8 @@ async function onboard(page, cat = 'calico', nick = '測試喵') {
   await page.getByTestId('confirm-char').click();
   await passTutorial(page);
 }
+/** 選擇題：點一次選取，間隔 0.35 秒再點一次＝送出（2026-12-01 教師決定） */
+async function tapConfirm(page, sel) { await page.locator(sel).click(); await page.waitForTimeout(350); await page.locator(sel).click(); }
 /** 讀取目前題目並作答（right=true 答對） */
 async function answer(page, right = true) {
   const info = await page.evaluate(() => {
@@ -68,11 +70,11 @@ async function answer(page, right = true) {
   });
   if (info.ans.kind === 'option') {
     const id = right ? info.ans.optionId : info.opts.find((o) => o !== info.ans.optionId);
-    await page.locator(`[data-option="${id}"]`).click();
+    await tapConfirm(page, `[data-option="${id}"]`);
   } else {
     await page.getByTestId('numeric').fill(String(right ? info.ans.value : info.ans.value + 1000));
+    await page.getByTestId('submit').click();
   }
-  await page.getByTestId('submit').click();
   await page.getByTestId('feedback').waitFor();
   return info;
 }
@@ -188,6 +190,46 @@ try {
   });
 
   // 4. 數值輸入驗證、雙擊防重複
+  await t('2026-12-01 作答操作：選擇題點兩次送出（快速連點不算）、結果在選項正下方、戰鬥區捲動時固定並縮小', async () => {
+    const page = await newPage({ width: 390, height: 640 });
+    await onboard(page);
+    await page.goto(BASE + '#/explore/CH04-01');
+    await page.getByTestId('skip-explore').click().catch(() => {});
+    await page.waitForURL(/#\/battle\//);
+    // 找到一題選擇題
+    for (let i = 0; i < 3 && !(await page.locator('.option').count()); i++) { await answer(page, true); await page.getByTestId('next').click(); }
+    assert(await page.locator('.option').count(), '應有選擇題');
+    assert(!(await page.getByTestId('submit').count()), '選擇題不顯示確認按鈕');
+    assert(await page.getByTestId('tap-tip').isVisible(), '顯示操作說明');
+    const n0 = await page.evaluate(() => window.__econoria.save.attempts.length);
+    const first = page.locator('.option').first();
+    await first.click(); await first.click(); // 0.3 秒內連點：只算選取
+    await page.waitForTimeout(100);
+    assert(!(await page.getByTestId('feedback').count()), '快速連點不送出');
+    assert((await first.getAttribute('aria-checked')) === 'true', '已選取');
+    assert(await first.locator('.opt-confirm').isVisible(), '顯示「再點一次確認」');
+    await page.locator('.option').nth(1).click(); // 換選項
+    assert((await first.getAttribute('aria-checked')) === 'false', '可換答案');
+    await page.waitForTimeout(350);
+    await page.locator('.option').nth(1).click();
+    await page.getByTestId('feedback').waitFor();
+    assert((await page.evaluate(() => window.__econoria.save.attempts.length)) - n0 === 1, '只記一次作答');
+    const order = await page.evaluate(() => { const fb = document.querySelector('[data-testid=feedback]'); return fb.previousElementSibling?.classList.contains('options') && !document.querySelector('.qcard details.hint'); });
+    assert(order, '結果緊接在選項下方，提示區收起');
+    // 捲動：戰鬥區固定並縮小，捲回頂端恢復
+    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(500);
+    const full = await page.locator('.battle-hud .stage').evaluate((e) => e.offsetHeight);
+    await page.evaluate(() => window.scrollTo(0, 200)); await page.waitForTimeout(500);
+    const hud = await page.getByTestId('battle-hud').evaluate((e) => ({ c: e.classList.contains('compact'), top: Math.round(e.getBoundingClientRect().top), h: e.querySelector('.stage').offsetHeight }));
+    assert(hud.c && hud.top === 0 && hud.h < full, '捲動後戰鬥區固定在頂端並縮小：' + JSON.stringify(hud) + ' full=' + full);
+    assert(await page.getByTestId('kibble').isVisible(), '縮小時仍可看到貓乾乾');
+    await page.evaluate(() => window.scrollTo(0, 0)); await page.waitForTimeout(500);
+    assert(!(await page.getByTestId('battle-hud').evaluate((e) => e.classList.contains('compact'))), '捲回頂端恢復原尺寸');
+    await page.getByTestId('next').click(); await page.waitForTimeout(600);
+    assert((await page.evaluate(() => window.scrollY)) === 0, '換題回到最上方');
+    await page.context().close();
+  });
+
   await t('數值題：空白/非法值被擋、不鎖定；正確值可提交；雙擊只記一次', async () => {
     const page = await newPage();
     await onboard(page);
@@ -943,8 +985,7 @@ try {
         for (const g of pre) assert(Math.abs(g[3]) <= 2, '字母／圖示垂直置中');
         const info = await page.evaluate(() => { const a = window.__econoria; const e = a.save.encounters[a.save.activeEncounterId]; const q = a.bank.byId.get(e.questionIds[0]); return { ans: q.answer.optionId, opts: q.options.map((o) => o.id) }; });
         const wrongId = info.opts.find((o) => o !== info.ans);
-        await page.locator(`[data-option="${wrongId}"]`).click();
-        await page.getByTestId('submit').click();
+        await tapConfirm(page, `[data-option="${wrongId}"]`);
         await page.getByTestId('feedback').waitFor();
         const post = await geo();
         assert(JSON.stringify(pre) === JSON.stringify(post), `作答前後版面改變：${JSON.stringify(pre)} → ${JSON.stringify(post)}`);
