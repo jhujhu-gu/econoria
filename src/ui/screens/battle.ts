@@ -248,7 +248,7 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
         h('div', null, h('p', { class: 'event-title' }, icon('complete', 'ic sm'), L.events.rescue),
           h('p', null, app.story?.events.rescue[0] ? interpolate(app.story.events.rescue[0].text, {}) : `${L.terms.heart}用完了，${mentor.zh}恢復了 ${n} 顆${L.terms.heart}。`),
           h('p', { class: 'small' }, `${L.terms.heart}恢復為 ${n} 顆；${L.terms.currency}、${L.terms.exp}和學習紀錄都不受影響。`),
-          h('p', { class: 'small muted' }, '先把下面的解析看完，再繼續。')));
+          h('p', { class: 'small muted' }, '想知道為什麼，可以點下面的「看解析」。')));
     }
     const G = app.battle.guidance;
     // 劇情台詞：{hint} 只帶入「剛作答完」這題的提示；無提示時用後備台詞
@@ -285,19 +285,25 @@ export function renderBattle(app: App, root: HTMLElement, encId: string) {
       rescued ? eventCard('rescue', q) : guidance ? eventCard('guidance', q) : null,
       h('p', null, '你的答案：', h('b', null, describeAnswer(q, sub))),
       correct ? null : h('p', null, '正確答案：', h('b', null, describeAnswer(q, { kind: 'correct' }))),
-      h('div', { class: 'explain' }, h('strong', null, '解析'), h('div', null, rich(q.explanation, q.textFormat))),
+      rewardText.length ? h('p', { class: 'reward' }, rewardText.join('　')) : null,
+      repairedCount ? h('p', { class: 'reward' }, `${L.terms.repair}完成 ${repairedCount} 題！`) : null,
+      h('button', { class: 'btn primary big', 'data-testid': 'next', on: { click: () => draw() } }, last ? '前往結算' : '下一題'),
+      // 教師決定（2026-12-01）：解析預設收合，學生需要時自己點開；「下一題」放在解析上方，不必每題往下滑
+      h('details', { class: 'explain-toggle', 'data-testid': 'explain-toggle' },
+        h('summary', null, '看解析'),
+        h('div', { class: 'explain' }, h('div', null, rich(q.explanation, q.textFormat)))),
       app.cloud && app.cloudStage === 'ready' && !app.pendingApproval && enc.poolKind === 'official' ? h('p', { class: 'report-link' }, h('button', { class: 'btn ghost small', 'data-testid': 'report-question', on: { click: () => openReport(app, {
         kind: 'question', questionId: q.id, revision: q.revision, contentHash: q.contentHash ?? '', attemptId: app.engine.attemptIdFor(enc, q.id), encounterId: enc.id,
         answer: sub, correct, displayOrder: [...card.querySelectorAll<HTMLElement>('.option')].map((b) => b.dataset.option ?? ''), appVersion: (window as any).__econoriaVersion ?? '', hearts: app.engine.heartsOf(enc).hearts,
         // 只附上這一題（已公開、已作答）的內容快照
         snapshot: { stem: q.stem, options: q.options ?? null, answer: q.answer, explanation: q.explanation },
-      }) } }, '回報題目問題')) : null,
-      rewardText.length ? h('p', { class: 'reward' }, rewardText.join('　')) : null,
-      repairedCount ? h('p', { class: 'reward' }, `${L.terms.repair}完成 ${repairedCount} 題！`) : null,
-      h('button', { class: 'btn primary big', 'data-testid': 'next', on: { click: () => draw() } }, last ? '前往結算' : '下一題'));
+      }) } }, '回報題目問題')) : null);
     card.querySelector('[data-testid=submit]')?.remove();
     card.append(fb);
-    (fb.querySelector('[data-testid=next]') as HTMLElement).focus({ preventScroll: true });
+    const nextBtn = fb.querySelector('[data-testid=next]') as HTMLElement;
+    nextBtn.focus({ preventScroll: true });
+    // 只在「下一題」不在畫面內時才微幅捲動，讓它剛好出現在畫面底部
+    try { nextBtn.scrollIntoView({ block: 'nearest', behavior: animationsOn(app) ? 'smooth' : 'auto' }); } catch { /* 舊瀏覽器 */ }
   };
 
   const drawDone = () => {

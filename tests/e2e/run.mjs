@@ -483,7 +483,9 @@ try {
     await answer(page, false);
     assert(await page.getByTestId('rescue').count() === 1, '最後一題救援');
     assert(!(await page.getByTestId('guidance').count()), '同回合救援優先，不重複出現引導');
-    assert(await page.locator('.explain').isVisible(), '仍顯示解析');
+    assert(!(await page.locator('.explain').isVisible()), '解析預設收合');
+    await page.getByTestId('explain-toggle').locator('summary').click();
+    assert(await page.locator('.explain').isVisible(), '點「看解析」後顯示解析');
     assert(Number(await page.getByTestId('hearts').getAttribute('data-hearts')) === 2, '恢復 2 顆');
     assert(/battle/.test(page.url()), '尚未自動結算');
     await page.screenshot({ path: 'test-results/390-26-rescue-last.png', fullPage: true });
