@@ -175,3 +175,16 @@ test('修復變式：variantMatch=shared-tag 時只用共用觀念標籤的變�
   const plan = e2.planRepair().targets.find((t) => t.target === qid)!;
   if (plan.variant) assert.ok(plan.variant.conceptTags.includes(tag));
 });
+
+// 2026-12-01：教師中心「最後學習時間」要跟著作答更新（雲端模式不經過 writeSave，不能用 save.updatedAt）
+test('學習摘要：最後學習時間＝最近一次作答時間', async () => {
+  const { buildSummary } = await import('../../src/cloud/progress.ts');
+  const { bank, save, engine } = setup(synth(4));
+  save.updatedAt = '2026-01-01T00:00:00.000Z';
+  const e = engine.startNormal(season.nodes[0].id)!;
+  const qid = e.questionIds[0];
+  engine.submit(e.id, qid, right(bank.byId.get(qid)!));
+  const s = buildSummary(save, engine, bank, season, rewards);
+  assert.equal(s.lastActiveAt, save.questionStats[qid].lastAnsweredAt);
+  assert.ok(s.lastActiveAt! > '2026-01-01T00:00:00.000Z');
+});

@@ -127,6 +127,7 @@ export class CloudSession {
   /** app.persist() 呼叫：寫入本機快取並排程同步 */
   persistLocal(save: SaveData): boolean {
     if (!this.user) return false;
+    save.updatedAt = new Date().toISOString(); // 與訪客模式的 writeSave 一致
     const ok = this.writeCache({ uid: this.user.uid, baseRev: this.baseRev, dirty: true, data: save, savedAt: new Date().toISOString() });
     if (this.status === 'synced') this.setStatus('pending-local');
     // 戰鬥進行中不必每題上傳存檔（作答事件另外排隊）：等戰鬥結束、切到背景或閒置較久再同步 → 省下大部分寫入
